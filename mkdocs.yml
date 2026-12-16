@@ -1,0 +1,175 @@
+site_name: LinkMirror 文档中心
+site_description: LinkMirror Android 多设备控制台官方用户文档 —— 实时投屏触控、跨公网中继与 WebRTC P2P、Tailscale 免 VPN 专网、双栏文件桥、终端与 MCP AI 自动化。
+site_url: https://yesweitao.github.io/linkmirror-docs/
+copyright: Copyright &copy; 2026 LinkMirror. All rights reserved.
+
+theme:
+  name: material
+  language: zh
+  logo: assets/logo.svg
+  favicon: assets/logo.svg
+  palette:
+    - media: "(prefers-color-scheme)"
+      toggle:
+        icon: material/brightness-auto
+        name: 切换色彩模式
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: white
+      accent: cyan
+      toggle:
+        icon: material/weather-sunny
+        name: 切换到深色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: cyan
+      toggle:
+        icon: material/weather-night
+        name: 切换到浅色模式
+  features:
+    - navigation.tracking
+    - navigation.indexes
+    - navigation.path
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.select
+    - content.code.annotate
+    - content.tabs.link
+
+plugins:
+  - search
+  - i18n:
+      docs_structure: folder
+      fallback_to_default: true
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: zh
+          default: true
+          name: 简体中文
+          build: true
+        - locale: en
+          name: English
+          build: true
+          site_name: LinkMirror Documentation
+          site_description: Official user manual for LinkMirror Android multi-device console.
+          nav_translations:
+            概览: Overview
+            快速开始: Getting Started
+            安装与下载: Installation & Download
+            首次权限与后台保活: Permissions & Keep-Alive
+            界面与五页导航: UI & Five-Tab Navigation
+            连接与组网: Connection & Networking
+            USB / OTG 直连: USB / OTG Direct
+            无线配对与局域网直连: Wireless Pairing & LAN
+            常驻端口与开机自愈: Persistent Port & Auto-Heal
+            Tailscale 专网（免 VPN）: Tailscale Mesh (VPN-Free)
+            Relay 中继与 WebRTC P2P: Relay & WebRTC P2P
+            外网访问家庭内网（10808 / 10809）: Home LAN Proxy (10808 / 10809)
+            SSH 主机与密钥管理: SSH & Key Management
+            核心功能: Features
+            实时投屏与触控: Mirroring & Touch
+            音频、虚拟麦与双向对讲: Audio, Virtual Mic & Intercom
+            后台系统小窗: Background Floating Window
+            Web 控制台（浏览器远控）: Web Console
+            终端、命令宏与代码编辑器: Terminal, Macros & Code Editor
+            双栏文件桥: Dual-Pane File Bridge
+            双端应用管理: App Manager
+            日志采集（Logcat）: Logcat Capture
+            全局布局分析: Global Layout Inspector
+            图案解锁与加密备份: Pattern Unlock & Encrypted Backup
+            USB Fastboot 刷机: USB Fastboot Flashing
+            MCP 服务器（AI 接入）: MCP Server (AI Integration)
+            服务启停与四大接入渠道: Setup & Four Access Channels
+            工具能力、作用域与外部聚合: Tools, Scopes & Upstream Aggregation
+            客户端接入示例: Client Integration Examples
+            中继服务端（v2.3.0）: Relay Server (v2.3.0)
+            Docker 与 NAS 部署: Docker & NAS Deployment
+            Linux、OpenWrt 与旁路网关: Linux, OpenWrt & Proxy Agent
+            桌面端虚拟网代理（-client-proxy）: Desktop Client Proxy (-client-proxy)
+            配置参数、安全与反向代理: Configuration, Security & Reverse Proxy
+            排障、安全与反馈: Troubleshooting & Feedback
+            常见问题速查（FAQ）: FAQ & Troubleshooting
+            隐私、加密与安全说明: Privacy, Encryption & Security
+            版本与反馈: Release & Contact
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+extra:
+  generator: false
+
+nav:
+  - 概览: index.md
+  - 快速开始:
+      - getting-started/index.md
+      - 安装与下载: getting-started/install.md
+      - 首次权限与后台保活: getting-started/permissions.md
+      - 界面与五页导航: getting-started/navigation.md
+  - 连接与组网:
+      - connection/index.md
+      - USB / OTG 直连: connection/usb-otg.md
+      - 无线配对与局域网直连: connection/wireless-lan.md
+      - 常驻端口与开机自愈: connection/persistent-port.md
+      - Tailscale 专网（免 VPN）: connection/tailscale.md
+      - Relay 中继与 WebRTC P2P: connection/relay-p2p.md
+      - 外网访问家庭内网（10808 / 10809）: connection/home-proxy.md
+      - SSH 主机与密钥管理: connection/ssh-sftp.md
+  - 核心功能:
+      - features/index.md
+      - 实时投屏与触控: features/mirror-touch.md
+      - 音频、虚拟麦与双向对讲: features/audio-intercom.md
+      - 后台系统小窗: features/floating-window.md
+      - Web 控制台（浏览器远控）: features/web-console.md
+      - 终端、命令宏与代码编辑器: features/terminal-macros.md
+      - 双栏文件桥: features/file-bridge.md
+      - 双端应用管理: features/app-manager.md
+      - 日志采集（Logcat）: features/logcat.md
+      - 全局布局分析: features/layout-inspector.md
+      - 图案解锁与加密备份: features/unlock-and-backup.md
+      - USB Fastboot 刷机: features/fastboot.md
+  - MCP 服务器（AI 接入）:
+      - mcp/index.md
+      - 服务启停与四大接入渠道: mcp/setup-and-channels.md
+      - 工具能力、作用域与外部聚合: mcp/tools-and-security.md
+      - 客户端接入示例: mcp/clients.md
+  - 中继服务端（v2.3.0）:
+      - relay-server/index.md
+      - Docker 与 NAS 部署: relay-server/docker.md
+      - Linux、OpenWrt 与旁路网关: relay-server/binary-router.md
+      - 桌面端虚拟网代理（-client-proxy）: relay-server/client-proxy.md
+      - 配置参数、安全与反向代理: relay-server/configuration.md
+  - 排障、安全与反馈:
+      - troubleshooting/index.md
+      - 常见问题速查（FAQ）: troubleshooting/faq.md
+      - 隐私、加密与安全说明: troubleshooting/privacy-security.md
+      - 版本与反馈: troubleshooting/feedback.md
