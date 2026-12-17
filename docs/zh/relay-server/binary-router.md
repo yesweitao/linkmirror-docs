@@ -2,7 +2,17 @@
 
 ## 获取静态二进制文件
 
-`linkmirror-relay` 是零外部依赖的静态可执行文件。如果你不想在路由器或服务器上运行 Docker，可在任意有 Docker 的机器上从官方镜像中提取对应架构（`amd64` 或 `arm64`）的二进制文件：
+`linkmirror-relay` 是零外部依赖的静态可执行文件（`v2.3.0`）。可直接下载本站提供的对应架构二进制：
+
+- **linux / amd64**：[:material-download: 下载 linkmirror-relay-linux-amd64](../../downloads/linkmirror-relay-linux-amd64)
+- **linux / arm64**：[:material-download: 下载 linkmirror-relay-linux-arm64](../../downloads/linkmirror-relay-linux-arm64)
+
+```bash
+chmod +x ./linkmirror-relay-linux-amd64
+./linkmirror-relay-linux-amd64 -version    # 应输出 LinkMirror-Relay v2.3.0
+```
+
+如果习惯从容器镜像中获取，也可在任意有 Docker 的机器上从官方镜像中提取对应架构（`amd64` 或 `arm64`）的二进制文件：
 
 ```bash
 docker pull --platform linux/amd64 weitaosall/linkmirror-relay:latest
@@ -12,7 +22,7 @@ docker rm lm-tmp
 chmod +x ./linkmirror-relay
 ```
 
-> 若目标设备为 ARM64 路由器或树莓派（`aarch64`），将上面第一行的 `--platform linux/amd64` 替换为 `--platform linux/arm64` 即可。
+> 若目标设备为 ARM64 路由器或树莓派（`aarch64`），请下载 `linkmirror-relay-linux-arm64`，或将上面第一行的 `--platform linux/amd64` 替换为 `--platform linux/arm64`。
 
 ---
 

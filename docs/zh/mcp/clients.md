@@ -36,7 +36,7 @@
       "mcpServers": {
         "linkmirror": {
           "type": "http",
-          "url": "http://192.168.1.100:8765/mcp",
+          "url": "http://<手机局域网IP>:8765/mcp",
           "headers": {
             "Authorization": "Bearer <你的MCP令牌>"
           }

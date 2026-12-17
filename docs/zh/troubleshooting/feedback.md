@@ -4,7 +4,10 @@
 
 - **客户端版本**：`v2.6.3`（Android 9+ / `arm64-v8a`）
 - **中继服务端版本**：`v2.3.0`（Docker 镜像 `weitaosall/linkmirror-relay:latest`，支持 `linux/amd64` 与 `linux/arm64`）
-- **直接下载安装包**：[lm-2.6.3-arm64-v8a.apk](../downloads/lm-2.6.3-arm64-v8a.apk)
+- **直接下载安装包**：[lm-2.6.3-arm64-v8a.apk](../../downloads/lm-2.6.3-arm64-v8a.apk)
+- **中继二进制下载**：
+  - [linkmirror-relay-linux-amd64](../../downloads/linkmirror-relay-linux-amd64)
+  - [linkmirror-relay-linux-arm64](../../downloads/linkmirror-relay-linux-arm64)
 
 ---
 
