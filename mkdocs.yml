@@ -1,6 +1,6 @@
 site_name: LinkMirror 文档中心
 site_description: LinkMirror Android 多设备控制台官方用户文档 —— 实时投屏触控、跨公网中继与 WebRTC P2P、Tailscale 免 VPN 专网、双栏文件桥、终端与 MCP AI 自动化。
-site_url: https://yesweitao.github.io/linkmirror-docs/
+site_url: https://ttlog.eu.org/
 copyright: Copyright &copy; 2026 LinkMirror. All rights reserved.
 
 theme:
@@ -127,6 +127,12 @@ markdown_extensions:
 
 extra:
   generator: false
+
+extra_css:
+  - assets/download-stats.css
+
+extra_javascript:
+  - assets/download-stats.js
 
 nav:
   - 概览: index.md

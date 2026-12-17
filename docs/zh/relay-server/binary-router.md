@@ -4,8 +4,10 @@
 
 `linkmirror-relay` 是零外部依赖的静态可执行文件（`v2.3.0`）。可直接下载本站提供的对应架构二进制：
 
-- **linux / amd64**：[:material-download: 下载 linkmirror-relay-linux-amd64](../../downloads/linkmirror-relay-linux-amd64)
-- **linux / arm64**：[:material-download: 下载 linkmirror-relay-linux-arm64](../../downloads/linkmirror-relay-linux-arm64)
+- **linux / amd64**：<a href="../../downloads/linkmirror-relay-linux-amd64" data-lm-download="lm-relay-amd64">下载 linkmirror-relay-linux-amd64</a>
+- **linux / arm64**：<a href="../../downloads/linkmirror-relay-linux-arm64" data-lm-download="lm-relay-arm64">下载 linkmirror-relay-linux-arm64</a>
+
+累计下载（本站按钮点击计数，非唯一访客）：amd64 <span class="lm-download-count" data-lm-stat="lm-relay-amd64">–</span> 次 ｜ arm64 <span class="lm-download-count" data-lm-stat="lm-relay-arm64">–</span> 次
 
 ```bash
 chmod +x ./linkmirror-relay-linux-amd64
