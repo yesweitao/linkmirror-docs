@@ -1,6 +1,6 @@
 /* LinkMirror docs download counter.
  * Uses the public Abacus counter service (CORS enabled, no key needed).
- * Counts clicks on download links, not unique visitors. */
+*/
 (function () {
   var BASE = "https://abacus.jasoncameron.dev";
   var NAMESPACE = "ttlog-eu-org";

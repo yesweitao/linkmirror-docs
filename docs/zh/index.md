@@ -6,10 +6,8 @@
 
 ## 立即下载
 
-- **Android 客户端（`v2.6.3` / `arm64-v8a`）**：<a class="md-button md-button--primary" href="downloads/lm-2.6.3-arm64-v8a.apk" data-lm-download="lm-apk-v263b">下载 lm-2.6.3-arm64-v8a.apk</a> 累计 <span class="lm-download-count" data-lm-stat="lm-apk-v263b">–</span> 次
-- **中继服务端二进制（`v2.3.0`）**：<a href="downloads/linkmirror-relay-linux-amd64" data-lm-download="lm-relay-amd64">linux-amd64</a>（<span class="lm-download-count" data-lm-stat="lm-relay-amd64">–</span>） · <a href="downloads/linkmirror-relay-linux-arm64" data-lm-download="lm-relay-arm64">linux-arm64</a>（<span class="lm-download-count" data-lm-stat="lm-relay-arm64">–</span>）
-
-> 下载数为本站下载按钮的点击计数（非唯一访客数）。
+- **Android 客户端（`v2.6.3` / `arm64-v8a`）**：<a class="md-button md-button--primary" href="downloads/lm-2.6.3-arm64-v8a.apk" data-lm-download="lm-apk-v263b">下载 lm-2.6.3-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v263b">–</span></a>
+- **中继服务端二进制（`v2.3.0`）**：<a href="downloads/linkmirror-relay-linux-amd64" data-lm-download="lm-relay-amd64">linux-amd64<span class="lm-download-count" data-lm-stat="lm-relay-amd64">–</span></a> · <a href="downloads/linkmirror-relay-linux-arm64" data-lm-download="lm-relay-arm64">linux-arm64<span class="lm-download-count" data-lm-stat="lm-relay-arm64">–</span></a>
 
 ---
 
