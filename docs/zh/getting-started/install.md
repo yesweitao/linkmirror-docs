@@ -16,9 +16,9 @@
 
 - **安装包名称**：`lm-2.6.3-arm64-v8a.apk`
 - **适用版本**：LinkMirror `v2.6.3`（`arm64-v8a` 生产包）
-- **SHA-256 校验值**：`e4784814e7444568b40710fa28df23e5e2073daee4c4d0140704765408a6f856`
+- **SHA-256 校验值**：`5481a987f87d9e8268ee712ac7928d7713187b2e69b08cdcfc4892ac9720825e`
 
-<a class="md-button md-button--primary" href="../../downloads/lm-2.6.3-arm64-v8a.apk?rev=0fb1bc8" data-lm-download="lm-apk-v263b">下载 lm-2.6.3-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v263b">–</span></a>
+<a class="md-button md-button--primary" href="../../downloads/lm-2.6.3-arm64-v8a.apk?rev=5481a98" data-lm-download="lm-apk-v263b">下载 lm-2.6.3-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v263b">–</span></a>
 
 !!! note "安装提示"
     在浏览器下载完成后点击 APK 安装；若系统提示「未知来源应用」，请在系统设置中允许当前浏览器或文件管理器安装未知应用。
