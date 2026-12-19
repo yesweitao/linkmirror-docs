@@ -26,7 +26,7 @@
 
 ### 4. 在 Fastboot 终端刷写分区
 
-1. 切到 **「终端」** 页，点击左上角 **「终端控制」** 下拉菜单，选择 **「Fastboot 硬件直连」**。
+1. 切到 **「终端」** 页，点击顶栏左侧的**添加设备**，选择 **「Fastboot 硬件直连」**。
 2. 点击右上角 `⋮ → 命令宏`，在分类中选择 **「Fastboot刷机」** 或 **「刷机救砖」** 一键填入常用指令，或直接输入完整命令：
    - 查看当前活动槽位：`fastboot getvar current-slot`
    - 解锁 Bootloader（视厂商而定）：`fastboot flashing unlock` 或 `fastboot oem unlock`

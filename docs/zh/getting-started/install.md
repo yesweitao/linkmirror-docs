@@ -16,7 +16,7 @@
 
 - **安装包名称**：`lm-2.6.3-arm64-v8a.apk`
 - **适用版本**：LinkMirror `v2.6.3`（`arm64-v8a` 生产包）
-- **SHA-256 校验值**：`b47250f242bde7a294b0bc266e8a79f8fe6b7466a31f7bce658df5fb235aa04b`
+- **SHA-256 校验值**：`e4784814e7444568b40710fa28df23e5e2073daee4c4d0140704765408a6f856`
 
 <a class="md-button md-button--primary" href="../../downloads/lm-2.6.3-arm64-v8a.apk" data-lm-download="lm-apk-v263b">下载 lm-2.6.3-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v263b">–</span></a>
 
