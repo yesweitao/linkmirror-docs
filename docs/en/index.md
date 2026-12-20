@@ -9,5 +9,5 @@
 
 ## Quick Links
 
-- **Latest Android APK (`v2.6.3`, `arm64-v8a`)**: <a href="../downloads/lm-2.6.3-arm64-v8a.apk?rev=5481a98" data-lm-download="lm-apk-v263b">Download lm-2.6.3-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v263b">–</span></a>
+- **Latest Android APK (`v2.6.3`, `arm64-v8a`)**: <a href="../downloads/lm-2.6.3-arm64-v8a.apk?rev=ef287a9" data-lm-download="lm-apk-v263b">Download lm-2.6.3-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v263b">–</span></a>
 - **Contact & Feedback**: `weitaosall@gmail.com`
