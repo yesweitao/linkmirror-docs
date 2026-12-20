@@ -6,7 +6,7 @@
 
 ## 立即下载
 
-- **Android 客户端（`v2.6.3` / `arm64-v8a`）**：<a class="md-button md-button--primary" href="downloads/lm-2.6.3-arm64-v8a.apk?rev=ef287a9" data-lm-download="lm-apk-v263b">下载 lm-2.6.3-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v263b">–</span></a>
+- **Android 客户端（`v2.6.4` / `arm64-v8a`，更新日期：`2026-12-20`）**：<a class="md-button md-button--primary" href="downloads/lm-2.6.4-arm64-v8a.apk?rev=3f2b2a3" data-lm-download="lm-apk-v264">下载 lm-2.6.4-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v264">–</span></a>
 - **中继服务端二进制（`v2.3.0`）**：<a href="downloads/linkmirror-relay-linux-amd64" data-lm-download="lm-relay-amd64">linux-amd64<span class="lm-download-count" data-lm-stat="lm-relay-amd64">–</span></a> · <a href="downloads/linkmirror-relay-linux-arm64" data-lm-download="lm-relay-arm64">linux-arm64<span class="lm-download-count" data-lm-stat="lm-relay-arm64">–</span></a>
 
 ---
@@ -19,7 +19,7 @@
 
     ---
 
-    下载最新安装包 `v2.6.3`，了解主控端与被控端角色分工、权限配置与五页导航。
+    下载最新安装包 `v2.6.4`（2026-12-20），了解主控端与被控端角色分工、权限配置与五页导航。
 
     [:octicons-arrow-right-24: 前往快速开始](getting-started/index.md)
 
@@ -99,4 +99,4 @@ flowchart LR
 ```
 
 !!! tip "最新版本下载"
-    当前最新生产版本为 **LinkMirror v2.6.3（`arm64-v8a`）**，可直接从文档站下载 APK：[前往下载与安装](getting-started/install.md)。
+    当前最新生产版本为 **LinkMirror v2.6.4（`arm64-v8a`，更新于 `2026-12-20`）**，可直接从文档站下载 APK：[前往下载与安装](getting-started/install.md)。
