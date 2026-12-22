@@ -9,6 +9,6 @@
 
 ## Quick Links
 
-- **Latest Android APK (`v2.6.4`, `arm64-v8a`, updated `2026-12-22`)**: <a href="../downloads/lm-2.6.4-arm64-v8a.apk?rev=54f47e9" data-lm-download="lm-apk-v264">Download lm-2.6.4-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v264">–</span></a>
-- **Highlights**: Fixes APK overwrite-install timeout over Relay/P2P links, drops embedded `tsnet` (-5 MB APK) in favor of Relay virtual mesh (`10.248.0.0/16`) + WebRTC P2P, and adds MCP OAuth 2.1 (PKCE S256), headless virtual-display Agent loop, and self-healing UI Skill templates.
+- **Latest Android APK (`v2.6.4`, `arm64-v8a`, updated `2026-12-22`)**: <a href="../downloads/lm-2.6.4-arm64-v8a.apk?rev=e13dc80" data-lm-download="lm-apk-v264">Download lm-2.6.4-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v264">–</span></a>
+- **Highlights**: Adds MCP `SKILL.md` constraint skills & scripts (5 built-in defaults, exposed via `initialize.instructions`, `prompts`, `resources`, and `tool_search` filtering), fixes APK overwrite-install timeout over Relay/P2P links, drops embedded `tsnet` (-5 MB APK), and adds MCP OAuth 2.1 (PKCE S256) and headless virtual-display Agent loop.
 - **Contact & Feedback**: `weitaosall@gmail.com`

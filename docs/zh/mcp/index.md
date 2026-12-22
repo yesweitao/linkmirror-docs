@@ -7,5 +7,5 @@ LinkMirror 内置符合 **MCP（Model Context Protocol，Streamable HTTP + JSON-
 ## 本章导航
 
 - [服务启停与四大接入渠道](setup-and-channels.md)：开启服务、获取 Bearer 令牌，以及通过 ADB 转发、局域网、Tailscale 专网或 Relay 虚拟网接入。
-- [工具能力、作用域与外部聚合](tools-and-security.md)：了解核心版（11 工具）/ 完整版（17 工具）策略、大输出资源引用、外部 MCP 聚合、设备与目录锁定和人工审批。
+- [工具能力、作用域与外部聚合](tools-and-security.md)：了解核心版（11 工具）/ 完整版（18 工具）策略、`SKILL.md` 约束技能与脚本、大输出资源引用、外部 MCP 聚合、设备与目录锁定和人工审批。
 - [客户端接入示例](clients.md)：Cursor / Claude Code JSON 配置与命令行连通性验证方法。
