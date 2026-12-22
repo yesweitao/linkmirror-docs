@@ -9,6 +9,6 @@
 
 ## Quick Links
 
-- **Latest Android APK (`v2.6.4`, `arm64-v8a`, updated `2026-12-22`)**: <a href="../downloads/lm-2.6.4-arm64-v8a.apk?rev=730b683" data-lm-download="lm-apk-v264">Download lm-2.6.4-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v264">–</span></a>
-- **Highlights**: Adds MCP `SKILL.md` constraint skills & scripts (5 built-in defaults, manual create, `.md`/`.zip` file import, and GitHub URL import; exposed via `initialize.instructions`, `prompts`, `resources`, and `tool_search` filtering), fixes APK overwrite-install timeout over Relay/P2P links, drops embedded `tsnet` (-5 MB APK), and adds MCP OAuth 2.1 (PKCE S256).
+- **Latest Android APK (`v2.6.4`, `arm64-v8a`, updated `2026-12-22`)**: <a href="../downloads/lm-2.6.4-arm64-v8a.apk?rev=097a962" data-lm-download="lm-apk-v264">Download lm-2.6.4-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v264">–</span></a>
+- **Highlights**: Unifies stream configuration to the remote screen with per-device memory and link-aware adaptive defaults (auto-cleared on device deletion), improves Relay streaming quality/pacing (unclamped P-frame QP, 40ms UDP fragment pacing, 512KB loopback buffer, WAN congestion ceiling), removes legacy Tailscale category from Web Console, and strengthens MCP `device-debug-sop` v1.1 to prioritize background virtual displays.
 - **Contact & Feedback**: `weitaosall@gmail.com`

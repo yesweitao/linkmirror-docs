@@ -19,7 +19,7 @@
 - **`SKILL.md` 约束技能与配套脚本（内置 5 条默认技能）**：
   当接入大量第三方 MCP 工具后，可在 MCP **「技能 → 约束技能」** 中通过 `SKILL.md`（Frontmatter + Markdown SOP）收口允许工具范围、优先顺序、禁用项与敏感操作确认门禁，并可挂接本地/Termux/ADB/SSH 预处理脚本减少模型数据搬运：
   - `third-party-triage`（第三方 MCP 工具收口与路由，附 `filter_summary.py`）
-  - `device-debug-sop`（多步联调与排查 SOP，附 `diag_summary.sh`）
+  - `device-debug-sop` v1.1（多步联调与排查 SOP：优先后台虚拟屏打开目标应用与快捷接口，非必要不打开客户端前台，附 `diag_summary.sh`）
   - `build-artifact-verify`（构建产物校验与部署 SOP，附 `artifact_check.sh`）
   - `format-safety-gate`（格式检查与敏感操作确认门禁，附 `precheck_text.py`）
   - `local-script-offload`（跨工具与本地脚本预处理，附 `log_digest.py`）
