@@ -6,8 +6,23 @@
 2. 在 **「服务与认证」** 页签打开 **服务总开关**（默认端口 `8765`，可在合法端口范围内按需修改）。
 3. 复制页面自动生成的 **Bearer 令牌**（可随时点击重置重新签发）。
 
-!!! danger "强制 Bearer 鉴权"
-    MCP 服务端所有请求强制要求请求头携带 `Authorization: Bearer <令牌>`，不存在免鉴权分支。令牌等同于设备控制权限，请勿提交到公开仓库或泄露给他人。
+!!! danger "强制 Bearer 鉴权与 OAuth 2.1"
+    MCP 服务端所有请求强制要求请求头携带 `Authorization: Bearer <令牌>`（支持静态主令牌或 OAuth 2.1 短效作用域令牌），不存在免鉴权分支。令牌等同于设备控制权限，请勿提交到公开仓库或泄露给他人。
+
+## OAuth 2.1 标准远程授权
+
+MCP 服务端已内置轻量 OAuth 2.1 授权端点（支持 PKCE `S256`、`refresh_token` 轮换与按作用域隔离）：
+
+| 端点 | 方法 | 说明 |
+|---|---|---|
+| `/.well-known/oauth-protected-resource` | `GET` | RFC 9728 受保护资源元数据 |
+| `/.well-known/oauth-authorization-server` | `GET` | RFC 8414 授权服务器元数据 |
+| `/oauth/authorize` | `POST` | 校验管理员主令牌后签发 PKCE `S256` 授权码 |
+| `/oauth/token` | `POST` | 授权码兑换短效 `access_token` 与轮换 `refresh_token` |
+| `/oauth/revoke` | `POST` | RFC 7009 即时吊销访问令牌或刷新令牌 |
+
+- 支持三种作用域：`mcp:read`、`mcp:write`、`mcp:danger`，服务端在每次 `tools/call` 时按工具风险档位实时校验，越权返回 `insufficient_scope`。
+- 未鉴权访问 `POST /mcp` 时返回 `401` 并携带 `WWW-Authenticate: Bearer resource_metadata="..."` 引导标准 MCP 客户端自动发现授权服务器。
 
 ---
 

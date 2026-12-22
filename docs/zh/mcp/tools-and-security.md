@@ -10,8 +10,12 @@
   - `content`：`clipboard`、`notify`
   - `security`：`input_secret`、`device_unlock`、`fastboot`
   - `async`：`task`
-- **完整版（17 个工具）**：
-  如果希望 AI 客户端连接时一次性看到全部 17 个内置工具，可在 MCP 页面 **「工具暴露策略」** 中切换为 **「完整版」**（客户端也可通过请求参数 `?profile=consolidated` 或请求头 `X-MCP-Profile: consolidated` 动态覆盖）。
+- **完整版（18 个工具）**：
+  如果希望 AI 客户端连接时一次性看到全部 18 个内置工具，可在 MCP 页面 **「工具暴露策略」** 中切换为 **「完整版」**（客户端也可通过请求参数 `?profile=consolidated` 或请求头 `X-MCP-Profile: consolidated` 动态覆盖；完整版额外包含 `sandbox` 分组的 `termux` 工具）。
+- **后台虚拟屏 Agent 闭环（不抢前台）**：
+  通过 `device` 的 `virtual_start` / `virtual_status` / `virtual_stop` 动作可在设备后台创建独立虚拟显示屏运行目标应用，并将 `ui(dump/tap/type)`、`screen(shot)` 与 `input -d` 作用域绑定至该虚拟屏，不打断用户 Display 0 前台使用。
+- **Skill 混合自愈模板**：
+  `ui` 工具新增 `export_skill`（导出脱敏模板，清除 `secret` 参数默认值）、`import_skill` 与 `patch_skill`（按 `step_id` 热修锚点）。回放时支持 `verify_after` 状态断言；当无障碍节点漂移或被屏蔽时，自动回退 OCR 视觉定位（`ocr_heal`）并在断言失败时返回紧凑候选锚点提示。
 - **大输出分页引用（Resources）**：
   当日志抓取或长文件读取超过单次返回阈值时，结果会自动保存为 `linkmirror://ref/...` 引用句柄，AI 客户端可通过 `read_ref`（支持分段与正则过滤）或标准 `resources/list` / `resources/read` 协议按需读取。
 

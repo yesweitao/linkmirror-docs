@@ -1,4 +1,11 @@
-# Tailscale 专网（免 VPN）
+# Tailscale 专网（系统节点兼容）
+
+!!! info "v2.6.4 架构变更说明"
+    当前生产包已移除内置 `tsnet` 用户态节点（安装包瘦身约 5 MB，纯媒体/WebRTC 桥接独立为 `liblm_rtc.so`）。跨公网设备互通默认推荐 **自建 Relay 中继 + WebRTC P2P + 虚拟网 `10.248.0.0/16`**；若你已有 Tailscale / Headscale 网络，请在设备系统上安装官方或开源 Tailscale 客户端，LinkMirror 会自动识别 `100.64.0.0/10` 网段并启用广域优化参数。
+
+---
+
+## 原有内置专网使用指引（历史存档）
 
 LinkMirror 在应用内部集成了纯用户态的 Tailscale 节点，支持连接 **Tailscale 官方控制面** 或 **自建开源 Headscale**。
 
