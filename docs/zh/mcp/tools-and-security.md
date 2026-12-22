@@ -23,7 +23,7 @@
   - `build-artifact-verify`（构建产物校验与部署 SOP，附 `artifact_check.sh`）
   - `format-safety-gate`（格式检查与敏感操作确认门禁，附 `precheck_text.py`）
   - `local-script-offload`（跨工具与本地脚本预处理，附 `log_digest.py`）
-  启用的技能会同步注入 `initialize.instructions`，并通过标准 `prompts/list` & `prompts/get`、`resources/list` & `resources/read`（`linkmirror://skill/<id>` 及 `/script/<name>`）与 `tool_search(action="skills|skill_read|skill_run")` 或 `tool_search(action="search", skill="<id>")` 暴露给 AI 客户端。
+  启用的技能会同步注入 `initialize.instructions`，并通过标准 `prompts/list` & `prompts/get`、`resources/list` & `resources/read`（`linkmirror://skill/<id>` 及 `/script/<name>`）与 `tool_search(action="skills|skill_read|skill_run|skill_import")` 或 `tool_search(action="search", skill="<id>")` 暴露给 AI 客户端。界面内支持 **手动添加**、**文件导入**（`.md` 或含 `scripts/` 的 `.zip` 技能包）与 **GitHub 导入**（支持 `raw`/`blob`/`tree`/`repo` 链接及 `owner/repo[/path]` 简写，可选临时 Token，不落盘）。
 - **大输出分页引用（Resources）**：
   当日志抓取或长文件读取超过单次返回阈值时，结果会自动保存为 `linkmirror://ref/...` 引用句柄，AI 客户端可通过 `read_ref`（支持分段与正则过滤）或标准 `resources/list` / `resources/read` 协议按需读取。
 
