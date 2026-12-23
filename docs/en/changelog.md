@@ -13,6 +13,11 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 - **Fixed Right-Pane "Local Storage" Direct Navigation in File Card**:
   - Fixed switching from system root `/` to **Local Storage** (`/storage/emulated/0`) staying stuck on `/` due to reusing the remembered path, and fixed the empty-state "Return to local storage" button.
   - Fixed the breadcrumb misleadingly displaying "Internal Storage" when viewing `/`.
+- **Fixed Touch Stall and Reversal Jitter on Rapid Swipe-Back**:
+  - Pinned each gesture to a single transport channel and removed cross-channel TCP `reset` vs. UDP `DOWN` races; cleared both single- and multi-touch coalescing slots on new gestures and resets.
+  - Updated `TouchServer` to check active gesture state before advancing sequence gates (preventing orphan `MOVE` events from dropping delayed `DOWN`), preserve controller relative `eventTime` deltas for accurate fling velocity, and retain direction-reversal turning points.
+- **Fixed Settings and MCP Edge-Overscroll Pause & Rebound Stutter**:
+  - Disabled default stretch overscroll on Settings and MCP (portrait and landscape) to match Connection, Terminal, Files, Apps, and dialogs inside the frosted backdrop container.
 
 ---
 
