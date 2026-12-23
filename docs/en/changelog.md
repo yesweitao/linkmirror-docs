@@ -6,6 +6,9 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 
 ## v2.6.4 (2026-12-22)
 
+- **Terminal Text Input & Draft Persistence**:
+  - Added a **Text Input** dialog to the terminal dropdown menu (auto-focused multi-line input, CJK IME and Bracketed Paste friendly, optional "Press Enter after send").
+  - Persists unsent drafts across dialog dismissal, terminal disconnect/tab close, and app restarts; clears automatically on Send or Clear.
 - **Backup & Restore Upgrade (No Root Required)**:
   - Encrypted backups now include **ADB historical connection credentials (RSA private key & X.509 certificate)** with signature verification and immediate in-memory reload on restore — reconnect to previously authorized devices without re-authorizing or restarting (root is only needed when directly reading/writing a target device's system `/data/misc/adb/adb_keys`).
   - Fixed cross-device secret loss: secrets encrypted with the device-bound Android Keystore (SSH keys/passwords, relay token, MCP Bearer/upstream tokens, WHIP token) are now decrypted into the passphrase-protected `AES-256-GCM` backup envelope on export and re-encrypted into the destination device's Keystore on import.
