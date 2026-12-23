@@ -3,15 +3,24 @@
   var DATA = {
     zh: {
       title: "版本更新记录",
-      latest: "最新 v2.6.4",
+      latest: "最新 v2.6.5",
       fullLabel: "查看完整更新日志 →",
       hint: "按 Esc 或点击遮罩关闭",
       closeLabel: "关闭",
       entries: [
         {
-          version: "v2.6.4",
+          version: "v2.6.5",
           date: "2026-12-22",
           latest: true,
+          items: [
+            "修复中继 CH_VIDEO UDP 分片节拍积压休眠阻塞与快车道 AES-GCM 多线程竞争，复用 HMAC-SHA256 降低每包分配开销。",
+            "中继客户端新增持久化本机端口转发（如 10.248.0.4:8765 映射至 127.0.0.1:18765），方便浏览器直接访问远端 MCP 等服务。",
+            "中继弹窗「代理与路由 (SOCKS5 / HTTP)」改为默认折叠卡片，单行展示状态与转发数。",
+          ],
+        },
+        {
+          version: "v2.6.4",
+          date: "2026-12-22",
           items: [
             "加密备份新增 ADB 历史连接凭证（RSA 私钥与 X.509 证书）导出与热重载恢复，免 Root 直连历史授权设备。",
             "修复跨设备恢复凭据丢失：SSH 私钥/口令、中继令牌、MCP 与 WHIP 令牌在备份外壳内可跨机迁移，导入后重加密进目标机 Keystore。",
@@ -70,15 +79,24 @@
     },
     en: {
       title: "Release Changelog",
-      latest: "Latest v2.6.4",
+      latest: "Latest v2.6.5",
       fullLabel: "View full changelog →",
       hint: "Press Esc or click backdrop to close",
       closeLabel: "Close",
       entries: [
         {
-          version: "v2.6.4",
+          version: "v2.6.5",
           date: "2026-12-22",
           latest: true,
+          items: [
+            "Fixed Relay CH_VIDEO UDP pacing backlog stalls, eliminated FastLane AES-GCM TX race, and reused HMAC-SHA256 on the hot path.",
+            "Added persistent Relay local port forwarding (e.g., 10.248.0.4:8765 -> 127.0.0.1:18765) so browsers can access peer MCP endpoints directly.",
+            "Converted Relay Proxy & Routing (SOCKS5 / HTTP) into a default-collapsed card with a compact summary.",
+          ],
+        },
+        {
+          version: "v2.6.4",
+          date: "2026-12-22",
           items: [
             "Encrypted backups now include ADB connection credentials (RSA key & X.509 cert) with hot reload on restore — no root required.",
             "Fixed cross-device secret loss: Keystore-bound SSH/relay/MCP/WHIP secrets now travel inside the passphrase-encrypted backup and re-encrypt on import.",

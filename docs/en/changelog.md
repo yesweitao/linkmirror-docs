@@ -4,6 +4,19 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 
 ---
 
+## v2.6.5 (2026-12-22)
+
+- **Relay Streaming Smoothness Fixes**:
+  - Fixed `ScreenServer` `CH_VIDEO` UDP fragment pacing stacking sleep delays under backlog (now paces only when the send queue is empty within the target frame budget, drains backlogs immediately, and keeps `LMST` telemetry flowing).
+  - Optimized `FastLaneUdpEndpoint` by reusing `HMAC-SHA256` instances with zero-copy verification on the RX hot path and synchronizing `txCipher`/`txMac`/sequence across TX, PING, and PONG threads to eliminate AES-GCM races.
+- **Relay Persistent Local Port Forwarding**:
+  - Added persistent local port forwarding rules (`127.0.0.1:<localPort>` -> virtual mesh / subnet target via `LMUX1`, independent of the SOCKS5/HTTP toggle), enabling mobile browsers to open peer MCP endpoints such as `http://10.248.0.x:8765/mcp` via localhost.
+  - Added quick-pick online virtual peer chips, smart default port mapping (`8765` -> `18765`), and one-tap URL copy.
+- **Relay Dialog Polish**:
+  - Converted the **Proxy & Routing (SOCKS5 / HTTP)** section into a collapsible card (collapsed by default) with a compact status/count summary.
+
+---
+
 ## v2.6.4 (2026-12-22)
 
 - **Terminal Text Input & Draft Persistence**:

@@ -11,7 +11,7 @@ description: LinkMirror 是 Android ADB 远程助手、SSH 终端管理器与 AI
 
 ## 立即下载
 
-- **Android 客户端（`v2.6.4` / `arm64-v8a`，更新日期：`2026-12-22`）**：<a class="md-button md-button--primary" href="downloads/lm-2.6.4-arm64-v8a.apk?rev=63b649c" data-lm-download="lm-apk-v264">下载 lm-2.6.4-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v264">–</span></a> <a class="md-button" href="changelog/" data-lm-changelog="1">版本更新记录</a>
+- **Android 客户端（`v2.6.5` / `arm64-v8a`，更新日期：`2026-12-22`）**：<a class="md-button md-button--primary" href="downloads/lm-2.6.5-arm64-v8a.apk?rev=6659178" data-lm-download="lm-apk-v265">下载 lm-2.6.5-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v265">–</span></a> <a class="md-button" href="changelog/" data-lm-changelog="1">版本更新记录</a>
 - **中继服务端二进制（`v2.3.0`）**：<a href="downloads/linkmirror-relay-linux-amd64" data-lm-download="lm-relay-amd64">linux-amd64<span class="lm-download-count" data-lm-stat="lm-relay-amd64">–</span></a> · <a href="downloads/linkmirror-relay-linux-arm64" data-lm-download="lm-relay-arm64">linux-arm64<span class="lm-download-count" data-lm-stat="lm-relay-arm64">–</span></a>
 
 ---
@@ -24,7 +24,7 @@ description: LinkMirror 是 Android ADB 远程助手、SSH 终端管理器与 AI
 
     ---
 
-    下载最新安装包 `v2.6.4`（2026-12-22），了解主控端与被控端角色分工、权限配置与五页导航。
+    下载最新安装包 `v2.6.5`（2026-12-22），了解主控端与被控端角色分工、权限配置与五页导航。
 
     [:octicons-arrow-right-24: 前往快速开始](getting-started/index.md)
 
@@ -104,4 +104,4 @@ flowchart LR
 ```
 
 !!! tip "最新版本下载"
-    当前最新生产版本为 **LinkMirror v2.6.4（`arm64-v8a`，更新于 `2026-12-22`）**，可直接从文档站下载 APK：[前往下载与安装](getting-started/install.md) · [查看版本更新记录](changelog.md){ data-lm-changelog="1" }。本次更新新增终端 **「文本输入」** 弹窗与未发送草稿持久化，在加密备份中新增 **ADB 历史连接凭证（RSA 私钥与 X.509 证书，免 Root）** 导出与热重载恢复、修复跨设备凭据迁移、覆盖每设备投屏参数记忆，并统一远程投屏配置、优化中继推流画质与加强 MCP 技能约束。
+    当前最新生产版本为 **LinkMirror v2.6.5（`arm64-v8a`，更新于 `2026-12-22`）**，可直接从文档站下载 APK：[前往下载与安装](getting-started/install.md) · [查看版本更新记录](changelog.md){ data-lm-changelog="1" }。本次更新修复中继 `CH_VIDEO` UDP 分片节拍导致的发送队列阻塞掉帧与快车道 AES-GCM 多线程竞争、复用 HMAC-SHA256 降低每包分配开销，新增持久化 **本机端口转发**（将 `10.248.0.x` 等虚拟网/内网服务映射至 `127.0.0.1` 供浏览器直接访问 MCP 等页面），并将中继弹窗 **「代理与路由 (SOCKS5 / HTTP)」** 改为默认折叠卡片。
