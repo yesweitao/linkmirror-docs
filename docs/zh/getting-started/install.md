@@ -20,7 +20,7 @@
 - **安装包体积**：约 `19.6 MiB`（`20,540,794` 字节；已移除内置 `tsnet` 运行时，较旧版瘦身约 5 MB）
 - **SHA-256 校验值**：`700cffda3afcdf2c6a9a12248cee2845bbbfc2c1138802bac301bb0455795c37`
 
-<a class="md-button md-button--primary" href="../../downloads/lm-2.6.7-arm64-v8a.apk?rev=700cffd" data-lm-download="lm-apk-v267">下载 lm-2.6.7-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v267">–</span></a> <a class="md-button" href="../../downloads/lm-view-hook-1.0.0.apk?rev=df22fbe">下载 ViewHook LSPosed 模块（44KB）</a> <a class="md-button" href="../../changelog/" data-lm-changelog="1">版本更新记录</a>
+<a class="md-button md-button--primary" href="../../downloads/lm-2.6.7-arm64-v8a.apk?rev=700cffd" data-lm-download="lm-apk-v267">下载 lm-2.6.7-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v267">–</span></a> <a class="md-button" href="../../downloads/lm-view-hook-1.0.0.apk?rev=570188a">下载 ViewHook LSPosed 模块（44KB）</a> <a class="md-button" href="../../changelog/" data-lm-changelog="1">版本更新记录</a>
 
 !!! note "安装提示"
     在浏览器下载完成后点击 APK 安装；若系统提示「未知来源应用」，请在系统设置中允许当前浏览器或文件管理器安装未知应用。
