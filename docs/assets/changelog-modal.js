@@ -3,15 +3,23 @@
   var DATA = {
     zh: {
       title: "版本更新记录",
-      latest: "最新 v2.6.7",
+      latest: "最新 v2.6.8",
       fullLabel: "查看完整更新日志 →",
       hint: "按 Esc 或点击遮罩关闭",
       closeLabel: "关闭",
       entries: [
         {
-          version: "v2.6.7",
+          version: "v2.6.8",
           date: "2026-12-23",
           latest: true,
+          items: [
+            "设置页新增「版本更新」功能，支持自动/手动双模式从文档站拉取新版 APK，内置 SHA-256 校验、包名/版本号核验及 Fake-IP 代理 DoH+SNI 回退。",
+            "修复终端「文件」卡片右边栏从系统根目录 `/` 切换至「本机存储（/storage/emulated/0）」无法直达的问题，并修正 `/` 面包屑显示。",
+          ],
+        },
+        {
+          version: "v2.6.7",
+          date: "2026-12-23",
           items: [
             "新增独立 LSPosed/Xposed 伴侣模块 LinkMirror ViewHook（~44KB，免重启、免系统框架作用域），直读 ViewRootImpl/WindowManagerGlobal（含 Compose 语义树）并支持 onPause 防串台。",
             "本机与远程「布局分析」工具栏新增 Hook 档位（Hook / 无障碍 / OCR / 混合），状态栏实时显示来源与耗时。",
@@ -97,15 +105,23 @@
     },
     en: {
       title: "Release Changelog",
-      latest: "Latest v2.6.7",
+      latest: "Latest v2.6.8",
       fullLabel: "View full changelog →",
       hint: "Press Esc or click backdrop to close",
       closeLabel: "Close",
       entries: [
         {
-          version: "v2.6.7",
+          version: "v2.6.8",
           date: "2026-12-23",
           latest: true,
+          items: [
+            "Added in-app App Update in Settings (Auto/Manual modes) fetching from docs version.json with HTTPS, SHA-256 check, and Fake-IP DoH+SNI fallback.",
+            "Fixed right-pane Local Storage shortcut staying stuck at / in the Files card, and corrected the / breadcrumb label.",
+          ],
+        },
+        {
+          version: "v2.6.7",
+          date: "2026-12-23",
           items: [
             "Added standalone LSPosed/Xposed companion module LinkMirror ViewHook (~44KB, no reboot or system scope) reading ViewRootImpl/WindowManagerGlobal directly with Compose support and onPause staleness guard.",
             "Added the Hook mode tab to both local and remote Layout Inspectors with live source and latency readouts.",

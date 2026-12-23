@@ -1,0 +1,11 @@
+{
+  "version": "2.6.8",
+  "versionCode": 268,
+  "releaseDate": "2026-12-23",
+  "apkFile": "lm-2.6.8-arm64-v8a.apk",
+  "apkUrl": "https://ttlog.eu.org/downloads/lm-2.6.8-arm64-v8a.apk?rev=f6399df",
+  "sizeBytes": 20585850,
+  "sha256": "f6399df52372e0c3f7c676c6dfb1f3a109c4442ed26133c72252d0b616b2a870",
+  "changelog": "新增客户端「版本更新」（自动/手动双模式、SHA-256 校验与 Fake-IP DoH+SNI 回退）；修复「文件」卡片右边栏「本机存储」无法直达切换与 `/` 面包屑显示。",
+  "changelogEn": "Added in-app App Update (Auto/Manual modes, SHA-256 verification, Fake-IP DoH+SNI fallback); fixed right-pane Local Storage direct switch and / breadcrumb in Files card."
+}

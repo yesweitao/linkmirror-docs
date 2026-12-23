@@ -4,6 +4,18 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 
 ---
 
+## v2.6.8 (2026-12-23)
+
+- **In-App Software Update (Auto / Manual Modes)**:
+  - Added the **App Update** entry and dialog in Settings backed by the static docs manifest `downloads/version.json`.
+  - Supports **Auto** (throttled 6h launch check with Wi-Fi prefetch and cellular prompt) and **Manual** (check/download only on demand) modes.
+  - Enforces HTTPS, fail-closed SHA-256 verification, and package/versionCode checks before launching the installer, with built-in DoH + SNI fallback for TUN Fake-IP proxy environments.
+- **Fixed Right-Pane "Local Storage" Direct Navigation in File Card**:
+  - Fixed switching from system root `/` to **Local Storage** (`/storage/emulated/0`) staying stuck on `/` due to reusing the remembered path, and fixed the empty-state "Return to local storage" button.
+  - Fixed the breadcrumb misleadingly displaying "Internal Storage" when viewing `/`.
+
+---
+
 ## v2.6.7 (2026-12-23)
 
 - **Standalone Xposed/LSPosed Companion Module (`lm-view-hook-1.0.0.apk`, ~44KB)**:
