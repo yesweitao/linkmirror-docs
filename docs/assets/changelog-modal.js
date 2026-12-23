@@ -1,0 +1,299 @@
+/* LinkMirror docs changelog modal popup (zero dependencies, zh/en aware). */
+(function () {
+  var DATA = {
+    zh: {
+      title: "版本更新记录",
+      latest: "最新 v2.6.4",
+      fullLabel: "查看完整更新日志 →",
+      hint: "按 Esc 或点击遮罩关闭",
+      closeLabel: "关闭",
+      entries: [
+        {
+          version: "v2.6.4",
+          date: "2026-12-22",
+          latest: true,
+          items: [
+            "加密备份新增 ADB 历史连接凭证（RSA 私钥与 X.509 证书）导出与热重载恢复，免 Root 直连历史授权设备。",
+            "修复跨设备恢复凭据丢失：SSH 私钥/口令、中继令牌、MCP 与 WHIP 令牌在备份外壳内可跨机迁移，导入后重加密进目标机 Keystore。",
+            "备份覆盖每设备记忆投屏参数，导入前校验凭证防半恢复状态。",
+            "投屏参数统一收口至「远程」画面，按设备记忆（删设备即清除）并提供按链路自适应默认值。",
+            "中继推流优化：取消 P 帧 QP 硬夹钳、平滑 UDP 分片发包、512KB 回环缓冲、WAN P2P 三点拥塞限速；Web 控制台移除遗留 Tailscale 列表。",
+            "MCP 新增 SKILL.md 约束技能、配套脚本、5 条内置默认技能与文件/GitHub 导入；强化虚拟屏优先调试约束。",
+            "修复中继/P2P 覆盖安装超时与自更新看门狗，移除内置 tsnet 瘦身约 5 MB。",
+          ],
+        },
+        {
+          version: "v2.6.3",
+          date: "2026-12-16",
+          items: [
+            "统一终端设备标签，关闭单标签仅结束对应 Shell；优化远程控制栏、日志筛选与方向键连发。",
+            "静谧微晶 2.1 磨砂玻璃扩展至全站，修复 MCP 按钮 RenderNode 崩溃。",
+            "OCR/扫码/人脸检测轻量化替换（NCNN + PP-OCRv3、ZXing Core、原生 FaceDetector）。",
+            "WebRTC 新增 TWCC/GCC/RTX/HEVC 轨道与 Unix IPC；加固 SSH/PTY 会话稳定性。",
+          ],
+        },
+        {
+          version: "v2.6.2",
+          date: "2026-12-14",
+          items: [
+            "完成双向实时语音对讲与音频链路保护。",
+            "稳定 ADB / 专网 / 中继链路下的触控与推流并发。",
+            "建立 5 层推流协议红线检查。",
+          ],
+        },
+        {
+          version: "v2.6.1",
+          date: "2026-12-11",
+          items: [
+            "新增画质锁定与 Web REMB 反馈隔离。",
+            "支持免 OBS 的 MediaMTX WHIP / WHEP 推拉流。",
+            "新增外部 HTTP MCP 服务聚合、tool_search 与 Termux 桥接。",
+          ],
+        },
+        {
+          version: "v2.6.0",
+          date: "2026-12-04",
+          items: [
+            "引入四通道 UDP FastLane（动态 XOR FEC）、Opus/AAC 压缩音频、VSync 有界平滑与蜂窝拥塞闭环。",
+            "中继服务端 v2.3.0：专有虚拟网 10.248.0.0/16、内置子网网关与桌面端 -client-proxy。",
+          ],
+        },
+        {
+          version: "v2.5.0",
+          date: "2026-12-01",
+          items: [
+            "手机横屏紧凑工作区与左侧微晶导航轨，五页自适应双栏布局。",
+            "内置 MCP 服务器上线（四大接入渠道、权限作用域锁与审批）。",
+          ],
+        },
+      ],
+    },
+    en: {
+      title: "Release Changelog",
+      latest: "Latest v2.6.4",
+      fullLabel: "View full changelog →",
+      hint: "Press Esc or click backdrop to close",
+      closeLabel: "Close",
+      entries: [
+        {
+          version: "v2.6.4",
+          date: "2026-12-22",
+          latest: true,
+          items: [
+            "Encrypted backups now include ADB connection credentials (RSA key & X.509 cert) with hot reload on restore — no root required.",
+            "Fixed cross-device secret loss: Keystore-bound SSH/relay/MCP/WHIP secrets now travel inside the passphrase-encrypted backup and re-encrypt on import.",
+            "Backups now include per-device remembered stream settings and validate credentials before mutating preferences.",
+            "Unified stream config in the remote screen with per-device memory (cleared on deletion) and link-aware defaults.",
+            "Improved Relay streaming (unclamped P-frame QP, smoothed UDP pacing, 512KB loopback buffer, WAN P2P congestion ceiling); removed legacy Tailscale list from Web Console.",
+            "Added MCP SKILL.md constraint skills, scripts, 5 built-in defaults, file/GitHub import, and virtual-display-first SOP v1.1.",
+            "Fixed Relay/P2P overwrite install timeouts and dropped embedded tsnet (~5 MB smaller APK).",
+          ],
+        },
+        {
+          version: "v2.6.3",
+          date: "2026-12-16",
+          items: [
+            "Unified terminal session tabs and improved remote controls, log filtering, and long-press/arrow repeat.",
+            "Calm Microcrystal 2.1 frosted glass polish and MCP button RenderNode crash fix.",
+            "Lightweight OCR/barcode/face stack (NCNN PP-OCRv3, ZXing Core, native FaceDetector).",
+            "WebRTC TWCC/GCC/RTX/HEVC track, Unix IPC, and hardened SSH/PTY sessions.",
+          ],
+        },
+        {
+          version: "v2.6.2",
+          date: "2026-12-14",
+          items: [
+            "Completed bidirectional low-latency voice intercom.",
+            "Stabilized simultaneous touch gestures and streaming across all links.",
+            "Added 5-layer protocol redline verification checks.",
+          ],
+        },
+        {
+          version: "v2.6.1",
+          date: "2026-12-11",
+          items: [
+            "Stream quality lock and Web REMB feedback isolation.",
+            "Zero-OBS MediaMTX WHIP/WHEP streaming.",
+            "Upstream HTTP MCP aggregation, tool_search, and Termux sandbox bridge.",
+          ],
+        },
+        {
+          version: "v2.6.0",
+          date: "2026-12-04",
+          items: [
+            "4-channel UDP FastLane (dynamic XOR FEC), Opus/AAC audio, bounded VSync pacing, and cellular congestion loop.",
+            "Relay Server v2.3.0 with virtual subnet 10.248.0.0/16 and desktop -client-proxy.",
+          ],
+        },
+        {
+          version: "v2.5.0",
+          date: "2026-12-01",
+          items: [
+            "Compact landscape workspace with side navigation rail and responsive layouts.",
+            "Embedded MCP server launch with four access channels and scope locks.",
+          ],
+        },
+      ],
+    },
+  };
+
+  var backdrop = null;
+  var lastTrigger = null;
+
+  function isEn() {
+    var lang = (document.documentElement.lang || "").toLowerCase();
+    return lang.indexOf("en") === 0 || location.pathname.indexOf("/en/") !== -1;
+  }
+
+  function fullPageHref(trigger) {
+    if (trigger && trigger.getAttribute("href")) return trigger.getAttribute("href");
+    return isEn() ? "/en/changelog/" : "/changelog/";
+  }
+
+  function buildModal(trigger) {
+    var copy = isEn() ? DATA.en : DATA.zh;
+    var overlay = document.createElement("div");
+    overlay.className = "lm-changelog-backdrop";
+    overlay.setAttribute("role", "dialog");
+    overlay.setAttribute("aria-modal", "true");
+    overlay.setAttribute("aria-labelledby", "lm-changelog-title");
+
+    var modal = document.createElement("div");
+    modal.className = "lm-changelog-modal";
+
+    var header = document.createElement("div");
+    header.className = "lm-changelog-header";
+
+    var titleWrap = document.createElement("div");
+    titleWrap.className = "lm-changelog-title-wrap";
+    var title = document.createElement("h2");
+    title.id = "lm-changelog-title";
+    title.className = "lm-changelog-title";
+    title.textContent = copy.title;
+    var badge = document.createElement("span");
+    badge.className = "lm-changelog-latest-badge";
+    badge.textContent = copy.latest;
+    titleWrap.appendChild(title);
+    titleWrap.appendChild(badge);
+
+    var closeBtn = document.createElement("button");
+    closeBtn.type = "button";
+    closeBtn.className = "lm-changelog-close";
+    closeBtn.setAttribute("aria-label", copy.closeLabel);
+    closeBtn.textContent = "×";
+    closeBtn.addEventListener("click", closeModal);
+
+    header.appendChild(titleWrap);
+    header.appendChild(closeBtn);
+
+    var body = document.createElement("div");
+    body.className = "lm-changelog-body";
+    copy.entries.forEach(function (entry) {
+      var card = document.createElement("section");
+      card.className = "lm-changelog-entry" + (entry.latest ? " is-latest" : "");
+
+      var head = document.createElement("div");
+      head.className = "lm-changelog-entry-head";
+      var ver = document.createElement("span");
+      ver.className = "lm-changelog-ver";
+      ver.textContent = entry.version;
+      var date = document.createElement("span");
+      date.className = "lm-changelog-date";
+      date.textContent = entry.date;
+      head.appendChild(ver);
+      head.appendChild(date);
+
+      var ul = document.createElement("ul");
+      ul.className = "lm-changelog-list";
+      entry.items.forEach(function (text) {
+        var li = document.createElement("li");
+        li.textContent = text;
+        ul.appendChild(li);
+      });
+
+      card.appendChild(head);
+      card.appendChild(ul);
+      body.appendChild(card);
+    });
+
+    var footer = document.createElement("div");
+    footer.className = "lm-changelog-footer";
+    var link = document.createElement("a");
+    link.className = "lm-changelog-full-link";
+    link.href = fullPageHref(trigger);
+    link.textContent = copy.fullLabel;
+    var hint = document.createElement("span");
+    hint.className = "lm-changelog-hint";
+    hint.textContent = copy.hint;
+    footer.appendChild(link);
+    footer.appendChild(hint);
+
+    modal.appendChild(header);
+    modal.appendChild(body);
+    modal.appendChild(footer);
+    overlay.appendChild(modal);
+
+    overlay.addEventListener("click", function (ev) {
+      if (ev.target === overlay) closeModal();
+    });
+    return overlay;
+  }
+
+  function onKeyDown(ev) {
+    if (ev.key === "Escape") closeModal();
+  }
+
+  function openModal(trigger) {
+    if (backdrop) closeModal();
+    lastTrigger = trigger || document.activeElement;
+    backdrop = buildModal(trigger);
+    document.body.appendChild(backdrop);
+    document.body.classList.add("lm-changelog-open");
+    document.addEventListener("keydown", onKeyDown);
+    requestAnimationFrame(function () {
+      if (backdrop) backdrop.classList.add("is-open");
+    });
+    var closeBtn = backdrop.querySelector(".lm-changelog-close");
+    if (closeBtn) closeBtn.focus();
+  }
+
+  function closeModal() {
+    if (!backdrop) return;
+    var node = backdrop;
+    backdrop = null;
+    node.classList.remove("is-open");
+    document.body.classList.remove("lm-changelog-open");
+    document.removeEventListener("keydown", onKeyDown);
+    setTimeout(function () {
+      if (node.parentNode) node.parentNode.removeChild(node);
+    }, 200);
+    if (lastTrigger && typeof lastTrigger.focus === "function") {
+      lastTrigger.focus();
+    }
+    lastTrigger = null;
+  }
+
+  function bindTriggers() {
+    document.querySelectorAll("[data-lm-changelog]").forEach(function (el) {
+      if (el.getAttribute("data-lm-changelog-bound") === "1") return;
+      el.setAttribute("data-lm-changelog-bound", "1");
+      el.addEventListener("click", function (ev) {
+        ev.preventDefault();
+        openModal(el);
+      });
+    });
+  }
+
+  function init() {
+    bindTriggers();
+    if (location.hash === "#changelog") {
+      openModal(document.querySelector("[data-lm-changelog]"));
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();

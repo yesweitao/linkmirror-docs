@@ -9,6 +9,6 @@
 
 ## Quick Links
 
-- **Latest Android APK (`v2.6.4`, `arm64-v8a`, updated `2026-12-22`)**: <a href="../downloads/lm-2.6.4-arm64-v8a.apk?rev=097a962" data-lm-download="lm-apk-v264">Download lm-2.6.4-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v264">–</span></a>
-- **Highlights**: Unifies stream configuration to the remote screen with per-device memory and link-aware adaptive defaults (auto-cleared on device deletion), improves Relay streaming quality/pacing (unclamped P-frame QP, 40ms UDP fragment pacing, 512KB loopback buffer, WAN congestion ceiling), removes legacy Tailscale category from Web Console, and strengthens MCP `device-debug-sop` v1.1 to prioritize background virtual displays.
+- **Latest Android APK (`v2.6.4`, `arm64-v8a`, updated `2026-12-22`)**: <a href="../downloads/lm-2.6.4-arm64-v8a.apk?rev=820fef1" data-lm-download="lm-apk-v264">Download lm-2.6.4-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v264">–</span></a> · <a href="changelog/" data-lm-changelog="1">Changelog</a>
+- **Highlights**: Encrypted backups now include ADB connection credentials (RSA key & X.509 cert) with hot reload and cross-device Keystore secret portability (no root required), plus per-device remembered stream settings; unifies stream configuration with link-aware defaults, improves Relay streaming quality/pacing, removes legacy Tailscale list from Web Console, and strengthens MCP `device-debug-sop` v1.1.
 - **Contact & Feedback**: `weitaosall@gmail.com`

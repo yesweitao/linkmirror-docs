@@ -6,7 +6,7 @@
 
 ## 立即下载
 
-- **Android 客户端（`v2.6.4` / `arm64-v8a`，更新日期：`2026-12-22`）**：<a class="md-button md-button--primary" href="downloads/lm-2.6.4-arm64-v8a.apk?rev=097a962" data-lm-download="lm-apk-v264">下载 lm-2.6.4-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v264">–</span></a>
+- **Android 客户端（`v2.6.4` / `arm64-v8a`，更新日期：`2026-12-22`）**：<a class="md-button md-button--primary" href="downloads/lm-2.6.4-arm64-v8a.apk?rev=820fef1" data-lm-download="lm-apk-v264">下载 lm-2.6.4-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v264">–</span></a> <a class="md-button" href="changelog/" data-lm-changelog="1">版本更新记录</a>
 - **中继服务端二进制（`v2.3.0`）**：<a href="downloads/linkmirror-relay-linux-amd64" data-lm-download="lm-relay-amd64">linux-amd64<span class="lm-download-count" data-lm-stat="lm-relay-amd64">–</span></a> · <a href="downloads/linkmirror-relay-linux-arm64" data-lm-download="lm-relay-arm64">linux-arm64<span class="lm-download-count" data-lm-stat="lm-relay-arm64">–</span></a>
 
 ---
@@ -99,4 +99,4 @@ flowchart LR
 ```
 
 !!! tip "最新版本下载"
-    当前最新生产版本为 **LinkMirror v2.6.4（`arm64-v8a`，更新于 `2026-12-22`）**，可直接从文档站下载 APK：[前往下载与安装](getting-started/install.md)。本次更新新增 MCP `SKILL.md` 约束技能与配套脚本（内置 5 条默认 SOP / 过滤 / 校验 / 预处理技能），支持 `prompts` / `resources` 与 `tool_search` 自动收口过滤，并修复中继 / P2P 覆盖安装超时、移除内置 `tsnet` 运行时瘦身约 5 MB。
+    当前最新生产版本为 **LinkMirror v2.6.4（`arm64-v8a`，更新于 `2026-12-22`）**，可直接从文档站下载 APK：[前往下载与安装](getting-started/install.md) · [查看版本更新记录](changelog/){ data-lm-changelog="1" }。本次更新在加密备份中新增 **ADB 历史连接凭证（RSA 私钥与 X.509 证书，免 Root）** 导出与热重载恢复、修复跨设备凭据迁移、覆盖每设备投屏参数记忆，并统一远程投屏配置、优化中继推流画质与加强 MCP 技能约束。

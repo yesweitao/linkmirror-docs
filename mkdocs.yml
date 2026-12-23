@@ -95,6 +95,7 @@ plugins:
             常见问题速查（FAQ）: FAQ & Troubleshooting
             隐私、加密与安全说明: Privacy, Encryption & Security
             版本与反馈: Release & Contact
+            更新日志: Changelog
 
 markdown_extensions:
   - admonition
@@ -130,9 +131,11 @@ extra:
 
 extra_css:
   - assets/download-stats.css
+  - assets/changelog-modal.css
 
 extra_javascript:
   - assets/download-stats.js
+  - assets/changelog-modal.js
 
 nav:
   - 概览: index.md
@@ -178,4 +181,5 @@ nav:
       - troubleshooting/index.md
       - 常见问题速查（FAQ）: troubleshooting/faq.md
       - 隐私、加密与安全说明: troubleshooting/privacy-security.md
+      - 更新日志: changelog.md
       - 版本与反馈: troubleshooting/feedback.md

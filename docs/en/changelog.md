@@ -1,0 +1,73 @@
+# Changelog
+
+Release history for the LinkMirror Android client and companion relay server. Click **Changelog** on the homepage to open a quick popup summary, or browse the complete log on this page.
+
+---
+
+## v2.6.4 (2026-12-22)
+
+- **Backup & Restore Upgrade (No Root Required)**:
+  - Encrypted backups now include **ADB historical connection credentials (RSA private key & X.509 certificate)** with signature verification and immediate in-memory reload on restore — reconnect to previously authorized devices without re-authorizing or restarting (root is only needed when directly reading/writing a target device's system `/data/misc/adb/adb_keys`).
+  - Fixed cross-device secret loss: secrets encrypted with the device-bound Android Keystore (SSH keys/passwords, relay token, MCP Bearer/upstream tokens, WHIP token) are now decrypted into the passphrase-protected `AES-256-GCM` backup envelope on export and re-encrypted into the destination device's Keystore on import.
+  - Per-device remembered stream settings are now included in backups, and ADB/SSH profile lists reload automatically after restore.
+  - Invalid ADB credentials are rejected before modifying any preferences, preventing partial restores.
+- **Unified Stream Config & Relay Tuning**:
+  - Removed duplicate stream parameters from the ADB device list; stream config now lives solely in the remote screen with per-device memory (deleted when the device is removed) and link-aware defaults (USB / LAN / P2P / Relay).
+  - Removed the P-frame QP floor clamp on Relay links, smoothed `CH_VIDEO` UDP fragment pacing (up to 40ms spread), raised loopback UDP buffers to 512KB, and enabled 3-point congestion ceiling on WAN WebRTC P2P.
+  - Removed the legacy Tailscale category list from the Web Console.
+- **MCP Skills & Automation**:
+  - Added `SKILL.md` constraint skills, scripts, `prompts`/`resources`, and 5 built-in defaults, with manual creation, `.md/.zip` import, and GitHub import.
+  - Strengthened `device-debug-sop` v1.1 to prioritize background virtual displays and shortcut APIs instead of opening the client UI unnecessarily.
+  - Added OAuth 2.1 authorization and virtual display agent loop improvements.
+- **Install Reliability & Smaller APK**:
+  - Fixed Relay/P2P overwrite install timeouts and remote self-replace watchdog handling.
+  - Removed the embedded `tsnet` runtime, reducing APK size by ~5 MB.
+
+---
+
+## v2.6.3 (2026-12-16)
+
+- Unified terminal session tabs (closing a tab terminates only that shell without dropping shared connections), refined remote controls, log filtering, and long-press/arrow repeat behavior.
+- Calm Microcrystal 2.1 frosted glass polish across pages with list scrolling behind the bottom navigation lens; fixed MCP button `RenderNode` cycle crash.
+- Replaced heavy OCR/barcode/face libraries with pruned NCNN + PP-OCRv3 Mobile, ZXing Core, and native `FaceDetector`.
+- Added TWCC/GCC/RTX/playout-delay, HEVC track, binary input deduplication, and Unix IPC for WebRTC/Web Console.
+- Hardened SSH/PTY terminal stability.
+
+---
+
+## v2.6.2 (2026-12-14)
+
+- Completed bidirectional low-latency voice intercom.
+- Stabilized simultaneous swipe gestures and streaming across ADB, mesh, and Relay links.
+- Added 5-layer protocol redline verification checks.
+
+---
+
+## v2.6.1 (2026-12-11)
+
+- Added stream quality lock and Web REMB feedback isolation.
+- Added zero-OBS MediaMTX WHIP/WHEP streaming support.
+- Added upstream HTTP MCP aggregation with progressive `tool_search` and Termux sandbox bridge.
+
+---
+
+## v2.6.0 (2026-12-04)
+
+- Introduced 4-channel UDP FastLane (dynamic XOR FEC `K=2..5`), Opus/AAC compressed audio, bounded VSync pacing, and 3-point cellular congestion adaptation.
+- Relay Server v2.3.0 with private virtual network `10.248.0.0/16`, built-in subnet router/exit node, and desktop `-client-proxy`.
+
+---
+
+## v2.5.0 (2026-12-01)
+
+- Added compact landscape workspace with side navigation rail and responsive two-column layouts across all five tabs.
+- Launched embedded MCP server with four access channels and scope locks.
+
+---
+
+## v2.3.x (2026-11 and earlier)
+
+- Calm Microcrystal 2.0/2.1 design system, four-tier dialog standards, and single-source light/dark theming.
+- Zero-disk dual-pane file bridge (`128KB NIO Pipe`), PTY terminal, command macros, and code editor.
+- Background floating window, pattern unlock, USB Fastboot flashing, global layout inspector, and live Logcat capture.
+- Wireless pairing, persistent ADB port with auto-heal, SSH/SFTP management, and `AES-256-GCM` encrypted backups.
