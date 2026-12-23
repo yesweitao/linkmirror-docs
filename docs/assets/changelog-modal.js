@@ -3,15 +3,24 @@
   var DATA = {
     zh: {
       title: "版本更新记录",
-      latest: "最新 v2.6.6",
+      latest: "最新 v2.6.7",
       fullLabel: "查看完整更新日志 →",
       hint: "按 Esc 或点击遮罩关闭",
       closeLabel: "关闭",
       entries: [
         {
-          version: "v2.6.6",
+          version: "v2.6.7",
           date: "2026-12-23",
           latest: true,
+          items: [
+            "新增独立 LSPosed/Xposed 伴侣模块 LinkMirror ViewHook（~44KB，免重启、免系统框架作用域），直读 ViewRootImpl/WindowManagerGlobal（含 Compose 语义树）并支持 onPause 防串台。",
+            "本机与远程「布局分析」工具栏新增 Hook 档位（Hook / 无障碍 / OCR / 混合），状态栏实时显示来源与耗时。",
+            "ViewHookBridge 本机优先直调 ContentProvider Binder，远端支持 content call + 回环 TCP 双通道。",
+          ],
+        },
+        {
+          version: "v2.6.6",
+          date: "2026-12-23",
           items: [
             "布局分析新增 LMVH1 Hook 优先采集协议（Xposed/LSPosed → Frida → 进程内视图树 → UiAutomation → dumpsys/OCR 自动回退），无 Root 零额外延迟。",
             "MCP ui(dump) 支持 source 与 ui(hook_status) 探测，默认合并匿名可点容器并保留子节点精准坐标，实测省 Token 约 40%~48%（增量 since 省 90%+）。",
@@ -88,15 +97,24 @@
     },
     en: {
       title: "Release Changelog",
-      latest: "Latest v2.6.6",
+      latest: "Latest v2.6.7",
       fullLabel: "View full changelog →",
       hint: "Press Esc or click backdrop to close",
       closeLabel: "Close",
       entries: [
         {
-          version: "v2.6.6",
+          version: "v2.6.7",
           date: "2026-12-23",
           latest: true,
+          items: [
+            "Added standalone LSPosed/Xposed companion module LinkMirror ViewHook (~44KB, no reboot or system scope) reading ViewRootImpl/WindowManagerGlobal directly with Compose support and onPause staleness guard.",
+            "Added the Hook mode tab to both local and remote Layout Inspectors with live source and latency readouts.",
+            "Upgraded ViewHookBridge to prefer direct ContentProvider Binder locally with remote content call + TCP fallback.",
+          ],
+        },
+        {
+          version: "v2.6.6",
+          date: "2026-12-23",
           items: [
             "Added LMVH1 Hook-first layout inspection (Xposed/LSPosed -> Frida -> in-process view tree -> UiAutomation -> dumpsys/OCR fallback) with zero overhead on non-root devices.",
             "MCP ui(dump) adds source and ui(hook_status), collapses anonymous clickable wrappers while preserving child tap bounds (~40–48% token savings, >90% with since diff).",

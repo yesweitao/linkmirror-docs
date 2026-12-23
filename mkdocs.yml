@@ -135,8 +135,8 @@ hooks:
 
 extra:
   generator: false
-  lm_version: "2.6.6"
-  lm_apk_file: "lm-2.6.6-arm64-v8a.apk"
+  lm_version: "2.6.7"
+  lm_apk_file: "lm-2.6.7-arm64-v8a.apk"
   lm_release_date: "2026-12-23"
 
 extra_css:

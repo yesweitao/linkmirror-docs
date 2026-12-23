@@ -14,6 +14,6 @@ description: LinkMirror is an Android ADB remote assistant, SSH terminal manager
 
 ## Quick Links
 
-- **Latest Android APK (`v2.6.6`, `arm64-v8a`, updated `2026-12-23`)**: <a href="../downloads/lm-2.6.6-arm64-v8a.apk?rev=d8e6f2c" data-lm-download="lm-apk-v266">Download lm-2.6.6-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v266">–</span></a> · <a href="changelog/" data-lm-changelog="1">Changelog</a>
+- **Latest Android APK (`v2.6.7`, `arm64-v8a`, updated `2026-12-23`)**: <a href="../downloads/lm-2.6.7-arm64-v8a.apk?rev=700cffd" data-lm-download="lm-apk-v267">Download lm-2.6.7-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v267">–</span></a> · <a href="../downloads/lm-view-hook-1.0.0.apk?rev=df22fbe">ViewHook LSPosed Module</a> · <a href="changelog/" data-lm-changelog="1">Changelog</a>
 - **Highlights**: Encrypted backups now include ADB connection credentials (RSA key & X.509 cert) with hot reload and cross-device Keystore secret portability (no root required), plus per-device remembered stream settings; unifies stream configuration with link-aware defaults, improves Relay streaming quality/pacing, removes legacy Tailscale list from Web Console, and strengthens MCP `device-debug-sop` v1.1.
 - **Contact & Feedback**: `weitaosall@gmail.com`

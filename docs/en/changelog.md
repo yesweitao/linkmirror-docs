@@ -4,6 +4,19 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 
 ---
 
+## v2.6.7 (2026-12-23)
+
+- **Standalone Xposed/LSPosed Companion Module (`lm-view-hook-1.0.0.apk`, ~44KB)**:
+  - Added zero-dependency module `com.linkmirror.viewhook` (keeps the main LinkMirror APK free of `xposedmodule` metadata), requiring no `system_server` scope or reboot.
+  - Exposes `HookHubProvider` (`content://com.linkmirror.viewhook.hub`) + loopback TCP `127.0.0.1:27606` backed by direct in-process `ViewTreeBinder` traversal of `WindowManagerGlobal.mViews` / `ViewRootImpl` (including Jetpack Compose `SemanticsNode` reflection). Hooks `Activity.onPause` to return `app_not_resumed` so unhooked foreground apps never receive stale trees.
+- **Full Layout Inspector Hook Support**:
+  - Added the **`Hook`** tab to both local and remote Layout Inspector toolbars (`Hook / A11y / OCR / Hybrid`), defaulting to `AUTO` (Hook-first fallback).
+  - Status bar now shows the active source and latency (e.g., `Xposed Hook · 121 nodes · 8ms`).
+- **Bridge Upgrade**:
+  - `ViewHookBridge` now prefers direct `ContentProvider` Binder calls locally and supports `content call` + loopback TCP remotely.
+
+---
+
 ## v2.6.6 (2026-12-23)
 
 - **Hook-First Layout Inspection Engine (LMVH1) & Auto Fallback**:

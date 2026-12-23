@@ -10,17 +10,17 @@
 
 ---
 
-## 直接下载 APK（v2.6.6）
+## 直接下载 APK（v2.6.7）
 
 本站直接提供最新版本安装包，无需跳转第三方网盘：
 
-- **安装包名称**：`lm-2.6.6-arm64-v8a.apk`
-- **适用版本**：LinkMirror `v2.6.6`（`arm64-v8a` 生产包）
+- **安装包名称**：`lm-2.6.7-arm64-v8a.apk`
+- **适用版本**：LinkMirror `v2.6.7`（`arm64-v8a` 生产包）
 - **更新日期**：`2026-12-23`
 - **安装包体积**：约 `19.6 MiB`（`20,540,794` 字节；已移除内置 `tsnet` 运行时，较旧版瘦身约 5 MB）
-- **SHA-256 校验值**：`d8e6f2ce9ba1892f168e253fb7ad923d78ae01a5130a211007e84ae43cfeae05`
+- **SHA-256 校验值**：`700cffda3afcdf2c6a9a12248cee2845bbbfc2c1138802bac301bb0455795c37`
 
-<a class="md-button md-button--primary" href="../../downloads/lm-2.6.6-arm64-v8a.apk?rev=d8e6f2c" data-lm-download="lm-apk-v266">下载 lm-2.6.6-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v266">–</span></a> <a class="md-button" href="../../changelog/" data-lm-changelog="1">版本更新记录</a>
+<a class="md-button md-button--primary" href="../../downloads/lm-2.6.7-arm64-v8a.apk?rev=700cffd" data-lm-download="lm-apk-v267">下载 lm-2.6.7-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v267">–</span></a> <a class="md-button" href="../../downloads/lm-view-hook-1.0.0.apk?rev=df22fbe">下载 ViewHook LSPosed 模块（44KB）</a> <a class="md-button" href="../../changelog/" data-lm-changelog="1">版本更新记录</a>
 
 !!! note "安装提示"
     在浏览器下载完成后点击 APK 安装；若系统提示「未知来源应用」，请在系统设置中允许当前浏览器或文件管理器安装未知应用。

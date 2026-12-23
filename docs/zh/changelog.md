@@ -4,6 +4,19 @@
 
 ---
 
+## v2.6.7（2026-12-23）
+
+- **新增独立 Xposed/LSPosed 伴侣模块 `LinkMirror ViewHook`（`lm-view-hook-1.0.0.apk`，~44KB）**：
+  - 采用零外部依赖独立包 `com.linkmirror.viewhook`（不污染主包清单），支持免系统框架作用域、免重启即时生效。
+  - 通过 `HookHubProvider`（`content://com.linkmirror.viewhook.hub`）+ `127.0.0.1:27606` + 目标进程 `ViewTreeBinder` 直接读取 `WindowManagerGlobal.mViews` / `ViewRootImpl`（含 Jetpack Compose `SemanticsNode` 反射支持）；`Activity.onPause` 自动返回 `app_not_resumed` 防陈旧树串台。
+- **「布局分析」全面支持 Hook**：
+  - 本机悬浮布局检查器与远程布局检查器工具栏新增 **`Hook`** 档位（`Hook / 无障碍 / OCR / 混合`），默认 `AUTO` 模式优先 Hook 并按需自动回退。
+  - 状态栏实时显示采集源标签与耗时（如 `Xposed Hook · 节点 121 · 8ms`）。
+- **桥接增强**：
+  - `ViewHookBridge` 本机优先直调 `ContentProvider` Binder，远端支持 `content call` 与回环 TCP 双通道。
+
+---
+
 ## v2.6.6（2026-12-23）
 
 - **Hook 优先布局分析引擎（LMVH1）与自动回退**：

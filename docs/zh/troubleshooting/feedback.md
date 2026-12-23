@@ -2,9 +2,9 @@
 
 ## 当前发布版本
 
-- **客户端版本**：`v2.6.6`（Android 9+ / `arm64-v8a`，更新日期：`2026-12-23`，`20,540,794` B）
+- **客户端版本**：`v2.6.7`（Android 9+ / `arm64-v8a`，更新日期：`2026-12-23`，`20,540,794` B）
 - **中继服务端版本**：`v2.3.0`（Docker 镜像 `weitaosall/linkmirror-relay:latest`，支持 `linux/amd64` 与 `linux/arm64`）
-- **直接下载安装包**：<a href="../../downloads/lm-2.6.6-arm64-v8a.apk?rev=d8e6f2c" data-lm-download="lm-apk-v266">lm-2.6.6-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v266">–</span></a> · <a href="../../changelog/" data-lm-changelog="1">版本更新记录</a>
+- **直接下载安装包**：<a href="../../downloads/lm-2.6.7-arm64-v8a.apk?rev=700cffd" data-lm-download="lm-apk-v267">lm-2.6.7-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v267">–</span></a> · <a href="../../changelog/" data-lm-changelog="1">版本更新记录</a>
 - **中继二进制下载**：
   - <a href="../../downloads/linkmirror-relay-linux-amd64" data-lm-download="lm-relay-amd64">linkmirror-relay-linux-amd64<span class="lm-download-count" data-lm-stat="lm-relay-amd64">–</span></a>
   - <a href="../../downloads/linkmirror-relay-linux-arm64" data-lm-download="lm-relay-arm64">linkmirror-relay-linux-arm64<span class="lm-download-count" data-lm-stat="lm-relay-arm64">–</span></a>
