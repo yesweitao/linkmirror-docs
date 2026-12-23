@@ -1,6 +1,11 @@
-# LinkMirror 用户文档
+---
+seo_title: LinkMirror - Android ADB 远程助手、SSH 终端管理器与 AI 辅助工具
+description: LinkMirror 是 Android ADB 远程助手、SSH 终端管理器与 AI 辅助工具（内置 MCP 服务器），支持低延迟投屏触控、跨公网中继/P2P 与双栏文件桥。
+---
 
-**LinkMirror** 是一款运行在 **Android 9（API 28）及以上（`arm64-v8a`）** 的多设备控制台。它将多台手机、平板、Linux 主机、路由器网关与 Fastboot 硬件统一收口进同一个控制界面：实时低延迟投屏与多指触控、双向实时语音对讲、跨端零落盘文件桥、PTY 终端与命令宏、双端应用管理、实时日志采集、全局布局分析、跨公网家庭内网代理，以及可接入主流 AI 客户端的内置 **MCP 服务器**。
+# LinkMirror：Android ADB 远程助手、SSH 终端管理器与 AI 辅助工具
+
+**LinkMirror** 是一款运行在 **Android 9（API 28）及以上（`arm64-v8a`）** 的 **Android ADB 远程助手、SSH 终端管理器与 AI 辅助工具**。它将多台手机、平板、Linux 主机、路由器网关与 Fastboot 硬件统一收口进同一个控制界面：实时低延迟投屏与多指触控、ADB 无线调试与跨公网中继/WebRTC P2P、SSH/SFTP 会话与 PTY 终端命令宏、跨端零落盘双栏文件桥、双向实时语音对讲、双端应用管理、实时日志采集、全局布局分析、家庭内网代理，以及可接入主流 AI 客户端的内置 **MCP 服务器**。
 
 ---
 
@@ -99,4 +104,4 @@ flowchart LR
 ```
 
 !!! tip "最新版本下载"
-    当前最新生产版本为 **LinkMirror v2.6.4（`arm64-v8a`，更新于 `2026-12-22`）**，可直接从文档站下载 APK：[前往下载与安装](getting-started/install.md) · [查看版本更新记录](changelog/){ data-lm-changelog="1" }。本次更新在加密备份中新增 **ADB 历史连接凭证（RSA 私钥与 X.509 证书，免 Root）** 导出与热重载恢复、修复跨设备凭据迁移、覆盖每设备投屏参数记忆，并统一远程投屏配置、优化中继推流画质与加强 MCP 技能约束。
+    当前最新生产版本为 **LinkMirror v2.6.4（`arm64-v8a`，更新于 `2026-12-22`）**，可直接从文档站下载 APK：[前往下载与安装](getting-started/install.md) · [查看版本更新记录](changelog.md){ data-lm-changelog="1" }。本次更新新增终端 **「文本输入」** 弹窗与未发送草稿持久化，在加密备份中新增 **ADB 历史连接凭证（RSA 私钥与 X.509 证书，免 Root）** 导出与热重载恢复、修复跨设备凭据迁移、覆盖每设备投屏参数记忆，并统一远程投屏配置、优化中继推流画质与加强 MCP 技能约束。

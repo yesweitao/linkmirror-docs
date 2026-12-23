@@ -1,13 +1,14 @@
-site_name: LinkMirror 文档中心
-site_description: LinkMirror Android 多设备控制台官方用户文档 —— 实时投屏触控、跨公网中继与 WebRTC P2P、Tailscale 免 VPN 专网、双栏文件桥、终端与 MCP AI 自动化。
+site_name: LinkMirror
+site_description: LinkMirror 是 Android ADB 远程助手、SSH 终端管理器与 AI 辅助工具（内置 MCP 服务器），支持低延迟投屏触控、跨公网中继/P2P 与双栏文件桥。
 site_url: https://ttlog.eu.org/
 copyright: Copyright &copy; 2026 LinkMirror. All rights reserved.
 
 theme:
   name: material
+  custom_dir: overrides
   language: zh
   logo: assets/logo.svg
-  favicon: assets/logo.svg
+  favicon: assets/icon-48.png
   palette:
     - media: "(prefers-color-scheme)"
       toggle:
@@ -54,8 +55,8 @@ plugins:
         - locale: en
           name: English
           build: true
-          site_name: LinkMirror Documentation
-          site_description: Official user manual for LinkMirror Android multi-device console.
+          site_name: LinkMirror
+          site_description: LinkMirror is an Android ADB remote assistant, SSH terminal manager, and AI assistant tool with built-in MCP server, screen mirroring, file bridge, and relay P2P.
           nav_translations:
             概览: Overview
             快速开始: Getting Started
@@ -108,6 +109,9 @@ markdown_extensions:
       permalink: true
       toc_depth: 3
   - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
   - pymdownx.highlight:
       anchor_linenums: true
       line_spans: __span
@@ -126,8 +130,14 @@ markdown_extensions:
   - pymdownx.tasklist:
       custom_checkbox: true
 
+hooks:
+  - hooks/seo.py
+
 extra:
   generator: false
+  lm_version: "2.6.4"
+  lm_apk_file: "lm-2.6.4-arm64-v8a.apk"
+  lm_release_date: "2026-12-22"
 
 extra_css:
   - assets/download-stats.css
