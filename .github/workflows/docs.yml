@@ -43,3 +43,55 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+      - name: Notify IndexNow
+        continue-on-error: true
+        env:
+          INDEXNOW_KEY: 64876d0fe5e424647f9cf2e975cef448
+          SITE_HOST: ttlog.eu.org
+        run: |
+          python3 - <<'PY'
+          import json, os, time, urllib.error, urllib.request
+          import xml.etree.ElementTree as ET
+
+          host = os.environ["SITE_HOST"]
+          key = os.environ["INDEXNOW_KEY"]
+          key_url = f"https://{host}/{key}.txt"
+          sitemap_url = f"https://{host}/sitemap.xml"
+
+          for attempt in range(12):
+              try:
+                  with urllib.request.urlopen(key_url, timeout=10) as r:
+                      if r.status == 200 and r.read().decode("utf-8", "ignore").strip() == key:
+                          break
+              except Exception:
+                  pass
+              time.sleep(5)
+          else:
+              raise SystemExit(f"IndexNow key not live yet: {key_url}")
+
+          with urllib.request.urlopen(sitemap_url, timeout=15) as r:
+              root = ET.fromstring(r.read())
+          ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+          urls = [el.text.strip() for el in root.findall(".//sm:loc", ns) if el.text]
+          if not urls:
+              raise SystemExit("No URLs found in sitemap.xml")
+
+          payload = json.dumps({
+              "host": host,
+              "key": key,
+              "keyLocation": key_url,
+              "urlList": urls,
+          }).encode("utf-8")
+          req = urllib.request.Request(
+              "https://api.indexnow.org/IndexNow",
+              data=payload,
+              headers={"Content-Type": "application/json; charset=utf-8"},
+              method="POST",
+          )
+          try:
+              with urllib.request.urlopen(req, timeout=20) as resp:
+                  print(f"IndexNow HTTP {resp.status}: submitted {len(urls)} URLs")
+          except urllib.error.HTTPError as e:
+              print(f"IndexNow HTTP {e.code}: {e.read().decode('utf-8', 'ignore')[:300]}")
+              raise
+          PY
