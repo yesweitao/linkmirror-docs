@@ -18,6 +18,11 @@ Release history for the LinkMirror Android client and companion relay server. Cl
   - Updated `TouchServer` to check active gesture state before advancing sequence gates (preventing orphan `MOVE` events from dropping delayed `DOWN`), preserve controller relative `eventTime` deltas for accurate fling velocity, and retain direction-reversal turning points.
 - **Fixed Settings and MCP Edge-Overscroll Pause & Rebound Stutter**:
   - Disabled default stretch overscroll on Settings and MCP (portrait and landscape) to match Connection, Terminal, Files, Apps, and dialogs inside the frosted backdrop container.
+- **MCP Architecture Upgrade & APK Slimming (v2.6.8)**:
+  - Split the public `:8765` listener into an isolated `:mcp` daemon process (`McpDaemonService`) with `/healthz` health probing and automatic main-process wake/recovery.
+  - Moved PP-OCRv3 Mobile FP16 model files to on-demand CDN download (`ocr-models.json` with SHA-256 verification, keeping `liblm_ocr.so` bundled), slimming the APK by ~`4.94 MB` (to `15.0 MiB`).
+  - Removed the built-in `termux` bridge (17 built-in tools); added `device(events|wait_event)`, redacted `device(timeline|timeline_clear)`, `tool_search(describe)`, package allowlist scoping, unified Markdown+UI skills view, and bounded `device(batch)`.
+  - Removed `screen(action="face")` and dropped `source` from the `CORE` `screen` schema.
 
 ---
 

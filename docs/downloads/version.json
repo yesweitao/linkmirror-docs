@@ -3,9 +3,9 @@
   "versionCode": 268,
   "releaseDate": "2026-12-23",
   "apkFile": "lm-2.6.8-arm64-v8a.apk",
-  "apkUrl": "https://ttlog.eu.org/downloads/lm-2.6.8-arm64-v8a.apk?rev=8d9d7e2",
-  "sizeBytes": 20594042,
-  "sha256": "8d9d7e26e8a82fa84a3262eb737d03a2fe5ce0ccaf301e943697e020be08f8cd",
-  "changelog": "新增客户端「版本更新」（自动/手动双模式、SHA-256 校验与 Fake-IP DoH+SNI 回退）；修复「文件」卡片右边栏「本机存储」无法直达切换与 `/` 面包屑显示；修复快滑急停反向跟手及设置/MCP 页碰壁停顿回弹。",
-  "changelogEn": "Added in-app App Update (Auto/Manual modes, SHA-256 verification, Fake-IP DoH+SNI fallback); fixed right-pane Local Storage direct switch and / breadcrumb in Files card; fixed rapid swipe-reversal touch responsiveness and Settings/MCP edge-overscroll rebound stutter."
+  "apkUrl": "https://ttlog.eu.org/downloads/lm-2.6.8-arm64-v8a.apk?rev=187c9e9",
+  "sizeBytes": 15678517,
+  "sha256": "187c9e94a4a1c130869ecb94bf6bc7d1d0e27a26b32880e18283bf86ad6ed0d2",
+  "changelog": "新增客户端「版本更新」；修复文件右边栏本机存储直达、快滑反向跟手及设置/MCP 页碰壁回弹；MCP 架构升级：拆分独立 :mcp 守护进程、OCR 模型改为 CDN 按需下载（APK 瘦身至 15.0 MiB）、移除内置 Termux 桥接并新增事件长轮询、脱敏时间线、describe、包名白名单、统一技能视图与跨设备批处理。",
+  "changelogEn": "Added in-app App Update; fixed Files local-storage navigation, rapid swipe-reversal touch, and Settings/MCP overscroll rebound; MCP upgrade: isolated :mcp daemon process, on-demand CDN OCR model download (APK slimmed to 15.0 MiB), removed built-in Termux bridge, and added event long-polling, redacted timeline, describe, package allowlist, unified skills view, and bounded multi-device batch."
 }

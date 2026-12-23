@@ -10,14 +10,15 @@
   - `content`：`clipboard`、`notify`
   - `security`：`input_secret`、`device_unlock`、`fastboot`
   - `async`：`task`
-- **完整版（18 个工具）**：
-  如果希望 AI 客户端连接时一次性看到全部 18 个内置工具，可在 MCP 页面 **「工具暴露策略」** 中切换为 **「完整版」**（客户端也可通过请求参数 `?profile=consolidated` 或请求头 `X-MCP-Profile: consolidated` 动态覆盖；完整版额外包含 `sandbox` 分组的 `termux` 工具）。
+- **完整版（17 个工具）**：
+  如果希望 AI 客户端连接时一次性看到全部 17 个内置工具，可在 MCP 页面 **「工具暴露策略」** 中切换为 **「完整版」**（客户端也可通过请求参数 `?profile=consolidated` 或请求头 `X-MCP-Profile: consolidated` 动态覆盖）。
+  MCP 服务运行于独立 `:mcp` 守护进程（暴露 `/healthz` 存活探测），主进程崩溃或重启时监听端口不掉线。
 - **后台虚拟屏 Agent 闭环（不抢前台）**：
   通过 `device` 的 `virtual_start` / `virtual_status` / `virtual_stop` 动作可在设备后台创建独立虚拟显示屏运行目标应用，并将 `ui(dump/tap/type)`、`screen(shot)` 与 `input -d` 作用域绑定至该虚拟屏，不打断用户 Display 0 前台使用。
 - **Skill 混合自愈模板**：
   `ui` 工具新增 `export_skill`（导出脱敏模板，清除 `secret` 参数默认值）、`import_skill` 与 `patch_skill`（按 `step_id` 热修锚点）。回放时支持 `verify_after` 状态断言；当无障碍节点漂移或被屏蔽时，自动回退 OCR 视觉定位（`ocr_heal`）并在断言失败时返回紧凑候选锚点提示。
 - **`SKILL.md` 约束技能与配套脚本（内置 5 条默认技能）**：
-  当接入大量第三方 MCP 工具后，可在 MCP **「技能 → 约束技能」** 中通过 `SKILL.md`（Frontmatter + Markdown SOP）收口允许工具范围、优先顺序、禁用项与敏感操作确认门禁，并可挂接本地/Termux/ADB/SSH 预处理脚本减少模型数据搬运：
+  当接入大量第三方 MCP 工具后，可在 MCP **「技能 → 约束技能」** 中通过 `SKILL.md`（Frontmatter + Markdown SOP）收口允许工具范围、优先顺序、禁用项与敏感操作确认门禁，并可挂接 ADB/SSH 预处理脚本减少模型数据搬运：
   - `third-party-triage`（第三方 MCP 工具收口与路由，附 `filter_summary.py`）
   - `device-debug-sop` v1.1（多步联调与排查 SOP：优先后台虚拟屏打开目标应用与快捷接口，非必要不打开客户端前台，附 `diag_summary.sh`）
   - `build-artifact-verify`（构建产物校验与部署 SOP，附 `artifact_check.sh`）

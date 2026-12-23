@@ -14,6 +14,6 @@ description: LinkMirror is an Android ADB remote assistant, SSH terminal manager
 
 ## Quick Links
 
-- **Latest Android APK (`v2.6.8`, `arm64-v8a`, updated `2026-12-23`)**: <a href="../downloads/lm-2.6.8-arm64-v8a.apk?rev=8d9d7e2" data-lm-download="lm-apk-v268">Download lm-2.6.8-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v268">–</span></a> · <a href="../downloads/lm-view-hook-1.0.0.apk?rev=553c164">ViewHook LSPosed Module</a> · <a href="changelog/" data-lm-changelog="1">Changelog</a>
+- **Latest Android APK (`v2.6.8`, `arm64-v8a`, updated `2026-12-23`)**: <a href="../downloads/lm-2.6.8-arm64-v8a.apk?rev=187c9e9" data-lm-download="lm-apk-v268">Download lm-2.6.8-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v268">–</span></a> · <a href="../downloads/lm-view-hook-1.0.0.apk?rev=553c164">ViewHook LSPosed Module</a> · <a href="changelog/" data-lm-changelog="1">Changelog</a>
 - **Highlights**: Encrypted backups now include ADB connection credentials (RSA key & X.509 cert) with hot reload and cross-device Keystore secret portability (no root required), plus per-device remembered stream settings; unifies stream configuration with link-aware defaults, improves Relay streaming quality/pacing, removes legacy Tailscale list from Web Console, and strengthens MCP `device-debug-sop` v1.1.
 - **Contact & Feedback**: `weitaosall@gmail.com`

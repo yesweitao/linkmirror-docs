@@ -1,0 +1,14 @@
+{
+  "version": "ppocrv3-mobile-fp16",
+  "file": "ocr-ppocrv3-mobile-fp16.zip",
+  "url": "https://ttlog.eu.org/downloads/ocr-ppocrv3-mobile-fp16.zip?rev=b322ae5",
+  "sizeBytes": 4927263,
+  "sha256": "b322ae5411726b8bfee077203b3334e5b70cb1d7e60aa25561d0e5e3cca11b8a",
+  "files": [
+    "det.param",
+    "det.bin",
+    "rec.param",
+    "rec.bin",
+    "keys.txt"
+  ]
+}
