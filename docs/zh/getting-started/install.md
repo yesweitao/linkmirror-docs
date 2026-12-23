@@ -10,17 +10,17 @@
 
 ---
 
-## 直接下载 APK（v2.6.5）
+## 直接下载 APK（v2.6.6）
 
 本站直接提供最新版本安装包，无需跳转第三方网盘：
 
-- **安装包名称**：`lm-2.6.5-arm64-v8a.apk`
-- **适用版本**：LinkMirror `v2.6.5`（`arm64-v8a` 生产包）
-- **更新日期**：`2026-12-22`
-- **安装包体积**：约 `19.5 MiB`（`20,495,664` 字节；已移除内置 `tsnet` 运行时，较旧版瘦身约 5 MB）
-- **SHA-256 校验值**：`66591787eb7b24b211b022c8e57a7763b5a1327185336e056fdc1da7fd53592f`
+- **安装包名称**：`lm-2.6.6-arm64-v8a.apk`
+- **适用版本**：LinkMirror `v2.6.6`（`arm64-v8a` 生产包）
+- **更新日期**：`2026-12-23`
+- **安装包体积**：约 `19.6 MiB`（`20,540,794` 字节；已移除内置 `tsnet` 运行时，较旧版瘦身约 5 MB）
+- **SHA-256 校验值**：`d8e6f2ce9ba1892f168e253fb7ad923d78ae01a5130a211007e84ae43cfeae05`
 
-<a class="md-button md-button--primary" href="../../downloads/lm-2.6.5-arm64-v8a.apk?rev=6659178" data-lm-download="lm-apk-v265">下载 lm-2.6.5-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v265">–</span></a> <a class="md-button" href="../../changelog/" data-lm-changelog="1">版本更新记录</a>
+<a class="md-button md-button--primary" href="../../downloads/lm-2.6.6-arm64-v8a.apk?rev=d8e6f2c" data-lm-download="lm-apk-v266">下载 lm-2.6.6-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v266">–</span></a> <a class="md-button" href="../../changelog/" data-lm-changelog="1">版本更新记录</a>
 
 !!! note "安装提示"
     在浏览器下载完成后点击 APK 安装；若系统提示「未知来源应用」，请在系统设置中允许当前浏览器或文件管理器安装未知应用。

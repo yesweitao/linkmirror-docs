@@ -3,15 +3,24 @@
   var DATA = {
     zh: {
       title: "版本更新记录",
-      latest: "最新 v2.6.5",
+      latest: "最新 v2.6.6",
       fullLabel: "查看完整更新日志 →",
       hint: "按 Esc 或点击遮罩关闭",
       closeLabel: "关闭",
       entries: [
         {
+          version: "v2.6.6",
+          date: "2026-12-23",
+          latest: true,
+          items: [
+            "布局分析新增 LMVH1 Hook 优先采集协议（Xposed/LSPosed → Frida → 进程内视图树 → UiAutomation → dumpsys/OCR 自动回退），无 Root 零额外延迟。",
+            "MCP ui(dump) 支持 source 与 ui(hook_status) 探测，默认合并匿名可点容器并保留子节点精准坐标，实测省 Token 约 40%~48%（增量 since 省 90%+）。",
+            "内置 device-debug-sop SKILL.md 升至 v1.2，同步更新服务端引导指令约束。",
+          ],
+        },
+        {
           version: "v2.6.5",
           date: "2026-12-22",
-          latest: true,
           items: [
             "修复中继 CH_VIDEO UDP 分片节拍积压休眠阻塞与快车道 AES-GCM 多线程竞争，复用 HMAC-SHA256 降低每包分配开销。",
             "中继客户端新增持久化本机端口转发（如 10.248.0.4:8765 映射至 127.0.0.1:18765），方便浏览器直接访问远端 MCP 等服务。",
@@ -79,15 +88,24 @@
     },
     en: {
       title: "Release Changelog",
-      latest: "Latest v2.6.5",
+      latest: "Latest v2.6.6",
       fullLabel: "View full changelog →",
       hint: "Press Esc or click backdrop to close",
       closeLabel: "Close",
       entries: [
         {
+          version: "v2.6.6",
+          date: "2026-12-23",
+          latest: true,
+          items: [
+            "Added LMVH1 Hook-first layout inspection (Xposed/LSPosed -> Frida -> in-process view tree -> UiAutomation -> dumpsys/OCR fallback) with zero overhead on non-root devices.",
+            "MCP ui(dump) adds source and ui(hook_status), collapses anonymous clickable wrappers while preserving child tap bounds (~40–48% token savings, >90% with since diff).",
+            "Upgraded built-in device-debug-sop SKILL.md to v1.2 and server instructions to enforce Hook-first inspection.",
+          ],
+        },
+        {
           version: "v2.6.5",
           date: "2026-12-22",
-          latest: true,
           items: [
             "Fixed Relay CH_VIDEO UDP pacing backlog stalls, eliminated FastLane AES-GCM TX race, and reused HMAC-SHA256 on the hot path.",
             "Added persistent Relay local port forwarding (e.g., 10.248.0.4:8765 -> 127.0.0.1:18765) so browsers can access peer MCP endpoints directly.",

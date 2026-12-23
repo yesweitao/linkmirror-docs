@@ -4,6 +4,19 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 
 ---
 
+## v2.6.6 (2026-12-23)
+
+- **Hook-First Layout Inspection Engine (LMVH1) & Auto Fallback**:
+  - Added the `LMVH1` `ViewRootImpl / WindowManagerGlobal` Hook protocol with automatic fallback: `Xposed/LSPosed Hook` -> `Frida Hook` -> `In-process View Tree` -> `UiAutomation` -> `dumpsys+OCR` -> `OCR`, plus a 15s negative-probe cache for zero overhead when hooks are unavailable.
+  - Bundled `assets/hooks/lm_view_hook.js` for dynamic Frida inspection of `WindowManagerGlobal.mViews` in apps that block Accessibility.
+  - Switched both local and remote layout inspector defaults to `AUTO` (Hook-first fallback).
+- **MCP Token Savings, Hook Probing & `SKILL.md` Constraints**:
+  - Added `source` (`auto|hook|xposed|frida|uia|a11y|ocr|hybrid`), `provider`, `capture_ms`, `fallback_chain`, and `collapsed` fields to `ui(dump)`, plus `ui(hook_status)` for one-shot Root/LSPosed/Frida/LMVH1 probing (and CLI `--source` / `hook-status`).
+  - `compact=true` now collapses anonymous clickable wrappers with a single labeled child while keeping child bounds for accurate tapping, cutting node count and tokens by ~40–48% (and >90% with `since=<hash>` diff).
+  - Updated built-in `device-debug-sop` `SKILL.md` (v1.2) and server instructions to enforce Hook-first inspection and incremental diffs.
+
+---
+
 ## v2.6.5 (2026-12-22)
 
 - **Relay Streaming Smoothness Fixes**:

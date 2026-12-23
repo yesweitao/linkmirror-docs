@@ -4,6 +4,19 @@
 
 ---
 
+## v2.6.6（2026-12-23）
+
+- **Hook 优先布局分析引擎（LMVH1）与自动回退**：
+  - 新增 `ViewRootImpl / WindowManagerGlobal` Hook 优先采集协议 `LMVH1`，按 `Xposed/LSPosed Hook` → `Frida Hook` → `本机进程内视图树` → `UiAutomation` → `dumpsys+OCR` → `OCR` 自动回退；内置 15s 负探测缓存，无 Hook/Root 环境零额外延迟。
+  - 内置 `assets/hooks/lm_view_hook.js` Frida 动态采集脚本，支持直读目标进程 `WindowManagerGlobal.mViews`，覆盖无障碍屏蔽或自绘窗口。
+  - 本机与远端布局检查器默认模式切换为「智能」（Hook 优先自动兜底）。
+- **MCP 布局识别提速、省 Token 与 `SKILL.md` 约束升级**：
+  - `ui(dump)` 新增 `source` 参数（`auto|hook|xposed|frida|uia|a11y|ocr|hybrid`）与 `provider`、`capture_ms`、`fallback_chain`、`collapsed` 诊断字段，新增 `ui(hook_status)` 一键探测 Root / LSPosed / Frida / LMVH1 桥接状态（CLI 同步新增 `--source` 与 `hook-status`）。
+  - `compact=true` 默认合并「匿名可点容器 + 单语义子节点」（保留子节点自身 bounds 确保点击精准），实测节点数与输出 token 减少约 40%~48%；配合 `since=<hash>` 增量比对可节省 90%+ 重复读屏 token。
+  - 同步更新内置 `device-debug-sop` `SKILL.md`（v1.2）与服务端引导指令，强制优先 Hook 直读与增量比对。
+
+---
+
 ## v2.6.5（2026-12-22）
 
 - **中继远程推流流畅度修复**：
