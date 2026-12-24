@@ -14,6 +14,6 @@ description: LinkMirror is an Android ADB remote assistant, SSH terminal manager
 
 ## Quick Links
 
-- **Latest Android APK (`v2.6.8`, `arm64-v8a`, updated `2026-12-24`)**: <a href="../downloads/lm-2.6.8-arm64-v8a.apk?rev=39204b7" data-lm-download="lm-apk-v268">Download lm-2.6.8-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v268">–</span></a> · <a href="../downloads/lm-view-hook-1.2.0.apk?rev=b0b56d9">ViewHook LSPosed Module v1.2.0</a> · <a href="changelog/" data-lm-changelog="1">Changelog</a>
-- **Highlights**: Encrypted backups now include ADB connection credentials (RSA key & X.509 cert) with hot reload and cross-device Keystore secret portability (no root required), plus per-device remembered stream settings; unifies stream configuration with link-aware defaults, improves Relay streaming quality/pacing, removes legacy Tailscale list from Web Console, and strengthens MCP `device-debug-sop` v1.1.
+- **Latest Android APK (`v2.6.9`, `arm64-v8a`, updated `2026-12-24`)**: <a href="../downloads/lm-2.6.9-arm64-v8a.apk?rev=42fdf92" data-lm-download="lm-apk-v269">Download lm-2.6.9-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v269">–</span></a> · <a href="../downloads/lm-view-hook-1.2.0.apk?rev=b0b56d9">ViewHook LSPosed Module v1.2.0</a> · <a href="changelog/" data-lm-changelog="1">Changelog</a>
+- **Highlights**: Fixed severe cursor offset and mixed CJK/ASCII drift when typing Chinese in SSH/local terminal CLI inputs (CBT/CHT tab stops, Kitty keyboard protocol CSI isolation, orphaned wide-char cleanup, and exact 2-cell CJK glyph alignment); includes in-app updater, isolated `:mcp` daemon, on-demand CDN OCR models, and ViewHook v1.2.0.
 - **Contact & Feedback**: `weitaosall@gmail.com`

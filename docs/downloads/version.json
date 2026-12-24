@@ -1,11 +1,11 @@
 {
-  "version": "2.6.8",
-  "versionCode": 268,
+  "version": "2.6.9",
+  "versionCode": 269,
   "releaseDate": "2026-12-24",
-  "apkFile": "lm-2.6.8-arm64-v8a.apk",
-  "apkUrl": "https://ttlog.eu.org/downloads/lm-2.6.8-arm64-v8a.apk?rev=39204b7",
+  "apkFile": "lm-2.6.9-arm64-v8a.apk",
+  "apkUrl": "https://ttlog.eu.org/downloads/lm-2.6.9-arm64-v8a.apk?rev=42fdf92",
   "sizeBytes": 15559733,
-  "sha256": "39204b762866ee3ac9c795c9c129bdebd3cad263a50fa307f21ee5913a4ea80a",
-  "changelog": "新增客户端「版本更新」；修复文件右边栏本机存储直达、快滑反向跟手及设置/MCP 页碰壁回弹；MCP 架构升级：拆分独立 :mcp 守护进程（补齐前台兜底自愈与主进程重启自动恢复中继）、OCR 模型 CDN 按需下载（APK 瘦身至 14.8 MiB）、移除 Termux 桥接与 UI 录制技能；配套 ViewHook 升至 v1.2.0（自动加载/自愈、全可见窗口与 R8 Compose 兼容、空包名仅查前台/特殊窗口、MCP 自动回退防陈旧树）。",
-  "changelogEn": "Added in-app App Update; fixed Files local-storage navigation, rapid swipe-reversal touch, and Settings/MCP overscroll rebound; MCP upgrade: isolated :mcp daemon (with foreground self-healing and automatic relay recovery), on-demand CDN OCR models (14.8 MiB APK), removed Termux bridge and UI recording skills; bundled ViewHook updated to v1.2.0 (auto-sync/death-link recovery, full visible windows, R8-proof Compose traversal, foreground/special-window filtering, and MCP stale-tree auto-fallback)."
+  "sha256": "42fdf92556c18bfe128dbea2b75243a45f526f1f2ff904187bc3a338b191c479",
+  "changelog": "修复 SSH/本机终端在 CLI 输入框输入中文时光标严重偏移及中英文混排漂移的问题：补齐 CSI Ps Z（CBT 反向制表符）与 CSI Ps I（CHT 正向制表符）8 列制表位跳转，隔离 Kitty keyboard protocol（CSI ?/</= u）避免误触发 DECRC 恢复光标，覆盖/局部擦除宽字符时连带清理孤立半格；终端画布逐字将 CJK 宽字符居中绘入精确 2 列槽位（零堆分配），并同步更新反色光标覆盖绘制。",
+  "changelogEn": "Fixed severe cursor offset and mixed CJK/ASCII drift when typing Chinese in SSH/local terminal CLI inputs: added CSI Ps Z (CBT) and CSI Ps I (CHT) 8-column tab stops, ignored Kitty keyboard protocol (CSI ?/</= u) so it no longer triggers DECRC cursor restore, cleared orphaned wide-char halves on overwrite and partial erase, and aligned wide CJK glyphs inside exact 2-cell slots (zero-allocation) for both normal text and inverse cursor overlay."
 }

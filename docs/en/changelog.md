@@ -4,6 +4,16 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 
 ---
 
+## v2.6.9 (2026-12-24)
+
+- **Fixed Severe Cursor Offset and Mixed CJK/ASCII Drift in SSH/Local Terminal CLI Inputs**:
+  - Added `CSI Ps Z` (CBT, Cursor Backward Tabulation) and `CSI Ps I` (CHT, Cursor Forward Tabulation) with 8-column tab stops so modern CLI status-bar redraws return the cursor to the exact input column.
+  - Guarded `CSI <` / `CSI =` prefixes and `CSI ?` private `s`/`u` sequences so Kitty keyboard protocol queries/updates no longer trigger `DECRC` cursor restore.
+  - Cleared orphaned wide-character half cells on overwrite and partial line erase (`EL`).
+  - Split narrow and wide draw runs in `RealTerminalView` and centered wide CJK glyphs (and inverse cursor overlay) inside exact `2 * charWidth` slots with zero heap allocations, eliminating linear drift from fallback CJK font advance differences.
+
+---
+
 ## v2.6.8 (2026-12-24)
 
 - **ViewHook Companion `v1.2.0` & `:mcp` Foreground Self-Healing (v2.6.8)**:
