@@ -17,10 +17,10 @@
 - **安装包名称**：`lm-2.6.8-arm64-v8a.apk`
 - **适用版本**：LinkMirror `v2.6.8`（`arm64-v8a` 生产包）
 - **更新日期**：`2026-12-23`
-- **安装包体积**：约 `15.0 MiB`（`15,678,517` 字节；OCR 模型改为远端 CDN 按需下载，较旧版再瘦身约 4.9 MB）
-- **SHA-256 校验值**：`187c9e94a4a1c130869ecb94bf6bc7d1d0e27a26b32880e18283bf86ad6ed0d2`
+- **安装包体积**：约 `14.8 MiB`（`15,555,637` 字节；OCR 模型改为远端 CDN 按需下载，较旧版瘦身约 5.1 MB）
+- **SHA-256 校验值**：`53cee2e15542fd257d0b077b8204f402cabf8424cb513590cb915fbf9827965b`
 
-<a class="md-button md-button--primary" href="../../downloads/lm-2.6.8-arm64-v8a.apk?rev=187c9e9" data-lm-download="lm-apk-v268">下载 lm-2.6.8-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v268">–</span></a> <a class="md-button" href="../../downloads/lm-view-hook-1.0.0.apk?rev=553c164">下载 ViewHook LSPosed 模块（48KB）</a> <a class="md-button" href="../../changelog/" data-lm-changelog="1">版本更新记录</a>
+<a class="md-button md-button--primary" href="../../downloads/lm-2.6.8-arm64-v8a.apk?rev=53cee2e" data-lm-download="lm-apk-v268">下载 lm-2.6.8-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v268">–</span></a> <a class="md-button" href="../../downloads/lm-view-hook-1.0.0.apk?rev=553c164">下载 ViewHook LSPosed 模块（48KB）</a> <a class="md-button" href="../../changelog/" data-lm-changelog="1">版本更新记录</a>
 
 !!! note "安装提示"
     在浏览器下载完成后点击 APK 安装；若系统提示「未知来源应用」，请在系统设置中允许当前浏览器或文件管理器安装未知应用。

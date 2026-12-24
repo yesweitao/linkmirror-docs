@@ -19,9 +19,9 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 - **Fixed Settings and MCP Edge-Overscroll Pause & Rebound Stutter**:
   - Disabled default stretch overscroll on Settings and MCP (portrait and landscape) to match Connection, Terminal, Files, Apps, and dialogs inside the frosted backdrop container.
 - **MCP Architecture Upgrade & APK Slimming (v2.6.8)**:
-  - Split the public `:8765` listener into an isolated `:mcp` daemon process (`McpDaemonService`) with `/healthz` health probing and automatic main-process wake/recovery.
-  - Moved PP-OCRv3 Mobile FP16 model files to on-demand CDN download (`ocr-models.json` with SHA-256 verification, keeping `liblm_ocr.so` bundled), slimming the APK by ~`4.94 MB` (to `15.0 MiB`).
-  - Removed the built-in `termux` bridge (17 built-in tools); added `device(events|wait_event)`, redacted `device(timeline|timeline_clear)`, `tool_search(describe)`, package allowlist scoping, unified Markdown+UI skills view, and bounded `device(batch)`.
+  - Split the public `:8765` listener into an isolated `:mcp` daemon process (`McpDaemonService`) with `/healthz` health probing and automatic main-process wake + relay agent recovery.
+  - Moved PP-OCRv3 Mobile FP16 model files to on-demand CDN download (`ocr-models.json` with SHA-256 verification, keeping `liblm_ocr.so` bundled), slimming the APK by ~`5.07 MB` (to `14.8 MiB`).
+  - Removed the built-in `termux` bridge (17 built-in tools) and the unused `UI Skill` recording subsystem (keeping `SKILL.md` constraint skills & scripts); added `device(events|wait_event)`, redacted `device(timeline|timeline_clear)`, `tool_search(describe)`, package allowlist scoping, and bounded `device(batch)`.
   - Removed `screen(action="face")` and dropped `source` from the `CORE` `screen` schema.
 
 ---

@@ -19,9 +19,9 @@
 - **修复设置页与 MCP 页滑到底/顶碰壁后停顿回弹异常**：
   - 为设置页与 MCP 页（竖屏及横屏双栏）统一禁用默认拉伸越界动画，与连接、终端、文件、应用页及弹窗行为一致。
 - **MCP 架构升级与瘦身（保持 v2.6.8）**：
-  - 拆分独立 `:mcp` 守护进程（`McpDaemonService`），独占 `:8765` 监听并提供 `/healthz` 存活探测；主进程被杀或重启时监听不掉线，并自动唤醒主进程无缝恢复。
-  - 端侧 PP-OCRv3 模型改为远端 CDN 按需下载（`ocr-models.json` + SHA-256 校验，保留 `liblm_ocr.so` 原生引擎），安装包净瘦身约 `4.94 MB`（`15.0 MiB`）。
-  - 移除内置 `termux` 沙箱桥接（内置工具精简至 17 个）；新增事件长轮询（`device(events|wait_event)`）、脱敏回放时间线（`device(timeline|timeline_clear)`）、子动作级紧凑说明（`tool_search(describe)`）、包名白名单、统一技能视图及受控跨设备批处理（`device(batch)`）。
+  - 拆分独立 `:mcp` 守护进程（`McpDaemonService`），独占 `:8765` 监听并提供 `/healthz` 存活探测；主进程冷启动/被杀唤醒后自动恢复中继代理并保持 `:mcp` 不断线。
+  - 端侧 PP-OCRv3 模型改为远端 CDN 按需下载（`ocr-models.json` + SHA-256 校验，保留 `liblm_ocr.so` 原生引擎），安装包净瘦身约 `5.07 MB`（`14.8 MiB`）。
+  - 移除内置 `termux` 沙箱桥接（内置工具精简至 17 个）及未使用的 `UI Skill` 录制回放子系统（仅保留 `SKILL.md` 约束技能与脚本）；新增事件长轮询（`device(events|wait_event)`）、脱敏回放时间线（`device(timeline|timeline_clear)`）、子动作级紧凑说明（`tool_search(describe)`）、包名白名单与受控跨设备批处理（`device(batch)`）。
   - `screen` 移除 `action="face"` 并从核心档 schema 移除 `source`。
 
 ---
