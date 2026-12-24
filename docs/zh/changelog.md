@@ -4,7 +4,12 @@
 
 ---
 
-## v2.6.8（2026-12-23）
+## v2.6.8（2026-12-24）
+
+- **ViewHook 伴侣模块升至 `v1.2.0` 与 `:mcp` 守护前台自愈（保持 v2.6.8）**：
+  - 新增 `HubBootReceiver` 与 `linkToDeath` 自动重连，支持全可见窗口（Activity / Dialog / PopupWindow / 输入法 / 悬浮窗 / SystemUI）、多进程隔离及 R8 混淆 Compose 兼容遍历（`getAccessibilityNodeProvider()`）。
+  - 空包名全局查询仅遍历 `resumed` 或含特殊窗口的在线进程，避免打到后台冻结进程；`McpAdbGateway` 在 `auto`/`hybrid` 模式下校验主包名与当前前台包名一致，不一致即自动回退 `UiAutomation`（指定包名查询路径保持毫秒级直达）。
+  - 补齐 `MainActivity.onResume` 对 `:mcp` 守护进程的前台兜底自愈，解决后台 `startForegroundService` 受限或守护被回收后未自动拉起的问题。
 
 - **新增客户端「版本更新」功能（自动 / 手动双模式）**：
   - 设置页新增「版本更新」入口与弹窗，直接从文档站静态清单 `downloads/version.json` 检查新版本并下载最新 APK。

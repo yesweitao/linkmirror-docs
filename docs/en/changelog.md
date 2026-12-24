@@ -4,7 +4,12 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 
 ---
 
-## v2.6.8 (2026-12-23)
+## v2.6.8 (2026-12-24)
+
+- **ViewHook Companion `v1.2.0` & `:mcp` Foreground Self-Healing (v2.6.8)**:
+  - Added `HubBootReceiver` and `linkToDeath` auto-reconnect, full visible window capture (Activity, Dialog, PopupWindow, IME, overlays, SystemUI), multi-process isolation, and R8-proof Compose traversal (`getAccessibilityNodeProvider()`).
+  - Empty-package global dumps now filter to `resumed` or special-window processes to avoid hitting frozen background apps; `McpAdbGateway` checks foreground package consistency in `auto`/`hybrid` modes and automatically falls back to `UiAutomation` on mismatch while keeping explicit-package queries untouched.
+  - Added foreground self-healing in `MainActivity.onResume` to re-sync `:mcp` when background `startForegroundService` is restricted or the daemon process is reclaimed.
 
 - **In-App Software Update (Auto / Manual Modes)**:
   - Added the **App Update** entry and dialog in Settings backed by the static docs manifest `downloads/version.json`.

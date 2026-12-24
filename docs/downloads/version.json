@@ -1,11 +1,11 @@
 {
   "version": "2.6.8",
   "versionCode": 268,
-  "releaseDate": "2026-12-23",
+  "releaseDate": "2026-12-24",
   "apkFile": "lm-2.6.8-arm64-v8a.apk",
-  "apkUrl": "https://ttlog.eu.org/downloads/lm-2.6.8-arm64-v8a.apk?rev=53cee2e",
-  "sizeBytes": 15555637,
-  "sha256": "53cee2e15542fd257d0b077b8204f402cabf8424cb513590cb915fbf9827965b",
-  "changelog": "新增客户端「版本更新」；修复文件右边栏本机存储直达、快滑反向跟手及设置/MCP 页碰壁回弹；MCP 架构升级：拆分独立 :mcp 守护进程（主进程强杀/冷启动自动恢复中继）、OCR 模型改为 CDN 按需下载（APK 瘦身至 14.8 MiB）、移除内置 Termux 桥接与 UI 录制技能，新增事件长轮询、脱敏时间线、describe、包名白名单与跨设备批处理。",
-  "changelogEn": "Added in-app App Update; fixed Files local-storage navigation, rapid swipe-reversal touch, and Settings/MCP overscroll rebound; MCP upgrade: isolated :mcp daemon process (with automatic relay recovery on main process restart), on-demand CDN OCR model download (APK slimmed to 14.8 MiB), removed built-in Termux bridge and UI recording skills, and added event long-polling, redacted timeline, describe, package allowlist, and bounded multi-device batch."
+  "apkUrl": "https://ttlog.eu.org/downloads/lm-2.6.8-arm64-v8a.apk?rev=39204b7",
+  "sizeBytes": 15559733,
+  "sha256": "39204b762866ee3ac9c795c9c129bdebd3cad263a50fa307f21ee5913a4ea80a",
+  "changelog": "新增客户端「版本更新」；修复文件右边栏本机存储直达、快滑反向跟手及设置/MCP 页碰壁回弹；MCP 架构升级：拆分独立 :mcp 守护进程（补齐前台兜底自愈与主进程重启自动恢复中继）、OCR 模型 CDN 按需下载（APK 瘦身至 14.8 MiB）、移除 Termux 桥接与 UI 录制技能；配套 ViewHook 升至 v1.2.0（自动加载/自愈、全可见窗口与 R8 Compose 兼容、空包名仅查前台/特殊窗口、MCP 自动回退防陈旧树）。",
+  "changelogEn": "Added in-app App Update; fixed Files local-storage navigation, rapid swipe-reversal touch, and Settings/MCP overscroll rebound; MCP upgrade: isolated :mcp daemon (with foreground self-healing and automatic relay recovery), on-demand CDN OCR models (14.8 MiB APK), removed Termux bridge and UI recording skills; bundled ViewHook updated to v1.2.0 (auto-sync/death-link recovery, full visible windows, R8-proof Compose traversal, foreground/special-window filtering, and MCP stale-tree auto-fallback)."
 }

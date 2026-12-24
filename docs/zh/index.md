@@ -11,7 +11,7 @@ description: LinkMirror 是 Android ADB 远程助手、SSH 终端管理器与 AI
 
 ## 立即下载
 
-- **Android 客户端（`v2.6.8` / `arm64-v8a`，更新日期：`2026-12-23`）**：<a class="md-button md-button--primary" href="downloads/lm-2.6.8-arm64-v8a.apk?rev=53cee2e" data-lm-download="lm-apk-v268">下载 lm-2.6.8-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v268">–</span></a> <a class="md-button" href="downloads/lm-view-hook-1.0.0.apk?rev=553c164">下载 ViewHook LSPosed 模块</a> <a class="md-button" href="changelog/" data-lm-changelog="1">版本更新记录</a>
+- **Android 客户端（`v2.6.8` / `arm64-v8a`，更新日期：`2026-12-24`）**：<a class="md-button md-button--primary" href="downloads/lm-2.6.8-arm64-v8a.apk?rev=39204b7" data-lm-download="lm-apk-v268">下载 lm-2.6.8-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v268">–</span></a> <a class="md-button" href="downloads/lm-view-hook-1.2.0.apk?rev=b0b56d9">下载 ViewHook LSPosed 模块 v1.2.0</a> <a class="md-button" href="changelog/" data-lm-changelog="1">版本更新记录</a>
 - **中继服务端二进制（`v2.3.0`）**：<a href="downloads/linkmirror-relay-linux-amd64" data-lm-download="lm-relay-amd64">linux-amd64<span class="lm-download-count" data-lm-stat="lm-relay-amd64">–</span></a> · <a href="downloads/linkmirror-relay-linux-arm64" data-lm-download="lm-relay-arm64">linux-arm64<span class="lm-download-count" data-lm-stat="lm-relay-arm64">–</span></a>
 
 ---
@@ -24,7 +24,7 @@ description: LinkMirror 是 Android ADB 远程助手、SSH 终端管理器与 AI
 
     ---
 
-    下载最新安装包 `v2.6.8`（2026-12-23），了解主控端与被控端角色分工、权限配置与五页导航。
+    下载最新安装包 `v2.6.8`（2026-12-24），了解主控端与被控端角色分工、权限配置与五页导航。
 
     [:octicons-arrow-right-24: 前往快速开始](getting-started/index.md)
 
