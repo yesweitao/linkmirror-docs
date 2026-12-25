@@ -3,7 +3,7 @@
   "versionCode": 270,
   "releaseDate": "2026-12-24",
   "apkFile": "lm-2.6.10-arm64-v8a.apk",
-  "apkUrl": "https://ttlog.eu.org/downloads/lm-2.6.10-arm64-v8a.apk?rev=c919d4f",
+  "apkUrl": "https://020892.xyz/downloads/lm-2.6.10-arm64-v8a.apk?rev=c919d4f",
   "sizeBytes": 15563829,
   "sha256": "c919d4f87cc4dcb1bd8948c57e701b9adc208f49e62e03e687acc2fd17630c80",
   "changelog": "终端控制台完整适配物理键盘与定制输入法（含 Trime-Gboard-Pro v1.3 编程键板）物理快捷键：新增纯逻辑 TerminalKeyEncoder 统一编码 Ctrl/Alt/Shift 组合键（支持 Ctrl+Alt 同时生效）、方向/Home/End/Ins/Del/PgUp/PgDn 及 F1~F12（含 F4）标准 xterm CSI/SS3 序列、Shift+Tab（ESC[Z）、Shift/Alt+Return（ESC+CR）与 Ctrl+Return（LF）；修复跨进程 RemoteInputConnectionImpl.performContextMenuAction 恒返回 true 导致 Ctrl+A/Z/Y/X 被吞掉的问题，直接映射为标准终端控制字节，并保留选区复制与剪贴板粘贴。",

@@ -1,6 +1,6 @@
 site_name: LinkMirror
 site_description: LinkMirror 是 Android ADB 远程助手、SSH 终端管理器与 AI 辅助工具（内置 MCP 服务器），支持低延迟投屏触控、跨公网中继/P2P 与双栏文件桥。
-site_url: https://ttlog.eu.org/
+site_url: https://020892.xyz/
 copyright: Copyright &copy; 2026 LinkMirror. All rights reserved.
 
 theme:

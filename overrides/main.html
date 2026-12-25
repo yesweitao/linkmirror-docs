@@ -56,7 +56,7 @@
   {% set lm_canonical = lm_meta.lm_canonical_abs or page.canonical_url or config.site_url %}
   {% set lm_is_home = page.is_homepage or lm_meta.lm_is_homepage | default(false) %}
   {% set lm_title = lm_meta.seo_title or (page.title ~ ' - ' ~ config.site_name if page.title and not lm_is_home else config.site_name) %}
-  {% set lm_og_image = 'https://ttlog.eu.org/assets/og-cover.png' %}
+  {% set lm_og_image = 'https://020892.xyz/assets/og-cover.png' %}
   {% set lm_ver = config.extra.lm_version | default('2.6.4') %}
   {% set lm_apk = config.extra.lm_apk_file | default('lm-2.6.4-arm64-v8a.apk') %}
   {% set lm_date = config.extra.lm_release_date | default('2026-12-22') %}
@@ -82,7 +82,7 @@
         "@type": "WebSite",
         "name": "LinkMirror",
         "alternateName": {{ (["LinkMirror Documentation", "LinkMirror Official"] if lm_lang == 'en' else ["LinkMirror 官方文档", "LinkMirror 文档中心"]) | tojson }},
-        "url": "https://ttlog.eu.org/",
+        "url": "https://020892.xyz/",
         "inLanguage": "{{ 'en' if lm_lang == 'en' else 'zh-CN' }}"
       },
       {
@@ -91,8 +91,8 @@
         "operatingSystem": "Android 9+ (arm64-v8a)",
         "applicationCategory": "DeveloperApplication",
         "description": {{ lm_desc | tojson }},
-        "url": "https://ttlog.eu.org/",
-        "downloadUrl": "https://ttlog.eu.org/downloads/{{ lm_apk }}",
+        "url": "https://020892.xyz/",
+        "downloadUrl": "https://020892.xyz/downloads/{{ lm_apk }}",
         "softwareVersion": "{{ lm_ver }}",
         "dateModified": "{{ lm_date }}",
         "image": "{{ lm_og_image }}",
@@ -122,7 +122,7 @@
     "isPartOf": {
       "@type": "WebSite",
       "name": "LinkMirror",
-      "url": "https://ttlog.eu.org/"
+      "url": "https://020892.xyz/"
     }
   }
   </script>

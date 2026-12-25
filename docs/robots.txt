@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ttlog.eu.org/sitemap.xml
+Sitemap: https://020892.xyz/sitemap.xml
