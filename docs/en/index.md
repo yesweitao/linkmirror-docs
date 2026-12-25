@@ -14,6 +14,6 @@ description: LinkMirror is an Android ADB remote assistant, SSH terminal manager
 
 ## Quick Links
 
-- **Latest Android APK (`v2.6.11`, `arm64-v8a`, updated `2026-12-25`)**: <a href="../downloads/lm-2.6.11-arm64-v8a.apk?rev=74daf77" data-lm-download="lm-apk-v271">Download lm-2.6.11-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v271">–</span></a> · <a href="../downloads/lm-view-hook-1.2.0.apk?rev=b0b56d9">ViewHook LSPosed Module v1.2.0</a> · <a href="changelog/" data-lm-changelog="1">Changelog</a>
+- **Latest Android APK (`v2.6.11`, `arm64-v8a`, updated `2026-12-25`)**: <a href="../downloads/lm-2.6.11-arm64-v8a.apk?rev=5a5f510" data-lm-download="lm-apk-v271">Download lm-2.6.11-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v271">–</span></a> · <a href="../downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">ViewHook LSPosed Module v1.2.1</a> · <a href="changelog/" data-lm-changelog="1">Changelog</a>
 - **Highlights**: Hardened `:mcp` daemon keep-alive (`BIND_IMPORTANT` cross-process binding, persisted `bridgeToken`, FGS state tracking & `onTimeout`) and eliminated idle background battery drain (zero standby `WakeLock`/`WifiLock` for companion mode & idle ProxyMux, adaptive LAN beacon & event-driven ingress backoff); migrated default docs, update, and OCR model URLs to `https://020892.xyz`.
 - **Contact & Feedback**: `weitaosall@gmail.com`

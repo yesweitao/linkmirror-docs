@@ -3,9 +3,9 @@
   "versionCode": 271,
   "releaseDate": "2026-12-25",
   "apkFile": "lm-2.6.11-arm64-v8a.apk",
-  "apkUrl": "https://020892.xyz/downloads/lm-2.6.11-arm64-v8a.apk?rev=74daf77",
+  "apkUrl": "https://020892.xyz/downloads/lm-2.6.11-arm64-v8a.apk?rev=5a5f510",
   "sizeBytes": 15567925,
-  "sha256": "74daf774ddbd050970e84071a76a3cbfa8e641c4108ed81aa7ea1fc1bd2e9c9f",
+  "sha256": "5a5f510747328187900fe4f6774125b0aa1068b1073be76efbc1c6e4732d96c0",
   "changelog": "强化 :mcp 独立进程后台保活并压制后台待机耗电：主进程与 :mcp 通过 BIND_IMPORTANT 深绑并在断连/syncPending 时多入口自愈补偿，持久化会话期 bridgeToken（0600），补齐 FGS 状态追踪与 onTimeout 保护；伴侣待机与空闲 ProxyMux 长连接不再常持 WakeLock/WifiLock（仅真实 ADB 数据/投屏桥接按需升单锁），移除局域网广播端独立 WakeLock/MulticastLock 并改为亮屏 3s / 息屏 20s 自适应发包与 30s 缓存，MCP/Web 控制台入站看门狗与 WebRTC SSE 重连改为事件驱动加指数退避；同时将默认文档、更新源与 OCR 模型源域名切换为 https://020892.xyz。",
   "changelogEn": "Hardened :mcp daemon keep-alive and eliminated idle background battery drain: added cross-process BIND_IMPORTANT binding with multi-entry syncPending recovery, persisted session bridgeToken (0600), and explicit FGS state tracking with onTimeout handling; companion standby and idle ProxyMux connections no longer hold WakeLock/WifiLock (elevated single lock only for active ADB data/streaming bridges), removed redundant broadcaster WakeLock/MulticastLock with 3s interactive / 20s screen-off adaptive interval and 30s caching, switched MCP/WebConsole ingress watchdogs to event-driven exponential backoff, and added SSE reconnect backoff. Also migrated default docs, update manifest, and OCR model URLs to https://020892.xyz."
 }
