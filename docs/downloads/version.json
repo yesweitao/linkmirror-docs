@@ -1,11 +1,11 @@
 {
-  "version": "2.6.9",
-  "versionCode": 269,
+  "version": "2.6.10",
+  "versionCode": 270,
   "releaseDate": "2026-12-24",
-  "apkFile": "lm-2.6.9-arm64-v8a.apk",
-  "apkUrl": "https://ttlog.eu.org/downloads/lm-2.6.9-arm64-v8a.apk?rev=42fdf92",
-  "sizeBytes": 15559733,
-  "sha256": "42fdf92556c18bfe128dbea2b75243a45f526f1f2ff904187bc3a338b191c479",
-  "changelog": "修复 SSH/本机终端在 CLI 输入框输入中文时光标严重偏移及中英文混排漂移的问题：补齐 CSI Ps Z（CBT 反向制表符）与 CSI Ps I（CHT 正向制表符）8 列制表位跳转，隔离 Kitty keyboard protocol（CSI ?/</= u）避免误触发 DECRC 恢复光标，覆盖/局部擦除宽字符时连带清理孤立半格；终端画布逐字将 CJK 宽字符居中绘入精确 2 列槽位（零堆分配），并同步更新反色光标覆盖绘制。",
-  "changelogEn": "Fixed severe cursor offset and mixed CJK/ASCII drift when typing Chinese in SSH/local terminal CLI inputs: added CSI Ps Z (CBT) and CSI Ps I (CHT) 8-column tab stops, ignored Kitty keyboard protocol (CSI ?/</= u) so it no longer triggers DECRC cursor restore, cleared orphaned wide-char halves on overwrite and partial erase, and aligned wide CJK glyphs inside exact 2-cell slots (zero-allocation) for both normal text and inverse cursor overlay."
+  "apkFile": "lm-2.6.10-arm64-v8a.apk",
+  "apkUrl": "https://ttlog.eu.org/downloads/lm-2.6.10-arm64-v8a.apk?rev=c919d4f",
+  "sizeBytes": 15563829,
+  "sha256": "c919d4f87cc4dcb1bd8948c57e701b9adc208f49e62e03e687acc2fd17630c80",
+  "changelog": "终端控制台完整适配物理键盘与定制输入法（含 Trime-Gboard-Pro v1.3 编程键板）物理快捷键：新增纯逻辑 TerminalKeyEncoder 统一编码 Ctrl/Alt/Shift 组合键（支持 Ctrl+Alt 同时生效）、方向/Home/End/Ins/Del/PgUp/PgDn 及 F1~F12（含 F4）标准 xterm CSI/SS3 序列、Shift+Tab（ESC[Z）、Shift/Alt+Return（ESC+CR）与 Ctrl+Return（LF）；修复跨进程 RemoteInputConnectionImpl.performContextMenuAction 恒返回 true 导致 Ctrl+A/Z/Y/X 被吞掉的问题，直接映射为标准终端控制字节，并保留选区复制与剪贴板粘贴。",
+  "changelogEn": "Added full terminal support for physical keyboards and custom IME programming shortcuts (including Trime-Gboard-Pro v1.3): introduced TerminalKeyEncoder for xterm/VT220 Ctrl/Alt/Shift chords (including simultaneous Ctrl+Alt), navigation/editing keys (Home/End/Ins/Del/PgUp/PgDn), F1-F12 (incl. F4), Shift+Tab (ESC[Z), Shift/Alt+Return (ESC+CR), and Ctrl+Return (LF); mapped performContextMenuAction directly to terminal control bytes (fixing cross-process RemoteInputConnectionImpl swallowing Ctrl+A/Z/Y/X) while preserving selection copy and clipboard paste."
 }

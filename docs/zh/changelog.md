@@ -4,6 +4,15 @@
 
 ---
 
+## v2.6.10（2026-12-24）
+
+- **终端控制台适配物理键盘与 Trime-Gboard-Pro v1.3 物理快捷键**：
+  - 新增纯逻辑 `TerminalKeyEncoder` 统一编码 `Ctrl` / `Alt` / `Shift` 组合键（支持 `Ctrl+Alt` 同时生效及终端辅助栏软修饰键合并消费），剥离 `Ctrl`/`Alt` 后取基础 Unicode 并补齐字母、数字与常用标点键码回退。
+  - 完整支持 `Shift+Tab`（`\x1b[Z`）、`Alt+Tab`（`\x1b\t`）、`Shift/Alt+Return`（`\x1b\r`）、`Ctrl+Return`（`\n`）、`Ctrl+Del` / `Alt+Del`、以及方向 / `Home` / `End` / `Insert` / `Delete` / `PageUp` / `PageDown` / `F1~F12`（含 `F4`）标准 xterm CSI/SS3 序列与 `DECCKM` 模式。
+  - 修复跨进程 `RemoteInputConnectionImpl.performContextMenuAction` 异步恒返回 `true` 导致 `hook_ctrl_a`/`hook_ctrl_zy` 吞掉快捷键的问题：直接映射 `selectAll`（`\x01`）、`undo`（`\x1a`）、`redo`（`\x19`）、`cut`（`\x18`）、`copy`（选区复制，否则 `\x03`）与 `paste`（剪贴板粘贴）。
+
+---
+
 ## v2.6.9（2026-12-24）
 
 - **修复 SSH/本机终端 CLI 输入框输入中文时光标严重偏移及中英文混排漂移**：

@@ -14,6 +14,6 @@ description: LinkMirror is an Android ADB remote assistant, SSH terminal manager
 
 ## Quick Links
 
-- **Latest Android APK (`v2.6.9`, `arm64-v8a`, updated `2026-12-24`)**: <a href="../downloads/lm-2.6.9-arm64-v8a.apk?rev=42fdf92" data-lm-download="lm-apk-v269">Download lm-2.6.9-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v269">–</span></a> · <a href="../downloads/lm-view-hook-1.2.0.apk?rev=b0b56d9">ViewHook LSPosed Module v1.2.0</a> · <a href="changelog/" data-lm-changelog="1">Changelog</a>
-- **Highlights**: Fixed severe cursor offset and mixed CJK/ASCII drift when typing Chinese in SSH/local terminal CLI inputs (CBT/CHT tab stops, Kitty keyboard protocol CSI isolation, orphaned wide-char cleanup, and exact 2-cell CJK glyph alignment); includes in-app updater, isolated `:mcp` daemon, on-demand CDN OCR models, and ViewHook v1.2.0.
+- **Latest Android APK (`v2.6.10`, `arm64-v8a`, updated `2026-12-24`)**: <a href="../downloads/lm-2.6.10-arm64-v8a.apk?rev=c919d4f" data-lm-download="lm-apk-v270">Download lm-2.6.10-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v270">–</span></a> · <a href="../downloads/lm-view-hook-1.2.0.apk?rev=b0b56d9">ViewHook LSPosed Module v1.2.0</a> · <a href="changelog/" data-lm-changelog="1">Changelog</a>
+- **Highlights**: Full terminal support for physical keyboards and Trime-Gboard-Pro v1.3 shortcuts (`Ctrl`/`Alt`/`Shift` chords, `Shift+Tab`, `Shift/Alt+Return`, navigation/editing keys, `F1`–`F12`, and direct `performContextMenuAction` mapping for `Ctrl+A`/`Z`/`Y`/`X`); includes CJK CLI cursor alignment fix, in-app updater, isolated `:mcp` daemon, on-demand CDN OCR models, and ViewHook v1.2.0.
 - **Contact & Feedback**: `weitaosall@gmail.com`

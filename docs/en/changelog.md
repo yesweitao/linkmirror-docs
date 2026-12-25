@@ -4,6 +4,15 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 
 ---
 
+## v2.6.10 (2026-12-24)
+
+- **Terminal Support for Physical Keyboards & Trime-Gboard-Pro v1.3 Shortcuts**:
+  - Added pure-Kotlin `TerminalKeyEncoder` to encode `Ctrl` / `Alt` / `Shift` chords (including simultaneous `Ctrl+Alt` and soft-modifier merging with the terminal accessory bar), resolving base Unicode without `Ctrl`/`Alt` flags plus fallback mappings for letters, digits, and punctuation.
+  - Added standard xterm CSI/SS3 encoding for `Shift+Tab` (`\x1b[Z`), `Alt+Tab` (`\x1b\t`), `Shift/Alt+Return` (`\x1b\r`), `Ctrl+Return` (`\n`), `Ctrl+Del` / `Alt+Del`, arrows, `Home` / `End`, `Insert` / `Delete` / `PageUp` / `PageDown`, and `F1`–`F12` (incl. `F4`), respecting `DECCKM`.
+  - Fixed cross-process `RemoteInputConnectionImpl.performContextMenuAction` always returning `true` (which swallowed `Ctrl+A`/`Z`/`Y`/`X` under IME Ctrl hooks) by mapping `selectAll` (`\x01`), `undo` (`\x1a`), `redo` (`\x19`), `cut` (`\x18`), `copy` (copy selection or `\x03`), and `paste` (clipboard paste) directly.
+
+---
+
 ## v2.6.9 (2026-12-24)
 
 - **Fixed Severe Cursor Offset and Mixed CJK/ASCII Drift in SSH/Local Terminal CLI Inputs**:
