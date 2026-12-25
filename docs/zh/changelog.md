@@ -4,6 +4,20 @@
 
 ---
 
+## v2.6.11（2026-12-25）
+
+- **强化 `:mcp` 独立进程后台保活**：
+  - `AdbKeepAliveService` ↔ `McpDaemonService` 建立跨进程 `BIND_AUTO_CREATE or BIND_IMPORTANT` 深绑，断连自动回调重拉与同步，并在 `syncState` / `onStartCommand` 补偿 `isSyncPending()`（不再仅靠打开 UI）。
+  - 显式追踪 `McpDaemonService` 前台状态（失败 15s 重试最多 3 次）并覆写 `onTimeout` 安全停服；`wakeMainProcess()` 失败自动回退 `startService` 并记录异常日志。
+  - 会话期 `bridgeToken` 持久化至私有 `filesDir/.mcp_bridge_token`（`0600`），仅在主动停服或轮换令牌时变更，消除主进程重启后 `:mcp` 与主进程失配返回 `401`。
+- **零逻辑变更压制后台耗电**：
+  - 伴侣待机模式与空闲长连接 `ProxyMux` 不再触发 `PARTIAL_WAKE_LOCK` / `HIGH_PERF` WifiLock（拆分 `activeDataBridgesCount` 仅对真实 ADB 数据/投屏桥接升锁）；Android 10+ 改为单 WifiLock 按需切换（串流 `FULL_LOW_LATENCY`，后台数据桥/关键态 `FULL_HIGH_PERF`），`WakeLock` 剩余 >5 分钟跳过释放重申请，`syncState` 按 `(endpoint, status, isCritical)` 去重。
+  - `LanBeaconBroadcaster` 移除独立 `WakeLock` / `MulticastLock`，亮屏 3s / 息屏 20s 自适应发包并 30s 缓存网卡、端口探活与电量。
+  - `McpRelayIngress` 与 `WebConsoleIngress` 改为 `ReentrantLock + Condition` 事件驱动（正常 60s 兜底、失败 `2s→5s→15s→60s` 指数退避，中继连通即时唤醒）；`WebRtcBridgeHost` SSE 重连增加 `500ms→30s` 指数退避。
+- **官方域名迁移**：默认文档站、应用更新清单与 OCR 模型 CDN 地址统一切换为 `https://020892.xyz`。
+
+---
+
 ## v2.6.10（2026-12-24）
 
 - **终端控制台适配物理键盘与 Trime-Gboard-Pro v1.3 物理快捷键**：

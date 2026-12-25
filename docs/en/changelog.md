@@ -4,6 +4,20 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 
 ---
 
+## v2.6.11 (2026-12-25)
+
+- **Hardened `:mcp` Daemon Background Keep-Alive**:
+  - Added cross-process `BIND_AUTO_CREATE or BIND_IMPORTANT` binding from `AdbKeepAliveService` to `McpDaemonService` with automatic disconnect recovery and multi-entry `isSyncPending()` compensation in `syncState` / `onStartCommand`.
+  - Tracked `McpDaemonService` foreground state explicitly (up to 3 retries at 15s intervals), added `onTimeout` overrides for safe shutdown, and added `startService` fallback logging for `wakeMainProcess()`.
+  - Persisted session `bridgeToken` in private `filesDir/.mcp_bridge_token` (`0600`), rotating only on explicit `stop()` or token rotation to avoid stale `401` mismatches across main-process restarts.
+- **Zero-Behavior-Change Background Battery Optimization**:
+  - Companion standby mode and idle `ProxyMux` connections no longer hold `PARTIAL_WAKE_LOCK` / `HIGH_PERF` WifiLock (`activeDataBridgesCount` elevates locks only for real ADB data/streaming bridges); switched Android 10+ to a single WifiLock (`FULL_LOW_LATENCY` for streaming, `FULL_HIGH_PERF` for background data/critical), skipped `WakeLock` release/re-acquire with >5 min remaining, and deduplicated `syncState` calls.
+  - Removed redundant `WakeLock` / `MulticastLock` from `LanBeaconBroadcaster`, switching to 3s interactive / 20s screen-off adaptive intervals with 30s caching for NICs, port probes, and battery info.
+  - Replaced polling loops in `McpRelayIngress` and `WebConsoleIngress` with event-driven `ReentrantLock + Condition` watchdogs (60s steady interval, `2s→5s→15s→60s` failure backoff, instant wake on relay connect) and added `500ms→30s` exponential backoff to WebRTC SSE reconnects.
+- **Domain Migration**: Migrated default docs, update manifest, and OCR model CDN URLs to `https://020892.xyz`.
+
+---
+
 ## v2.6.10 (2026-12-24)
 
 - **Terminal Support for Physical Keyboards & Trime-Gboard-Pro v1.3 Shortcuts**:

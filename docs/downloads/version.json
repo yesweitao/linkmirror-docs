@@ -1,11 +1,11 @@
 {
-  "version": "2.6.10",
-  "versionCode": 270,
-  "releaseDate": "2026-12-24",
-  "apkFile": "lm-2.6.10-arm64-v8a.apk",
-  "apkUrl": "https://020892.xyz/downloads/lm-2.6.10-arm64-v8a.apk?rev=c919d4f",
-  "sizeBytes": 15563829,
-  "sha256": "c919d4f87cc4dcb1bd8948c57e701b9adc208f49e62e03e687acc2fd17630c80",
-  "changelog": "终端控制台完整适配物理键盘与定制输入法（含 Trime-Gboard-Pro v1.3 编程键板）物理快捷键：新增纯逻辑 TerminalKeyEncoder 统一编码 Ctrl/Alt/Shift 组合键（支持 Ctrl+Alt 同时生效）、方向/Home/End/Ins/Del/PgUp/PgDn 及 F1~F12（含 F4）标准 xterm CSI/SS3 序列、Shift+Tab（ESC[Z）、Shift/Alt+Return（ESC+CR）与 Ctrl+Return（LF）；修复跨进程 RemoteInputConnectionImpl.performContextMenuAction 恒返回 true 导致 Ctrl+A/Z/Y/X 被吞掉的问题，直接映射为标准终端控制字节，并保留选区复制与剪贴板粘贴。",
-  "changelogEn": "Added full terminal support for physical keyboards and custom IME programming shortcuts (including Trime-Gboard-Pro v1.3): introduced TerminalKeyEncoder for xterm/VT220 Ctrl/Alt/Shift chords (including simultaneous Ctrl+Alt), navigation/editing keys (Home/End/Ins/Del/PgUp/PgDn), F1-F12 (incl. F4), Shift+Tab (ESC[Z), Shift/Alt+Return (ESC+CR), and Ctrl+Return (LF); mapped performContextMenuAction directly to terminal control bytes (fixing cross-process RemoteInputConnectionImpl swallowing Ctrl+A/Z/Y/X) while preserving selection copy and clipboard paste."
+  "version": "2.6.11",
+  "versionCode": 271,
+  "releaseDate": "2026-12-25",
+  "apkFile": "lm-2.6.11-arm64-v8a.apk",
+  "apkUrl": "https://020892.xyz/downloads/lm-2.6.11-arm64-v8a.apk?rev=74daf77",
+  "sizeBytes": 15567925,
+  "sha256": "74daf774ddbd050970e84071a76a3cbfa8e641c4108ed81aa7ea1fc1bd2e9c9f",
+  "changelog": "强化 :mcp 独立进程后台保活并压制后台待机耗电：主进程与 :mcp 通过 BIND_IMPORTANT 深绑并在断连/syncPending 时多入口自愈补偿，持久化会话期 bridgeToken（0600），补齐 FGS 状态追踪与 onTimeout 保护；伴侣待机与空闲 ProxyMux 长连接不再常持 WakeLock/WifiLock（仅真实 ADB 数据/投屏桥接按需升单锁），移除局域网广播端独立 WakeLock/MulticastLock 并改为亮屏 3s / 息屏 20s 自适应发包与 30s 缓存，MCP/Web 控制台入站看门狗与 WebRTC SSE 重连改为事件驱动加指数退避；同时将默认文档、更新源与 OCR 模型源域名切换为 https://020892.xyz。",
+  "changelogEn": "Hardened :mcp daemon keep-alive and eliminated idle background battery drain: added cross-process BIND_IMPORTANT binding with multi-entry syncPending recovery, persisted session bridgeToken (0600), and explicit FGS state tracking with onTimeout handling; companion standby and idle ProxyMux connections no longer hold WakeLock/WifiLock (elevated single lock only for active ADB data/streaming bridges), removed redundant broadcaster WakeLock/MulticastLock with 3s interactive / 20s screen-off adaptive interval and 30s caching, switched MCP/WebConsole ingress watchdogs to event-driven exponential backoff, and added SSE reconnect backoff. Also migrated default docs, update manifest, and OCR model URLs to https://020892.xyz."
 }
