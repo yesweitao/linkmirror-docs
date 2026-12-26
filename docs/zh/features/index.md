@@ -10,6 +10,7 @@
 - [双栏文件桥](file-bridge.md)：跨端零落盘高速拷贝、压缩解压与文件编辑
 - [双端应用管理](app-manager.md)：导出 APK、跨端互装、清除数据与进程管理
 - [日志采集（Logcat）](logcat.md)：多源常驻采集、应用进程过滤与正则导出
+- [eBPF 抓包与 UID 转发](ebpf-capture.md)：免证书 TLS 1.3/1.2 解密、HAR/Diff/重放、QUIC 回落 H2 与局域网/虚拟网 UID 代理转发
 - [全局布局分析](layout-inspector.md)：本机跨应用悬浮分析与远程四栏检查器
 - [图案解锁与加密备份](unlock-and-backup.md)：预设/准星图案解锁与全量配置加密迁移
 - [USB Fastboot 刷机](fastboot.md)：OTG 线刷引导、快捷变量查验与终端刷写

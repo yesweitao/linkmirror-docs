@@ -15,4 +15,5 @@
 - [Docker 与 NAS 部署](docker.md)：一行命令、Docker Compose 及群晖/飞牛/威联通 NAS 部署指南。
 - [Linux、OpenWrt 与旁路网关](binary-router.md)：`systemd` / OpenWrt `procd` 原生部署，以及 `-proxy-agent` 独立内网网关。
 - [桌面端虚拟网代理（`-client-proxy`）](client-proxy.md)：在 Windows / macOS / Linux 电脑开启 `127.0.0.1:10809` 访问虚拟网设备与 MCP。
+- [Cloudflare Workers 盲中继](cloudflare.md)：零依赖 Serverless 免费层轻量 `LMRL` 盲转发备选方案。
 - [配置参数、安全与反向代理](configuration.md)：`relay.json` 全字段、环境变量、命令行参数与四层 TCP/UDP 转发规范。

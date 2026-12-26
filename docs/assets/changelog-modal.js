@@ -3,15 +3,33 @@
   var DATA = {
     zh: {
       title: "版本更新记录",
-      latest: "最新 v2.6.8",
+      latest: "最新 v2.6.12",
       fullLabel: "查看完整更新日志 →",
       hint: "按 Esc 或点击遮罩关闭",
       closeLabel: "关闭",
       entries: [
         {
+          version: "v2.6.12",
+          date: "2026-12-26",
+          latest: true,
+          items: [
+            "新增独立 eBPF SSL/TLS 明文抓包工作区（eCapture v2.12.2 按需托管 + 12KB 纯 eBPF Keylog 微引擎、TLS 1.3/1.2 实时解密、H1/H2 重组、Wireshark DSB .pcapng 与流式媒体抓取/预览/相册导出）。",
+            "增强 eBPF 解码与排障：gRPC/Protobuf/WebSocket/SSE/deflate 解码、HAR 1.2 导出、请求 Diff/免证书重放、QUIC 盲区识别与按 UID 临时屏蔽 UDP 443 回落 H2、敏感字段脱敏自诊。",
+            "新增局域网与专有虚拟网（10.248.x.x）指定 UID 外部代理转发（支持 MCP forward_status/start/stop 自动化操控）。",
+            "加强 MCP 安全契约与 Agent 协作：保留名隔离、trusted=false、0600 凭据文件、POST /mcp/run-end、Shizuku/Sui 五档特权通道、脱敏分享码与自动还原点、任务态悬浮岛、SKILL.md 自然语言生命周期闭环，以及可选 Cloudflare Workers LMRL 盲中继。",
+            "修复嵌套/兄弟叠层弹窗透明透字（如「配套脚本」编辑弹窗）及 Agent 协作卡片按钮层级反转。",
+          ],
+        },
+        {
+          version: "v2.6.11",
+          date: "2026-12-25",
+          items: [
+            "强化 :mcp 独立进程深绑与断连自愈，压制伴侣待机/广播/巡检后台耗电；默认域名迁移至 020892.xyz。",
+          ],
+        },
+        {
           version: "v2.6.8",
           date: "2026-12-23",
-          latest: true,
           items: [
             "设置页新增「版本更新」功能，支持自动/手动双模式从文档站拉取新版 APK，内置 SHA-256 校验、包名/版本号核验及 Fake-IP 代理 DoH+SNI 回退。",
             "修复终端「文件」卡片右边栏从系统根目录 `/` 切换至「本机存储（/storage/emulated/0）」无法直达的问题，并修正 `/` 面包屑显示。",
@@ -105,15 +123,33 @@
     },
     en: {
       title: "Release Changelog",
-      latest: "Latest v2.6.8",
+      latest: "Latest v2.6.12",
       fullLabel: "View full changelog →",
       hint: "Press Esc or click backdrop to close",
       closeLabel: "Close",
       entries: [
         {
+          version: "v2.6.12",
+          date: "2026-12-26",
+          latest: true,
+          items: [
+            "Added independent eBPF SSL/TLS capture workspace (on-demand eCapture v2.12.2 + 12KB pure-eBPF keylog micro-engine, live TLS 1.3/1.2, H1/H2, Wireshark DSB .pcapng, streaming media capture/preview/Gallery save).",
+            "Added gRPC/Protobuf/WebSocket/SSE/deflate decoding, HAR 1.2 export, request diff/replay, QUIC detection with per-UID UDP 443 H2 fallback, and masked sensitive-field diagnostics.",
+            "Added LAN DNAT and 10.248.x.x virtual-net per-UID external proxy forwarding with MCP forward_status/start/stop automation.",
+            "Hardened MCP safety & collaboration (reserved-name guards, trusted=false, 0600 credential files, POST /mcp/run-end, Shizuku/Sui privileged channel abstraction, sanitized share codes & restore points, task floating island, natural-language SKILL.md lifecycle, optional Cloudflare Workers LMRL blind relay).",
+            "Fixed nested/sibling dialog transparent bleed-through and governance card button tier hierarchy.",
+          ],
+        },
+        {
+          version: "v2.6.11",
+          date: "2026-12-25",
+          items: [
+            "Hardened :mcp daemon binding/recovery, cut idle background battery drain, and migrated default domain to 020892.xyz.",
+          ],
+        },
+        {
           version: "v2.6.8",
           date: "2026-12-23",
-          latest: true,
           items: [
             "Added in-app App Update in Settings (Auto/Manual modes) fetching from docs version.json with HTTPS, SHA-256 check, and Fake-IP DoH+SNI fallback.",
             "Fixed right-pane Local Storage shortcut staying stuck at / in the Files card, and corrected the / breadcrumb label.",

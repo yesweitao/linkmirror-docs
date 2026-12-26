@@ -40,7 +40,7 @@ description: LinkMirror 是 Android ADB 远程助手、SSH 终端管理器与 AI
 
     ---
 
-    投屏触控、音频与双向对讲、后台小窗、浏览器 Web 控制台、双栏文件桥、终端与布局分析全解析。
+    投屏触控、音频与双向对讲、后台小窗、浏览器 Web 控制台、双栏文件桥、终端、eBPF 抓包与 UID 代理转发全解析。
 
     [:octicons-arrow-right-24: 浏览核心功能](features/index.md)
 
@@ -48,7 +48,7 @@ description: LinkMirror 是 Android ADB 远程助手、SSH 终端管理器与 AI
 
     ---
 
-    面向 Cursor、Claude Code 等支持 MCP 协议的 AI 客户端提供 OAuth 2.1 授权、后台虚拟屏闭环与自愈 Skill 模板。
+    面向 Cursor、Claude Code 等支持 MCP 协议的 AI 客户端提供 18 个意图工具、安全契约、特权通道、任务悬浮岛与 `SKILL.md` 沉淀闭环。
 
     [:octicons-arrow-right-24: 接入 MCP 服务器](mcp/index.md)
 
@@ -56,7 +56,7 @@ description: LinkMirror 是 Android ADB 远程助手、SSH 终端管理器与 AI
 
     ---
 
-    单二进制 / Docker 自建跨公网中继与家庭内网网关（`v2.3.0`），支持虚拟网 IP 与 WebRTC STUN 打洞。
+    单二进制 / Docker 自建跨公网中继（`v2.3.0`），另提供可选 Cloudflare Workers 零知识 `LMRL` 盲中继方案。
 
     [:octicons-arrow-right-24: 部署中继服务端](relay-server/index.md)
 

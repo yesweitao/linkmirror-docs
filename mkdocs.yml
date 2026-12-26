@@ -173,6 +173,7 @@ nav:
       - 双栏文件桥: features/file-bridge.md
       - 双端应用管理: features/app-manager.md
       - 日志采集（Logcat）: features/logcat.md
+      - eBPF 抓包与 UID 转发: features/ebpf-capture.md
       - 全局布局分析: features/layout-inspector.md
       - 图案解锁与加密备份: features/unlock-and-backup.md
       - USB Fastboot 刷机: features/fastboot.md
@@ -186,6 +187,7 @@ nav:
       - Docker 与 NAS 部署: relay-server/docker.md
       - Linux、OpenWrt 与旁路网关: relay-server/binary-router.md
       - 桌面端虚拟网代理（-client-proxy）: relay-server/client-proxy.md
+      - Cloudflare Workers 盲中继: relay-server/cloudflare.md
       - 配置参数、安全与反向代理: relay-server/configuration.md
   - 排障、安全与反馈:
       - troubleshooting/index.md

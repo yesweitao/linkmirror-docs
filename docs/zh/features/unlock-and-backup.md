@@ -29,3 +29,13 @@
 
 !!! info "本地凭据安全与跨机迁移"
     日常运行中，应用内的 SSH 口令/私钥、中继共享 Key、MCP Bearer/上游令牌与 WHIP 令牌均通过 Android Keystore（`AES-256-GCM`）加密保存在本地私有存储中。执行导出备份时，这些凭据会被安全解密并重新封入由你口令派生的跨设备 `AES-256-GCM` 加密外壳；在新机恢复时再自动重新加密写入目标机的 Android Keystore。
+
+---
+
+## 3. 脱敏分享码与导入前自动还原点
+
+除全量加密备份外，**「MCP → 技能」** 页新增轻量配置与技能分享能力：
+
+- **分享码格式**：`linkmirror://share/<kind>?p=LMSH1:...&c=<sha256-8>`（支持 `profile` 配置模板、`upstream` MCP 上游与 `skill` `SKILL.md` 技能）。
+- **强制脱敏**：导出前自动剥离全部 `token` / `password` / `secret` / `privateKey` / `authKey` / `apiKey` 等敏感字段；导入的 MCP 上游默认停用且开启审批。
+- **自动还原点与一键回滚**：无论是导入分享码还是恢复全量备份，应用在覆盖写入前均会自动保存还原点快照（FIFO 保留最近 5 份），支持在界面一键回滚至导入前状态。
