@@ -1,11 +1,11 @@
 {
-  "version": "2.6.11",
-  "versionCode": 271,
-  "releaseDate": "2026-12-25",
-  "apkFile": "lm-2.6.11-arm64-v8a.apk",
-  "apkUrl": "https://020892.xyz/downloads/lm-2.6.11-arm64-v8a.apk?rev=5a5f510",
-  "sizeBytes": 15567925,
-  "sha256": "5a5f510747328187900fe4f6774125b0aa1068b1073be76efbc1c6e4732d96c0",
-  "changelog": "强化 :mcp 独立进程后台保活并压制后台待机耗电：主进程与 :mcp 通过 BIND_IMPORTANT 深绑并在断连/syncPending 时多入口自愈补偿，持久化会话期 bridgeToken（0600），补齐 FGS 状态追踪与 onTimeout 保护；伴侣待机与空闲 ProxyMux 长连接不再常持 WakeLock/WifiLock（仅真实 ADB 数据/投屏桥接按需升单锁），移除局域网广播端独立 WakeLock/MulticastLock 并改为亮屏 3s / 息屏 20s 自适应发包与 30s 缓存，MCP/Web 控制台入站看门狗与 WebRTC SSE 重连改为事件驱动加指数退避；同时将默认文档、更新源与 OCR 模型源域名切换为 https://020892.xyz。",
-  "changelogEn": "Hardened :mcp daemon keep-alive and eliminated idle background battery drain: added cross-process BIND_IMPORTANT binding with multi-entry syncPending recovery, persisted session bridgeToken (0600), and explicit FGS state tracking with onTimeout handling; companion standby and idle ProxyMux connections no longer hold WakeLock/WifiLock (elevated single lock only for active ADB data/streaming bridges), removed redundant broadcaster WakeLock/MulticastLock with 3s interactive / 20s screen-off adaptive interval and 30s caching, switched MCP/WebConsole ingress watchdogs to event-driven exponential backoff, and added SSE reconnect backoff. Also migrated default docs, update manifest, and OCR model URLs to https://020892.xyz."
+  "version": "2.6.12",
+  "versionCode": 272,
+  "releaseDate": "2026-12-26",
+  "apkFile": "lm-2.6.12-arm64-v8a.apk",
+  "apkUrl": "https://020892.xyz/downloads/lm-2.6.12-arm64-v8a.apk?rev=7e8d953",
+  "sizeBytes": 16010547,
+  "sha256": "7e8d953e19a63096ad60b46a9813fcfa520181e480c761eeb23679309e43989d",
+  "changelog": "新增独立 eBPF SSL/TLS 明文抓包工作区（免证书、按需托管 eCapture v2.12.2 与 12KB 纯 eBPF Keylog 微引擎，主包仅增约 440KB）：内置纯 Kotlin TLS 1.3/1.2 实时解密与 HTTP/1.1 & HTTP/2（HPACK + Huffman）重组、Wireshark DSB .pcapng 自动导出、ELF 偏移持久缓存（二次启动 <5ms）与 APK 内嵌库直扫；补齐磁盘流式媒体抓取、HTTP 206 Range 自动拼接、HLS/AES-128、主流平台分片适配与音视频合流、原生缩略图/VideoView 播放预览及 MediaStore 相册保存，支持 JSON 高亮、cURL 导出、历史会话与持久化收藏夹；同步重构宽视野顶栏与右上角下拉菜单，并新增 MCP ebpf 工具与 ebpf-capture 专项技能。",
+  "changelogEn": "Added an independent eBPF SSL/TLS plaintext capture workspace (cert-free, on-demand eCapture v2.12.2 + 12KB pure-eBPF keylog micro-engine): includes pure-Kotlin live TLS 1.3/1.2 decryption with HTTP/1.1 & HTTP/2 (HPACK + Huffman) reassembly, automatic Wireshark DSB .pcapng export, persistent ELF offset cache (<5ms warm start), and direct APK-embedded library scanning; added disk-streamed media capture, HTTP 206 Range assembly, HLS/AES-128, multi-platform media/UMP parsing and A/V muxing, native thumbnail/VideoView preview, and MediaStore Gallery export, alongside JSON highlighting, cURL export, session history, favorites, a streamlined wide-view top-bar dropdown menu, MCP ebpf tool, and the ebpf-capture skill."
 }

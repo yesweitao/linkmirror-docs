@@ -11,7 +11,7 @@ description: LinkMirror 是 Android ADB 远程助手、SSH 终端管理器与 AI
 
 ## 立即下载
 
-- **Android 客户端（`v2.6.11` / `arm64-v8a`，更新日期：`2026-12-25`）**：<a class="md-button md-button--primary" href="downloads/lm-2.6.11-arm64-v8a.apk?rev=5a5f510" data-lm-download="lm-apk-v271">下载 lm-2.6.11-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v271">–</span></a> <a class="md-button" href="downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">下载 ViewHook LSPosed 模块 v1.2.1</a> <a class="md-button" href="changelog/" data-lm-changelog="1">版本更新记录</a>
+- **Android 客户端（`v2.6.12` / `arm64-v8a`，更新日期：`2026-12-26`）**：<a class="md-button md-button--primary" href="downloads/lm-2.6.12-arm64-v8a.apk?rev=7e8d953" data-lm-download="lm-apk-v272">下载 lm-2.6.12-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v272">–</span></a> <a class="md-button" href="downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">下载 ViewHook LSPosed 模块 v1.2.1</a> <a class="md-button" href="changelog/" data-lm-changelog="1">版本更新记录</a>
 - **中继服务端二进制（`v2.3.0`）**：<a href="downloads/linkmirror-relay-linux-amd64" data-lm-download="lm-relay-amd64">linux-amd64<span class="lm-download-count" data-lm-stat="lm-relay-amd64">–</span></a> · <a href="downloads/linkmirror-relay-linux-arm64" data-lm-download="lm-relay-arm64">linux-arm64<span class="lm-download-count" data-lm-stat="lm-relay-arm64">–</span></a>
 
 ---
@@ -24,7 +24,7 @@ description: LinkMirror 是 Android ADB 远程助手、SSH 终端管理器与 AI
 
     ---
 
-    下载最新安装包 `v2.6.11`（2026-12-25），了解主控端与被控端角色分工、权限配置与五页导航。
+    下载最新安装包 `v2.6.12`（2026-12-26），了解主控端与被控端角色分工、权限配置与五页导航。
 
     [:octicons-arrow-right-24: 前往快速开始](getting-started/index.md)
 
@@ -104,4 +104,4 @@ flowchart LR
 ```
 
 !!! tip "最新版本下载"
-    当前最新生产版本为 **LinkMirror v2.6.11（`arm64-v8a`，更新于 `2026-12-25`）**，可直接从文档站下载 APK：[前往下载与安装](getting-started/install.md) · [查看版本更新记录](changelog.md){ data-lm-changelog="1" }。本次更新强化 `:mcp` 独立进程后台保活（`BIND_IMPORTANT` 深绑、持久化 `bridgeToken`、`onTimeout` 保护），彻底压制后台待机耗电（空闲待机与 ProxyMux 不再常持 `WakeLock`/`WifiLock`，广播与看门狗自适应降频退避），并将默认更新源与文档域名切换至 `https://020892.xyz`。
+    当前最新生产版本为 **LinkMirror v2.6.12（`arm64-v8a`，更新于 `2026-12-26`）**，可直接从文档站下载 APK：[前往下载与安装](getting-started/install.md) · [查看版本更新记录](changelog.md){ data-lm-changelog="1" }。本次更新新增独立 **eBPF SSL/TLS 明文抓包工作区**（按需托管 eCapture v2.12.2 + 12KB 纯 eBPF Keylog 微引擎、端内纯 Kotlin TLS 1.3/1.2 实时解密与 HTTP/1.1 & HTTP/2 重组、Wireshark DSB `.pcapng` 自动导出、流式视频抓取与 `206 Range` 拼接 / HLS / 音视频合流 / 原生播放预览与存相册、JSON 高亮 / cURL / 历史会话 / 收藏夹、宽视野下拉菜单布局），并同步接入 MCP `ebpf` 工具与 `ebpf-capture` 专项技能。

@@ -4,6 +4,21 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 
 ---
 
+## v2.6.12 (2026-12-26)
+
+- **Added Independent eBPF SSL/TLS Plaintext Capture Workspace**:
+  - Cert-free architecture combining on-demand eCapture `v2.12.2` management with a built-in `12 KB` zero-BTF pure-eBPF `liblm_keylog.so` micro-engine, Android 11–16 Scudo/TBI pointer untagging, direct APK-embedded uncompressed `.so` scanning, and full UID multi-process attachment.
+  - **Pure-Kotlin Live Decryption & Wireshark DSB**: Built-in TLS 1.3 / 1.2 (AES-GCM / ChaCha20-Poly1305) decryption, HTTP/1.1 & HTTP/2 (full HPACK static/dynamic table + Huffman) reassembly, and automatic `.pcapng` Decryption Secrets Block (`"TLSK"`) export.
+  - **Persistent ELF Offset Cache & Low-Latency Pipeline**: Caches resolved offsets by path/base/size/mtime (`<5ms` warm starts), awaits keylog probe readiness on start, emits media cards on header arrival, and boosts burst packet draining (`4096×4` / `40ms`).
+- **Streaming Media Capture, Preview & Gallery Export**:
+  - Disk-streamed media spool with automatic `HTTP 206 Range` interval assembly (no in-memory Base64 bloat); adds header-preserving direct download, HLS (M3U8 / standard AES-128 / master playlist / fMP4), multi-platform media/UMP parsing and A/V muxing (with Opus→AAC fallback), native thumbnail extraction, inline `VideoView` playback, and `MediaStore` Gallery export.
+  - Added container magic-byte checks to distinguish playable videos from sparse/encrypted payloads before saving to Gallery, plus concise human-readable titles.
+- **Debugging Tools, Wide-View UI & MCP Integration**:
+  - Added JSON/Header syntax highlighting, full cURL copy and batch export, persistent session history replay, and favorites; streamlined the top bar to a single row with a top-right `⋮` glass dropdown menu and modal config dialog for maximum list space.
+  - Added the MCP `ebpf` tool (`security` group) covering probe/start/stop/events/cURL/media download/Gallery save/DSB export/scan/history/favorites, plus the built-in `ebpf-capture` `SKILL.md` guide.
+
+---
+
 ## v2.6.11 (2026-12-25)
 
 - **Hardened `:mcp` Daemon Background Keep-Alive**:

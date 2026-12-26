@@ -4,6 +4,21 @@
 
 ---
 
+## v2.6.12（2026-12-26）
+
+- **新增独立 eBPF SSL/TLS 明文抓包工作区**：
+  - 免证书架构：eCapture `v2.12.2` 按需下载/导入管理 + 内置 `12 KB` 零 BTF 纯 eBPF `liblm_keylog.so` 微引擎，兼容 Android 11–16 Scudo/TBI 指针标签剥离，支持 APK 内嵌未压缩 `.so`（如 Chromium）免解压直扫与按 UID 全子进程覆盖。
+  - **纯 Kotlin 端内实时解密与 Wireshark DSB**：内置 TLS 1.3 / 1.2（AES-GCM / ChaCha20-Poly1305）解密引擎、HTTP/1.1 & HTTP/2（完整 HPACK 静态/动态表与 Huffman）重组及 `.pcapng` Decryption Secrets Block（`"TLSK"`）自动导出。
+  - **ELF 偏移持久缓存与极速响应**：按路径/基偏移/体积/mtime 缓存偏移（二次启动 `<5ms`），启动同步等待探针就绪；响应头到达即推送卡片并提升突发排空吞吐（`4096×4` / `40ms`）。
+- **媒体流式抓取、预览与相册导出**：
+  - 新增磁盘流式缓存与 `HTTP 206 Range` 自动区间拼接，绕开内存 Base64 限制；支持带原请求头直链下载、HLS（M3U8 / 标准 AES-128 / Master Playlist / fMP4）、主流平台分片适配（含 YouTube UMP 与音视频合流/Opus→AAC 兜底）以及原生缩略图、`VideoView` 播放预览和 `MediaStore` 相册导出。
+  - 增加容器魔数完整性校验，区分可播放视频与缺头稀疏分片/加密流，避免误存不可播文件；支持短可读标题提取。
+- **抓包调试体验、极简宽视野 UI 与 MCP 对接**：
+  - 支持 JSON / HTTP Header 语法高亮、完整 cURL 复制与批量导出、历史会话归档回放及持久化收藏夹；重构顶栏为紧凑单行，辅助操作收敛至右上角 `⋮` 微晶玻璃下拉菜单，参数独立弹窗，同屏可见卡片显著增多。
+  - 新增 MCP `ebpf` 聚合工具（归属 `security` 分组，支持探测、启停、检索、cURL、媒体下载/保存相册、DSB 导出、扫描与历史/收藏管理）与内置 `ebpf-capture` `SKILL.md` 专项技能。
+
+---
+
 ## v2.6.11（2026-12-25）
 
 - **强化 `:mcp` 独立进程后台保活**：
