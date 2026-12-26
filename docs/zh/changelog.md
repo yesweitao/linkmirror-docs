@@ -21,6 +21,7 @@
   - **eBPF 协议与排障增强**：补齐 `deflate` 解压、`br`/`zstd` 帧识别、gRPC 5B 帧与无 schema Protobuf wire-format 解析、WebSocket 帧重组、SSE 事件拆分、标准 HAR 1.2 导出、请求 Diff 与免 CA 编辑重放、QUIC v1/v2 旁路盲区识别与按 UID 临时屏蔽 UDP 443 回落 H2，以及脱敏敏感字段扫描与自诊。
   - **局域网与专有虚拟网指定 UID 转发**：独立 `LM_MITM_FWD` NAT 链支持局域网 `DNAT` 与专有虚拟网 `10.248.x.x` SOCKS5 本地桥接（前置 `selfUid` 防回环），同步开放 UI 配置弹窗与 MCP `forward_status`/`forward_start`/`forward_stop`（支持 `package` 或 `target_uid`）自动化操控。
   - **UI 修复**：修复嵌套/兄弟叠层弹窗透明透字问题（如「配套脚本」编辑弹窗），并修正 Agent 协作卡片按钮层级反转。
+  - **WebSocket 盲中继全链路打通**：新增零依赖 RFC 6455 `RelayWebSocketSocket` 适配层，`RelaySocketFactory` 支持 `ws://` / `wss://` 并保留路径与 `?room=` 参数；对齐 Cloudflare Workers `relay-room.js` 的 TAB 分隔设备列表（`0x20`）、`REGISTER_AGENT` 字段与 `UPDATE_ENDPOINT`（`0x05`），端到端加密协议开箱直连。
 
 ---
 

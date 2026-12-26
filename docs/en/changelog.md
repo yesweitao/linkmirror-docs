@@ -21,6 +21,7 @@ Release history for the LinkMirror Android client and companion relay server. Cl
   - **eBPF Protocol & Diagnostics**: Added `deflate` decompression, `br`/`zstd` frame inspection, gRPC 5B & schema-less Protobuf wire-format decoding, WebSocket frame reassembly, SSE parsing, HAR 1.2 export, request diff and cert-free replay, QUIC v1/v2 blind-spot detection with per-UID UDP 443 H2 fallback, and masked sensitive-field diagnostics.
   - **LAN & Virtual-Net Per-UID Proxy Forwarding**: Dedicated `LM_MITM_FWD` NAT chain with `selfUid` anti-loop guard supporting LAN `DNAT` and `10.248.x.x` virtual-net SOCKS5 bridge forwarding, plus UI modal and MCP `forward_status`/`forward_start`/`forward_stop` automation (`package` or `target_uid`).
   - **UI Fixes**: Fixed transparent bleed-through in nested/sibling stacked dialogs (e.g. companion script editor) and corrected governance card button tier hierarchy.
+  - **End-to-End WebSocket Blind Relay**: Added zero-dependency RFC 6455 `RelayWebSocketSocket` client adapter and `ws://`/`wss://` path+query preservation in `RelaySocketFactory`; aligned Cloudflare Workers `relay-room.js` with LinkMirror's TAB-delimited `LIST_AGENTS` (`0x20`), `REGISTER_AGENT` fields, and `UPDATE_ENDPOINT` (`0x05`).
 
 ---
 

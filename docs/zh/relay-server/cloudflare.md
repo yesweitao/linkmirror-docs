@@ -21,6 +21,18 @@
 
 ---
 
+## 客户端接入
+
+Android 客户端已内置零依赖 RFC 6455 WebSocket 适配层（支持 `ws://` 与 `wss://` 并保留路径与 `?room=` 参数）。在中继地址中直接填写：
+
+```text
+wss://<你的域名>.workers.dev/ws?room=default
+```
+
+即可直接走 `LMRL` 二进制信令与端到端加密隧道。
+
+---
+
 ## 部署步骤
 
 ```bash
