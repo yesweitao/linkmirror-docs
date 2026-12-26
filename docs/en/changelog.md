@@ -16,6 +16,11 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 - **Debugging Tools, Wide-View UI & MCP Integration**:
   - Added JSON/Header syntax highlighting, full cURL copy and batch export, persistent session history replay, and favorites; streamlined the top bar to a single row with a top-right `⋮` glass dropdown menu and modal config dialog for maximum list space.
   - Added the MCP `ebpf` tool (`security` group) covering probe/start/stop/events/cURL/media download/Gallery save/DSB export/scan/history/favorites, plus the built-in `ebpf-capture` `SKILL.md` guide.
+- **Same-version updates: Agent Governance, eBPF Decoding & Per-UID External Proxy Forwarding**:
+  - **MCP Safety & Collaboration**: Enforced reserved-name guards, `trusted=false` isolation for external upstreams, atomic `0600` credential files, and idempotent run-end lifecycle hooks (`POST /mcp/run-end`); added unified `off/shizuku/sui/root/adb` privileged channel abstraction, `linkmirror://share/*` sanitized share codes with automatic restore points, a lightweight agent task floating island, natural-language `SKILL.md` draft lifecycle, and an optional Cloudflare Workers zero-knowledge `LMRL` blind relay (`server/relay/cloudflare/`).
+  - **eBPF Protocol & Diagnostics**: Added `deflate` decompression, `br`/`zstd` frame inspection, gRPC 5B & schema-less Protobuf wire-format decoding, WebSocket frame reassembly, SSE parsing, HAR 1.2 export, request diff and cert-free replay, QUIC v1/v2 blind-spot detection with per-UID UDP 443 H2 fallback, and masked sensitive-field diagnostics.
+  - **LAN & Virtual-Net Per-UID Proxy Forwarding**: Dedicated `LM_MITM_FWD` NAT chain with `selfUid` anti-loop guard supporting LAN `DNAT` and `10.248.x.x` virtual-net SOCKS5 bridge forwarding, plus UI modal and MCP `forward_status`/`forward_start`/`forward_stop` automation (`package` or `target_uid`).
+  - **UI Fixes**: Fixed transparent bleed-through in nested/sibling stacked dialogs (e.g. companion script editor) and corrected governance card button tier hierarchy.
 
 ---
 

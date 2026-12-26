@@ -16,6 +16,11 @@
 - **抓包调试体验、极简宽视野 UI 与 MCP 对接**：
   - 支持 JSON / HTTP Header 语法高亮、完整 cURL 复制与批量导出、历史会话归档回放及持久化收藏夹；重构顶栏为紧凑单行，辅助操作收敛至右上角 `⋮` 微晶玻璃下拉菜单，参数独立弹窗，同屏可见卡片显著增多。
   - 新增 MCP `ebpf` 聚合工具（归属 `security` 分组，支持探测、启停、检索、cURL、媒体下载/保存相册、DSB 导出、扫描与历史/收藏管理）与内置 `ebpf-capture` `SKILL.md` 专项技能。
+- **同版增补：Agent 治理、eBPF 深度解码与外部代理 UID 转发**：
+  - **MCP 安全契约与协作治理**：新增保留名隔离、外部上游工具强制 `trusted=false`、`0600` 受限凭据文件、回合级生命周期清理（`POST /mcp/run-end`）；新增 `off/shizuku/sui/root/adb` 统一特权通道抽象、`linkmirror://share/*` 脱敏分享码与自动还原点回滚、任务态轻量悬浮岛、`SKILL.md` 自然语言五节草稿生命周期闭环，以及可选 Cloudflare Workers 零知识 `LMRL` 盲中继（`server/relay/cloudflare/`）。
+  - **eBPF 协议与排障增强**：补齐 `deflate` 解压、`br`/`zstd` 帧识别、gRPC 5B 帧与无 schema Protobuf wire-format 解析、WebSocket 帧重组、SSE 事件拆分、标准 HAR 1.2 导出、请求 Diff 与免 CA 编辑重放、QUIC v1/v2 旁路盲区识别与按 UID 临时屏蔽 UDP 443 回落 H2，以及脱敏敏感字段扫描与自诊。
+  - **局域网与专有虚拟网指定 UID 转发**：独立 `LM_MITM_FWD` NAT 链支持局域网 `DNAT` 与专有虚拟网 `10.248.x.x` SOCKS5 本地桥接（前置 `selfUid` 防回环），同步开放 UI 配置弹窗与 MCP `forward_status`/`forward_start`/`forward_stop`（支持 `package` 或 `target_uid`）自动化操控。
+  - **UI 修复**：修复嵌套/兄弟叠层弹窗透明透字问题（如「配套脚本」编辑弹窗），并修正 Agent 协作卡片按钮层级反转。
 
 ---
 
