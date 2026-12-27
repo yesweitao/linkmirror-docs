@@ -14,6 +14,6 @@ description: LinkMirror is an Android ADB remote assistant, SSH terminal manager
 
 ## Quick Links
 
-- **Latest Android APK (`v2.7.1`, `arm64-v8a`, updated `2026-12-27`)**: <a href="../downloads/lm-2.7.1-arm64-v8a.apk?rev=399c82b">Download lm-2.7.1-arm64-v8a.apk</a> · <a href="../downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">ViewHook LSPosed Module v1.2.1</a> · <a href="changelog/" data-lm-changelog="1">Changelog</a>
-- **Highlights**: Fixed severe top-left offset of all dropdown menus, file manager long-press menus, and editor selection popups on cross-window blur devices (across portrait, landscape 90°/270°, and live auto-rotation), clamped menus to `WindowInsets.safeDrawing`, and hardened system floating overlay popup window flags. Builds on `v2.7.0`'s full **Liquid Glass overhaul** and bottom-nav `RenderThread` optimization.
+- **Latest Android APK (`v2.7.2`, `arm64-v8a`, updated `2026-12-27`)**: <a href="../downloads/lm-2.7.2-arm64-v8a.apk?rev=ab2c408">Download lm-2.7.2-arm64-v8a.apk</a> · <a href="../downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">ViewHook LSPosed Module v1.2.1</a> · <a href="changelog/" data-lm-changelog="1">Changelog</a>
+- **Highlights**: Migrated all Liquid Glass effects to a pure in-process `GraphicsLayer` + `RenderEffect` engine (zero OS cross-window blur, zero UI `PixelCopy`), fixed nested menu interactions & Back priority, defaulted API 31+ mirroring to `TextureView` so all mirror overlays blur live video, and added `FloatingGlassBackdropController` for background floating window glass blur over live video.
 - **Contact & Feedback**: `weitaosall@gmail.com`

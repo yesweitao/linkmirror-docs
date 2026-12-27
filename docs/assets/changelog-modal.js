@@ -3,15 +3,24 @@
   var DATA = {
     zh: {
       title: "版本更新记录",
-      latest: "最新 v2.7.1",
+      latest: "最新 v2.7.2",
       fullLabel: "查看完整更新日志 →",
       hint: "按 Esc 或点击遮罩关闭",
       closeLabel: "关闭",
       entries: [
         {
-          version: "v2.7.1",
+          version: "v2.7.2",
           date: "2026-12-27",
           latest: true,
+          items: [
+            "全面迁移至纯进程内 GraphicsLayer + RenderEffect 液态玻璃引擎（零系统跨窗模糊、零 UI PixelCopy），覆盖底栏/侧轨、弹窗与嵌套弹窗、底部弹层、下拉菜单、选区浮条与连接/MCP 吸顶胶囊栏。",
+            "修复画面旋转、抓包参数等二级菜单点不开、遮罩点击关闭失效与 Back 返回栈层级问题。",
+            "API 31+ 默认使用 TextureView 使远程画面直入采样层，布局检查器、折叠拾取条、全屏展开工具条与 1.0x 复位胶囊全部实时模糊远程视频；后台系统浮窗新增 FloatingGlassBackdropController 实现重叠视频区同窗/弹层实时玻璃模糊。",
+          ],
+        },
+        {
+          version: "v2.7.1",
+          date: "2026-12-27",
           items: [
             "修复开启跨窗模糊设备上全部下拉菜单、文件长按菜单与代码编辑器选区浮条严重偏移至左上角的问题（覆盖竖屏、横屏 90°/270° 与旋转期间实时重锚定）。",
             "补齐气泡窗口绝对屏幕坐标与刘海安全区参数，DropdownMenu 统一按 WindowInsets.safeDrawing 避让状态栏/导航栏/刘海，同步加固系统浮窗菜单窗口属性。",
@@ -142,15 +151,24 @@
     },
     en: {
       title: "Release Changelog",
-      latest: "Latest v2.7.1",
+      latest: "Latest v2.7.2",
       fullLabel: "View full changelog →",
       hint: "Press Esc or click backdrop to close",
       closeLabel: "Close",
       entries: [
         {
-          version: "v2.7.1",
+          version: "v2.7.2",
           date: "2026-12-27",
           latest: true,
+          items: [
+            "Migrated all Liquid Glass effects to a pure in-process GraphicsLayer + RenderEffect engine (zero OS cross-window blur, zero UI PixelCopy) across nav bars, dialogs/nested sheets, dropdowns, editor selection popup, and Connections/MCP sticky bars.",
+            "Fixed nested popup/menu dismissal, rotation and eCapture menu interaction issues, and Back-stack priority above fullscreen modal screens.",
+            "Defaulted API 31+ mirroring to TextureView so LayoutInspectorSheet, CollapsedInspectorBar, ScrcpyExpandedToolbar, and the reset-zoom pill blur live video directly; added FloatingGlassBackdropController for background floating window glass blur over live video.",
+          ],
+        },
+        {
+          version: "v2.7.1",
+          date: "2026-12-27",
           items: [
             "Fixed severe top-left offset for all dropdown menus, file manager long-press menus, and editor selection popups on cross-window blur devices (portrait, landscape 90°/270°, and live rotation).",
             "Applied screen-coordinate and cutout window flags, clamped DropdownMenu positioning to WindowInsets.safeDrawing, and hardened system floating overlay popup window flags.",

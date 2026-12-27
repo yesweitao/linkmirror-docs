@@ -1,11 +1,11 @@
 {
-  "version": "2.7.1",
-  "versionCode": 274,
+  "version": "2.7.2",
+  "versionCode": 275,
   "releaseDate": "2026-12-27",
-  "apkFile": "lm-2.7.1-arm64-v8a.apk",
-  "apkUrl": "https://020892.xyz/downloads/lm-2.7.1-arm64-v8a.apk?rev=399c82b",
-  "sizeBytes": 16223539,
-  "sha256": "399c82bb0d3420f7ae83fa17195b2ac937e817f13b13ccb34f3ce25f7ec49f11",
-  "changelog": "修复开启跨窗模糊设备上所有气泡下拉菜单与文件长按菜单严重偏移至左上角的问题（含竖屏、横屏 90°/270° 与旋转过程中实时重定位）：移除 CrystalGlassPopup 跨窗模糊 Dialog 分支内误加的 fillMaxSize()（避免覆写 window.setLayout 并被 WindowManager 顶回左上角），补齐 configureGlassPopupWindow 的 FLAG_LAYOUT_IN_SCREEN、fitInsetsTypes/fitInsetsSides 归零、LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS 与零 decorView padding/elevation；按屏幕方向与尺寸自动失效重测坐标；DropdownMenu 统一按 WindowInsets.safeDrawing 避让状态栏/导航栏/刘海；同步加固系统浮窗弹出菜单的屏幕绝对坐标与刘海安全区属性。",
-  "changelogEn": "Fixed severe top-left offset of all dropdown menus, file manager long-press menus, and glass popups on devices with cross-window blur enabled (across portrait, landscape 90°/270°, and live auto-rotation): removed fillMaxSize() inside CrystalGlassPopup's blur Dialog branch (which overwrote window.setLayout and clamped menus to the top-left), added FLAG_LAYOUT_IN_SCREEN, zero fitInsetsTypes/fitInsetsSides, LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS, and zero decorView padding/elevation in configureGlassPopupWindow, invalidated cached popup bounds on orientation/size changes, clamped DropdownMenu positioning to WindowInsets.safeDrawing, and hardened system floating overlay popup window insets."
+  "apkFile": "lm-2.7.2-arm64-v8a.apk",
+  "apkUrl": "https://020892.xyz/downloads/lm-2.7.2-arm64-v8a.apk?rev=ab2c408",
+  "sizeBytes": 16256308,
+  "sha256": "ab2c408f7264c73751f65d1a651eeabdb1c0eb824ec21ba23a2061372a158754",
+  "changelog": "全面迁移至纯进程内 GraphicsLayer 液态玻璃引擎（彻底移除系统跨窗模糊与 UI PixelCopy 依赖，API 31+ 全厂商 ROM 渲染完全一致）：1）通过 CrystalOverlayHost / CrystalStickyBarHost + CrystalGraphicsBackdropSlice 统一驱动底栏、侧轨、全部弹窗/嵌套弹窗、底部弹层、下拉菜单、选区工具条、连接页与 MCP 页吸顶胶囊栏；2）修复画面旋转、抓包参数等二级弹层点不开与 Back 返回栈层级问题；3）API 31+ 默认使用 TextureView（一次性迁移旧默认）使远程画面直入采样层，布局检查器、折叠拾取条、全屏展开工具条与 1.0x 复位胶囊全部实时模糊远程视频；4）后台系统浮窗新增 FloatingGlassBackdropController，重叠实时视频区时以同窗 1/2 分辨率 TextureView.draw 与独立弹层 ~15fps TextureView.getBitmap + RenderEffect 呈现液态玻璃，非视频与跨应用区域回退纯净日间/夜间实色底。",
+  "changelogEn": "Migrated all Liquid Glass effects to a pure in-process GraphicsLayer + RenderEffect engine (zero OS cross-window blur, zero UI PixelCopy, consistent rendering across all API 31+ OEM ROMs): 1) unified CrystalOverlayHost, CrystalStickyBarHost, and CrystalGraphicsBackdropSlice across nav bars, dialogs, nested sheets, dropdowns, editor selection popup, and Connections/MCP sticky bars; 2) fixed nested popup/menu dismissal and Back-stack priority issues (including rotation and eCapture settings menus); 3) defaulted API 31+ remote mirroring to TextureView (with one-time migration) so nav bars, LayoutInspectorSheet, CollapsedInspectorBar, ScrcpyExpandedToolbar, and the reset-zoom pill blur live video directly; 4) added FloatingGlassBackdropController for the background floating window (same-window 1/2-res TextureView.draw and ~15fps TextureView.getBitmap + RenderEffect for overlapping popups), falling back to solid Light/Dark base over non-video areas."
 }

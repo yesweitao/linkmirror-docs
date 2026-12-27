@@ -4,6 +4,19 @@
 
 ---
 
+## v2.7.2（2026-12-27）
+
+- **纯进程内 `GraphicsLayer` 液态玻璃引擎重构（零系统跨窗模糊 / 零 UI `PixelCopy`）**：
+  - 统一构建 `CrystalOverlayHost`、`CrystalStickyBarHost` 与 1/2 分辨率降采样 `CrystalGraphicsBackdropSlice`（API 31+ `RenderEffect` + API 33+ G2 连续圆角 AGSL 透镜折射），彻底移除 `isCrossWindowBlurEnabled`、`FLAG_BLUR_BEHIND`、`setBackgroundBlurRadius` 与 UI `PixelCopy`，在 ColorOS 与 AOSP GSI 上渲染完全一致；API 28–30 及非视频跨应用区域回退纯净日间/夜间实色底。
+  - 全量覆盖底栏/侧轨、弹窗与嵌套弹窗级联模糊、底部弹层、下拉菜单、代码编辑器选区浮条，以及连接页状态胶囊栏与 MCP 页顶部分组胶囊栏。
+- **浮层交互与返回栈修复**：
+  - 修复画面旋转、抓包参数等二级菜单点不开及多层弹层销毁重置状态问题；使用 `changedToUpIgnoreConsumed()` 恢复外部遮罩点击关闭，按栈顶 `key(entry.id)` 抢占 `BackHandler` 保证返回优先级高于全屏模态页。
+- **远程画面与后台系统浮窗实时视频模糊**：
+  - API 31+ 默认使用 `TextureView`（对旧版默认落盘做一次性自动迁移，后续手动切回 `SurfaceView` 仍严格尊重），使远程主界面导航栏、布局检查器（`LayoutInspectorSheet`）、折叠拾取条（`CollapsedInspectorBar`）、全屏展开工具条（`ScrcpyExpandedToolbar`）与 `1.0x 复位` 胶囊均实时模糊远程视频；精修展开工具条对比度与全屏视口裁剪。
+  - 后台系统浮窗新增 `FloatingGlassBackdropController`：同窗覆层（顶部胶囊 / 独立关闭钮 / 提示条）重叠实时视频时使用 1/2 分辨率 `TextureView.draw` + `RenderEffect`；独立 `TYPE_APPLICATION_OVERLAY` 弹层仅在重叠视频区时以 ~15fps `TextureView.getBitmap(w/2, h/2)` + `RenderEffect` 渲染模糊衬底，非视频区与跨应用区域保持纯净实色底。
+
+---
+
 ## v2.7.1（2026-12-27）
 
 - **修复跨窗模糊设备下拉菜单与浮层严重偏移（含自动旋转）**：

@@ -4,6 +4,19 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 
 ---
 
+## v2.7.2 (2026-12-27)
+
+- **Pure In-Process `GraphicsLayer` Liquid Glass Engine (Zero Cross-Window Blur, Zero UI `PixelCopy`)**:
+  - Built `CrystalOverlayHost`, `CrystalStickyBarHost`, and 1/2-res `CrystalGraphicsBackdropSlice` (API 31+ `RenderEffect` + API 33+ G2 superellipse AGSL lens refraction), removing `isCrossWindowBlurEnabled`, `FLAG_BLUR_BEHIND`, `setBackgroundBlurRadius`, and UI `PixelCopy` for identical rendering across OEM ROMs and AOSP GSI.
+  - Covered nav bars/rail, dialogs with nested cascade blur, bottom sheets, dropdown menus, code editor selection popup, and Connections/MCP sticky capsule bars.
+- **Overlay Interaction & Back-Stack Fixes**:
+  - Fixed menus failing to open or resetting state (including rotation and eCapture settings sheets), restored scrim click-outside dismissal via `changedToUpIgnoreConsumed()`, and keyed `BackHandler` to the top overlay entry above fullscreen modal screens.
+- **Live Video Blur for Remote Mirror Overlays & Background Floating Window**:
+  - Defaulted API 31+ mirroring to `TextureView` (one-time migration from legacy default, while honoring future explicit `SurfaceView` choices) so nav bars, `LayoutInspectorSheet`, `CollapsedInspectorBar`, `ScrcpyExpandedToolbar`, and the reset-zoom pill blur live video directly; refined expanded toolbar contrast and fullscreen viewport clipping.
+  - Added `FloatingGlassBackdropController` for the background floating window: same-window overlays (capsule / close / tooltip) use 1/2-res `TextureView.draw` + `RenderEffect`, and separate `TYPE_APPLICATION_OVERLAY` popups sample ~15fps `TextureView.getBitmap(w/2, h/2)` + `RenderEffect` only where overlapping live video (solid Light/Dark base elsewhere).
+
+---
+
 ## v2.7.1 (2026-12-27)
 
 - **Fixed Severe Dropdown & Context Menu Offset on Cross-Window Blur Devices (Including Auto-Rotation)**:
