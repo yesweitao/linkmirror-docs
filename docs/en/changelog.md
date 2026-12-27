@@ -4,6 +4,23 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 
 ---
 
+## v2.7.0 (2026-12-27)
+
+- **Liquid Glass Visual System Overhaul**:
+  - Unified theme tokens, alerts, floating sheets, dropdown menus, cards, switches, and sliders around calm microcrystal sky blue (Light `#0A78C8` / Dark `#4CC9F5`) with clean neutral button tiers; removed legacy drop shadows and `elevation`, and pruned ~200 dead tokens.
+  - Added a global **Clear ↔ Tinted** intensity slider (Settings → Appearance → Liquid Glass), redesigned `CrystalGlassSlider`, and rebuilt the pill switch with a pearl thumb that lifts into a refracting lens with elastic overshoot and haptic feedback.
+  - Upgraded the optical pipeline with G2 continuous superellipse `LENS_REFRACTION_AGSL`, low-chalk tone mapping, single-pass dual `0.5dp` hairline rims (`iosGlassRim`), and multi-layer offscreen snapshot compositing (opaque canvas fill → host window → active video layer → parent modals below) so dialogs, nested sheets, and popups retain authentic frosted refraction even when cross-window blur is disabled.
+  - Extended hardware-accelerated Liquid Glass styling to system floating windows, minimized orb, wireless pairing assist overlay, layout inspector, and task island; tightened compact floating capsule button sizing to prevent clipping and guarded `RuntimeShader` against software-canvas crashes.
+- **Workspace Polish & Reliability Fixes**:
+  - Expanded fullscreen terminal now fills the viewport with a status-bar-blended top toolbar and bottom shortcut bar; fullscreen Files/Apps/Logs drawers clear the system status bar; code editor, selection toolbar, and file toolbars adopt Liquid Glass; sticky bars on Connections and MCP pages use high-density frosted overlays to prevent text bleed-through.
+  - Fixed screen flicker when dragging the mirror quality toolbar or swiping past an active stream by gating `SurfaceView` stability strictly on page offset.
+  - Tightened auto floating window activation to trigger only on true backgrounding (350ms debounced check verifying hidden window, non-multi-window/PiP, interactive, and unlocked screen), preventing accidental triggers from pulling down the notification shade.
+- **Bottom-Nav RenderThread Optimization**:
+  - Froze full-screen `crystalBackdropSource` offscreen recording during pager transitions while keeping the last blurred frame live; downsampled `LiquidGlassBarBackdropLayer` to **1/2 resolution** (4× fewer pixels for blur + AGSL refraction); dropped the backdrop consumer only when settled on a streaming Mirror page; replaced per-card static `RuntimeShader` rims in `iosGlassRim` with cached diagonal gradients.
+  - Measured across 15 rapid tab switches: `RenderThread` CPU time reduced by **~23%–26%** and purgeable GPU memory cut by **~70%** with smooth Light/Dark visual parity.
+
+---
+
 ## v2.6.12 (2026-12-26)
 
 - **Added Independent eBPF SSL/TLS Plaintext Capture Workspace**:

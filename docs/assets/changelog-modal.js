@@ -3,15 +3,25 @@
   var DATA = {
     zh: {
       title: "版本更新记录",
-      latest: "最新 v2.6.12",
+      latest: "最新 v2.7.0",
       fullLabel: "查看完整更新日志 →",
       hint: "按 Esc 或点击遮罩关闭",
       closeLabel: "关闭",
       entries: [
         {
+          version: "v2.7.0",
+          date: "2026-12-27",
+          latest: true,
+          items: [
+            "Liquid Glass（液态玻璃）全面重构：统一静谧微晶天蓝与纯净中性按钮层级、移除老式阴影，新增全局「通透 ↔ 染色」滑块、珍珠折射开关与双层 0.5dp 锐利棱线。",
+            "多层离屏快照合成（主窗口 + 活跃视频层 + 下层父弹窗）+ G2 连续圆角 AGSL 折射与低粉感均光，覆盖全部弹窗、浮层菜单、代码编辑器、系统浮窗、配对助手与布局检查器。",
+            "修复终端全屏/文件抽屉状态栏重叠、吸顶栏文字穿底、推流工具栏拖滑闪烁与软件画布 RuntimeShader 崩溃；后台小窗改为真切后台防抖触发。",
+            "优化快速切换底栏 RenderThread 开销（切页冻结整屏录制、底栏 1/2 分辨率折射、稳态释放采样、缓存静态高光渐变），实测 RenderThread CPU 下降约 23%–26%、GPU 可回收内存下降约 70%。",
+          ],
+        },
+        {
           version: "v2.6.12",
           date: "2026-12-26",
-          latest: true,
           items: [
             "新增独立 eBPF SSL/TLS 明文抓包工作区（eCapture v2.12.2 按需托管 + 12KB 纯 eBPF Keylog 微引擎、TLS 1.3/1.2 实时解密、H1/H2 重组、Wireshark DSB .pcapng 与流式媒体抓取/预览/相册导出）。",
             "增强 eBPF 解码与排障：gRPC/Protobuf/WebSocket/SSE/deflate 解码、HAR 1.2 导出、请求 Diff/免证书重放、QUIC 盲区识别与按 UID 临时屏蔽 UDP 443 回落 H2、敏感字段脱敏自诊。",
@@ -124,15 +134,25 @@
     },
     en: {
       title: "Release Changelog",
-      latest: "Latest v2.6.12",
+      latest: "Latest v2.7.0",
       fullLabel: "View full changelog →",
       hint: "Press Esc or click backdrop to close",
       closeLabel: "Close",
       entries: [
         {
+          version: "v2.7.0",
+          date: "2026-12-27",
+          latest: true,
+          items: [
+            "Full Liquid Glass overhaul: calm microcrystal sky blue & clean neutral button tiers, legacy shadows removed, global Clear ↔ Tinted slider, pearl lens switch, and dual 0.5dp hairline rims.",
+            "Multi-layer offscreen snapshot compositing (host window + active video + parent modals) with G2 superellipse AGSL refraction across dialogs, popups, code editor, floating windows, pairing assist, and layout inspector.",
+            "Fixed fullscreen terminal/drawer status-bar overlap, sticky-bar text bleed, mirror toolbar flicker, and software-canvas RuntimeShader crash; auto floating window now triggers only on true backgrounding.",
+            "Bottom-nav RenderThread optimization (transition recording freeze, 1/2-res bar refraction, settled-only stream release, cached diagonal rim gradients): ~23%–26% lower RenderThread CPU and ~70% less purgeable GPU memory.",
+          ],
+        },
+        {
           version: "v2.6.12",
           date: "2026-12-26",
-          latest: true,
           items: [
             "Added independent eBPF SSL/TLS capture workspace (on-demand eCapture v2.12.2 + 12KB pure-eBPF keylog micro-engine, live TLS 1.3/1.2, H1/H2, Wireshark DSB .pcapng, streaming media capture/preview/Gallery save).",
             "Added gRPC/Protobuf/WebSocket/SSE/deflate decoding, HAR 1.2 export, request diff/replay, QUIC detection with per-UID UDP 443 H2 fallback, and masked sensitive-field diagnostics.",
