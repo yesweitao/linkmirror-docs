@@ -4,6 +4,15 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 
 ---
 
+## v2.7.1 (2026-12-27)
+
+- **Fixed Severe Dropdown & Context Menu Offset on Cross-Window Blur Devices (Including Auto-Rotation)**:
+  - Root cause: `CrystalGlassPopup`'s cross-window blur `Dialog` branch wrapped content in `fillMaxSize()`, causing `DialogLayout` to overwrite `window.setLayout` with full-screen dimensions and clamp menus to the top-left corner; `configureGlassPopupWindow` was also missing `FLAG_LAYOUT_IN_SCREEN`, zero `fitInsetsTypes`/`fitInsetsSides`, and `LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS`.
+  - Fix: Removed `fillMaxSize()`, zeroed `decorView` padding/elevation, applied absolute screen-coordinate and cutout window flags, invalidated cached bounds on `(orientation, screenWidthDp, screenHeightDp)` changes for live rotation re-anchoring, clamped all `DropdownMenu`/`LmDropdownMenu` positioning (device card menus, terminal menu, file long-press menu, and code editor selection popup) to `WindowInsets.safeDrawing`, and hardened system floating overlay popup window flags.
+  - Verified across portrait, landscape 90°/270°, live rotation while open, and non-cross-window-blur fallback paths with zero crashes.
+
+---
+
 ## v2.7.0 (2026-12-27)
 
 - **Liquid Glass Visual System Overhaul**:

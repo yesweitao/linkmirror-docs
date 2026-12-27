@@ -3,15 +3,23 @@
   var DATA = {
     zh: {
       title: "版本更新记录",
-      latest: "最新 v2.7.0",
+      latest: "最新 v2.7.1",
       fullLabel: "查看完整更新日志 →",
       hint: "按 Esc 或点击遮罩关闭",
       closeLabel: "关闭",
       entries: [
         {
-          version: "v2.7.0",
+          version: "v2.7.1",
           date: "2026-12-27",
           latest: true,
+          items: [
+            "修复开启跨窗模糊设备上全部下拉菜单、文件长按菜单与代码编辑器选区浮条严重偏移至左上角的问题（覆盖竖屏、横屏 90°/270° 与旋转期间实时重锚定）。",
+            "补齐气泡窗口绝对屏幕坐标与刘海安全区参数，DropdownMenu 统一按 WindowInsets.safeDrawing 避让状态栏/导航栏/刘海，同步加固系统浮窗菜单窗口属性。",
+          ],
+        },
+        {
+          version: "v2.7.0",
+          date: "2026-12-27",
           items: [
             "Liquid Glass（液态玻璃）全面重构：统一静谧微晶天蓝与纯净中性按钮层级、移除老式阴影，新增全局「通透 ↔ 染色」滑块、珍珠折射开关与双层 0.5dp 锐利棱线。",
             "多层离屏快照合成（主窗口 + 活跃视频层 + 下层父弹窗）+ G2 连续圆角 AGSL 折射与低粉感均光，覆盖全部弹窗、浮层菜单、代码编辑器、系统浮窗、配对助手与布局检查器。",
@@ -134,15 +142,23 @@
     },
     en: {
       title: "Release Changelog",
-      latest: "Latest v2.7.0",
+      latest: "Latest v2.7.1",
       fullLabel: "View full changelog →",
       hint: "Press Esc or click backdrop to close",
       closeLabel: "Close",
       entries: [
         {
-          version: "v2.7.0",
+          version: "v2.7.1",
           date: "2026-12-27",
           latest: true,
+          items: [
+            "Fixed severe top-left offset for all dropdown menus, file manager long-press menus, and editor selection popups on cross-window blur devices (portrait, landscape 90°/270°, and live rotation).",
+            "Applied screen-coordinate and cutout window flags, clamped DropdownMenu positioning to WindowInsets.safeDrawing, and hardened system floating overlay popup window flags.",
+          ],
+        },
+        {
+          version: "v2.7.0",
+          date: "2026-12-27",
           items: [
             "Full Liquid Glass overhaul: calm microcrystal sky blue & clean neutral button tiers, legacy shadows removed, global Clear ↔ Tinted slider, pearl lens switch, and dual 0.5dp hairline rims.",
             "Multi-layer offscreen snapshot compositing (host window + active video + parent modals) with G2 superellipse AGSL refraction across dialogs, popups, code editor, floating windows, pairing assist, and layout inspector.",

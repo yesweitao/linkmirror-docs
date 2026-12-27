@@ -4,6 +4,15 @@
 
 ---
 
+## v2.7.1（2026-12-27）
+
+- **修复跨窗模糊设备下拉菜单与浮层严重偏移（含自动旋转）**：
+  - 根因：`CrystalGlassPopup` 在系统启用跨窗模糊（`isCrossWindowBlurEnabled=true`）的 Dialog 分支内误加 `fillMaxSize()`，导致 `DialogLayout` 按整屏尺寸覆盖 `window.setLayout` 并被 `WindowManager` 顶至左上角；同时 `configureGlassPopupWindow` 缺少 `FLAG_LAYOUT_IN_SCREEN`、`fitInsetsTypes/fitInsetsSides=0` 与 `LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS`，引发状态栏/导航栏/刘海坐标偏移。
+  - 修复：移除 `fillMaxSize()` 并清零 `decorView` padding/elevation，补齐绝对屏幕坐标与刘海安全区窗口参数；按 `(orientation, screenWidthDp, screenHeightDp)` 自动失效重测，支持屏幕自动旋转期间实时锚定；所有 `LmDropdownMenu`/`DropdownMenu`（设备卡片菜单、终端菜单、文件长按菜单与代码编辑器选区浮条）统一按 `WindowInsets.safeDrawing` 避让系统安全区；同步加固系统浮窗弹出菜单窗口参数。
+  - 覆盖验证：竖屏、横屏 90°/270°、旋转过程中实时重定位以及无跨窗模糊设备回退链路均准确对齐且零崩溃。
+
+---
+
 ## v2.7.0（2026-12-27）
 
 - **Liquid Glass（液态玻璃）视觉系统全面重构**：

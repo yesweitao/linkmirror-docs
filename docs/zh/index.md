@@ -11,7 +11,7 @@ description: LinkMirror 是 Android ADB 远程助手、SSH 终端管理器与 AI
 
 ## 立即下载
 
-- **Android 客户端（`v2.7.0` / `arm64-v8a`，更新日期：`2026-12-27`）**：<a class="md-button md-button--primary" href="downloads/lm-2.7.0-arm64-v8a.apk?rev=81c0342">下载 lm-2.7.0-arm64-v8a.apk</a> <a class="md-button" href="downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">下载 ViewHook LSPosed 模块 v1.2.1</a> <a class="md-button" href="changelog/" data-lm-changelog="1">版本更新记录</a>
+- **Android 客户端（`v2.7.1` / `arm64-v8a`，更新日期：`2026-12-27`）**：<a class="md-button md-button--primary" href="downloads/lm-2.7.1-arm64-v8a.apk?rev=399c82b">下载 lm-2.7.1-arm64-v8a.apk</a> <a class="md-button" href="downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">下载 ViewHook LSPosed 模块 v1.2.1</a> <a class="md-button" href="changelog/" data-lm-changelog="1">版本更新记录</a>
 - **中继服务端二进制（`v2.3.0`）**：<a href="downloads/linkmirror-relay-linux-amd64">linux-amd64</a> · <a href="downloads/linkmirror-relay-linux-arm64">linux-arm64</a>
 
 ---
@@ -24,7 +24,7 @@ description: LinkMirror 是 Android ADB 远程助手、SSH 终端管理器与 AI
 
     ---
 
-    下载最新安装包 `v2.7.0`（2026-12-27），了解主控端与被控端角色分工、权限配置与五页导航。
+    下载最新安装包 `v2.7.1`（2026-12-27），了解主控端与被控端角色分工、权限配置与五页导航。
 
     [:octicons-arrow-right-24: 前往快速开始](getting-started/index.md)
 
@@ -104,4 +104,4 @@ flowchart LR
 ```
 
 !!! tip "最新版本下载"
-    当前最新生产版本为 **LinkMirror v2.7.0（`arm64-v8a`，更新于 `2026-12-27`）**，可直接从文档站下载 APK：[前往下载与安装](getting-started/install.md) · [查看版本更新记录](changelog.md){ data-lm-changelog="1" }。本次更新完成 **Liquid Glass（液态玻璃）视觉系统全面重构**（静谧微晶天蓝与纯净中性灰阶按钮、全局「通透 ↔ 染色」滑块、珍珠折射开关、双层 `0.5dp` 锐利棱线与多层离屏底图快照折射，覆盖全量弹窗、代码编辑器、系统浮窗与布局检查器），修复终端全屏/文件抽屉状态栏重叠、吸顶栏文字穿底与推流拖滑闪烁，收紧后台小窗真切后台防抖触发，并优化快速切换底栏 `RenderThread` 开销（实测 CPU 下降约 **23%–26%**，GPU 可回收内存下降约 **70%**）。
+    当前最新生产版本为 **LinkMirror v2.7.1（`arm64-v8a`，更新于 `2026-12-27`）**，可直接从文档站下载 APK：[前往下载与安装](getting-started/install.md) · [查看版本更新记录](changelog.md){ data-lm-changelog="1" }。本次更新修复开启跨窗模糊设备上所有下拉菜单、文件长按菜单与选区浮条偏移至左上角的问题（全面覆盖竖屏、横屏 90°/270° 与旋转期间实时重定位），并统一按系统安全区避让状态栏/导航栏/刘海。
