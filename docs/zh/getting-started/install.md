@@ -20,7 +20,7 @@
 - **安装包体积**：约 `15.4 MiB`（`16,149,811` 字节；eCapture 引擎与 OCR 模型均按需托管下载，保持主包轻盈）
 - **SHA-256 校验值**：`aa800e08bf78e3ada2f4c9a9c891dc9b554e0b0533bb5659fd930ddadf73b033`
 
-<a class="md-button md-button--primary" href="../../downloads/lm-2.6.12-arm64-v8a.apk?rev=aa800e0" data-lm-download="lm-apk-v272">下载 lm-2.6.12-arm64-v8a.apk<span class="lm-download-count" data-lm-stat="lm-apk-v272">–</span></a> <a class="md-button" href="../../downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">下载 ViewHook LSPosed 模块 v1.2.1（76KB）</a> <a class="md-button" href="../../changelog/" data-lm-changelog="1">版本更新记录</a>
+<a class="md-button md-button--primary" href="../../downloads/lm-2.6.12-arm64-v8a.apk?rev=aa800e0">下载 lm-2.6.12-arm64-v8a.apk</a> <a class="md-button" href="../../downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">下载 ViewHook LSPosed 模块 v1.2.1（76KB）</a> <a class="md-button" href="../../changelog/" data-lm-changelog="1">版本更新记录</a>
 
 !!! note "安装提示"
     在浏览器下载完成后点击 APK 安装；若系统提示「未知来源应用」，请在系统设置中允许当前浏览器或文件管理器安装未知应用。

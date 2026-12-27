@@ -140,11 +140,9 @@ extra:
   lm_release_date: "2026-12-26"
 
 extra_css:
-  - assets/download-stats.css
   - assets/changelog-modal.css
 
 extra_javascript:
-  - assets/download-stats.js
   - assets/changelog-modal.js
 
 nav:
