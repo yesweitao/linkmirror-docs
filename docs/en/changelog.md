@@ -4,6 +4,17 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 
 ---
 
+## v2.7.4 (2026-12-27)
+
+- **Full `GraphicsLayer` Liquid Glass Adaptation for Virtual Display**:
+  - **Compose Virtual Desktop & Recents** (`VirtualDisplayViewportOverlay`): Upgraded backdrop to `frostedCanvas`, floated the top capsule via `CrystalStickyBarHost` (live scroll-under blur as app tiles pass underneath), upgraded all tiles/cards/rows/chips to layered `iosGlassRim` glass, and aligned `VirtualDisplayFlowControlCard`.
+  - **Floating Window Virtual Desktop & Recents** (`SystemFloatingWindowManager`): Added `vdispGlassView` (`NativeGlassBitmapView`) backed by live `InProcessBackdropBridge` host blur when LinkMirror is foreground and cached 1/4-res aurora fallback (`getFrostedAuroraBitmap`) over foreign apps/API 28–30, replacing opaque slabs with `createNativeLiquidGlassDrawable` tiles and search pill.
+- **Sharpened Floating Toolbar & Dropdown Menu Liquid Glass Optics**:
+  - Added `resolveFloatingBarGlassAlphas` (`0.32/0.40f` dark, `0.36/0.30f` light) and `resolveFloatingPopupGlassAlphas` (`0.36/0.44f` dark, `0.42/0.34f` light) with `softSheen = true` top-edge glint to eliminate milky wash across tall menus; darkened obsidian tint, tightened blur, and boosted AGSL refraction/dispersion (`BAR 10dp/20dp/-26dp`, `POPUP 11dp/24dp/-30dp`, `chroma 0.20`).
+  - Added `InProcessBackdropBridge` host-blur fallback and `>=60%` video-overlap routing to floating dropdown menus so edge-straddling menus never flat-fill one side.
+
+---
+
 ## v2.7.3 (2026-12-27)
 
 - **Complete Pure `GraphicsLayer` Liquid Glass Coverage for Native Overlays**:

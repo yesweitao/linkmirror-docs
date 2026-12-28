@@ -3,15 +3,24 @@
   var DATA = {
     zh: {
       title: "版本更新记录",
-      latest: "最新 v2.7.3",
+      latest: "最新 v2.7.4",
       fullLabel: "查看完整更新日志 →",
       hint: "按 Esc 或点击遮罩关闭",
       closeLabel: "关闭",
       entries: [
         {
-          version: "v2.7.3",
+          version: "v2.7.4",
           date: "2026-12-27",
           latest: true,
+          items: [
+            "虚拟屏全面适配纯进程内 GraphicsLayer 液态玻璃：远程主界面虚拟桌面/多任务升级 frostedCanvas + CrystalStickyBarHost 浮顶玻璃栏与双层棱线玻璃瓷砖；浮窗虚拟屏新增 InProcessBackdropBridge 实时宿主模糊与 1/4 极光雾底兜底。",
+            "显著强化后台小窗工具栏与下拉菜单液态玻璃特征：新增独立清透透明度与 softSheen 轻薄顶缘光泽消除乳白/灰雾，收紧模糊并强化 AGSL 边缘折射与色散。",
+            "独立下拉菜单新增 InProcessBackdropBridge 宿主实时模糊回退与视频覆盖 >=60% 判定，修复贴边菜单半侧铺平问题。",
+          ],
+        },
+        {
+          version: "v2.7.3",
+          date: "2026-12-27",
           items: [
             "补齐原生浮层纯进程内 GraphicsLayer 液态玻璃适配：新增 InProcessBackdropBridge 与 NativeGlassBitmapView，覆盖布局分析悬浮球、半屏信息栏（「退出分析」胶囊）、最小化悬浮球与后台小窗非重叠顶部工具栏。",
             "修复 LiquidSpecularRimDrawable 在底部直角半屏面板误绘圆角高光弧线问题（改用 Path.addRoundRect）。",
@@ -160,15 +169,24 @@
     },
     en: {
       title: "Release Changelog",
-      latest: "Latest v2.7.3",
+      latest: "Latest v2.7.4",
       fullLabel: "View full changelog →",
       hint: "Press Esc or click backdrop to close",
       closeLabel: "Close",
       entries: [
         {
-          version: "v2.7.3",
+          version: "v2.7.4",
           date: "2026-12-27",
           latest: true,
+          items: [
+            "Adapted both Compose and floating-window Virtual Display overlays to pure in-process GraphicsLayer Liquid Glass (frostedCanvas + scroll-under CrystalStickyBarHost glass bar, vdispGlassView live host blur + 1/4-res aurora fallback).",
+            "Sharpened floating toolbar and dropdown menu optics with dedicated clear alphas, softSheen top-edge glint, tighter blur, and stronger AGSL edge refraction/dispersion.",
+            "Added InProcessBackdropBridge host-blur fallback and >=60% video-overlap routing for floating dropdown menus.",
+          ],
+        },
+        {
+          version: "v2.7.3",
+          date: "2026-12-27",
           items: [
             "Completed pure in-process GraphicsLayer Liquid Glass coverage via InProcessBackdropBridge and NativeGlassBitmapView across the Layout Inspector orb, half-screen sheet (plus exit pill), minimized floating orb, and background floating window normal-mode top toolbar.",
             "Fixed curved bottom-corner specular arcs on bottom-square half-screen sheets in LiquidSpecularRimDrawable via Path.addRoundRect.",

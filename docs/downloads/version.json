@@ -1,11 +1,11 @@
 {
-  "version": "2.7.3",
-  "versionCode": 276,
+  "version": "2.7.4",
+  "versionCode": 277,
   "releaseDate": "2026-12-27",
-  "apkFile": "lm-2.7.3-arm64-v8a.apk",
-  "apkUrl": "https://020892.xyz/downloads/lm-2.7.3-arm64-v8a.apk?rev=f426d6a",
-  "sizeBytes": 16272692,
-  "sha256": "f426d6a1e77e1ec968c694484820117f2e3056077424129cfc34189f9de90e67",
-  "changelog": "补齐原生浮层纯进程内 GraphicsLayer 液态玻璃最后一环（零系统跨窗模糊、零 UI PixelCopy）：1）新增 InProcessBackdropBridge 与共用 NativeGlassBitmapView，按需向本进程浮层提供 1/2 分辨率 Compose GraphicsLayer 实时裁切（离场立即清空回收，无跨应用残影）；2）设置 → 布局分析悬浮球与后台小窗最小化悬浮球全面开启硬件加速并接入实时折射玻璃材质；3）本机布局分析半屏信息栏与收起态「退出分析」胶囊支持冻结背景图 1/2 分辨率 RenderEffect + G2 AGSL 折射渲染，并修复底部直角面板的高光描边弧线问题（LiquidSpecularRimDrawable 改用 Path.addRoundRect）；4）后台系统浮窗顶部工具栏在非重叠正常态（宿主在前台时）同步接入 InProcessBackdropBridge 实时模糊宿主页面，重叠视频时保持 TextureView.draw 实时模糊，切出宿主与非视频区自动回退纯净日/夜实色底；5）覆盖式更新微晶主题技能与功能文档基线。",
-  "changelogEn": "Completed pure in-process GraphicsLayer Liquid Glass coverage across remaining native overlays (zero OS cross-window blur, zero UI PixelCopy): 1) added InProcessBackdropBridge and shared NativeGlassBitmapView for on-demand 1/2-res Compose GraphicsLayer cropping with automatic recycle on pause/unregister; 2) upgraded both the Layout Inspector orb and minimized floating orb with FLAG_HARDWARE_ACCELERATED, Fresnel/AGSL rim glass, and live host backdrop refraction; 3) upgraded the local Layout Inspector half-screen sheet and exit pill with 1/2-res RenderEffect + G2 AGSL refraction over a frozen capture snapshot and fixed curved bottom-corner specular strokes via Path.addRoundRect in LiquidSpecularRimDrawable; 4) enabled live InProcessBackdropBridge blur on the background floating window's non-overlapping normal-mode top toolbar when LinkMirror is foreground (retaining TextureView.draw blur over live video and solid Light/Dark fallback elsewhere); 5) overwrite-updated the theme skill and feature baseline docs."
+  "apkFile": "lm-2.7.4-arm64-v8a.apk",
+  "apkUrl": "https://020892.xyz/downloads/lm-2.7.4-arm64-v8a.apk?rev=9cd3e71",
+  "sizeBytes": 16289076,
+  "sha256": "9cd3e71c863bf85633ae50644c0abb15ecf824d323fdd4b77f5d7d27b993f2b2",
+  "changelog": "补齐虚拟屏纯进程内 GraphicsLayer 液态玻璃适配并显著强化后台小窗工具栏与下拉菜单折射特征：1）远程主界面虚拟桌面与多任务（VirtualDisplayViewportOverlay）升级为 frostedCanvas 极光雾底 + CrystalStickyBarHost 浮顶玻璃栏（应用网格滚动穿底实时模糊）+ 分级双层棱线玻璃瓷砖/快捷胶囊，同步对齐 VirtualDisplayFlowControlCard；2）后台小窗虚拟屏（vdispGlassView）接入 InProcessBackdropBridge 实时宿主模糊（跨应用/低版本自动回退 1/4 分辨率极光底图）与玻璃瓷砖；3）新增 resolveFloatingBarGlassAlphas / resolveFloatingPopupGlassAlphas 并为高面弹层/胶囊引入 softSheen 轻薄顶缘光泽，消除整面乳白/灰雾，收紧模糊并强化 AGSL 边缘折射与色散（BAR 10dp/20dp/-26dp，POPUP 11dp/24dp/-30dp，chroma 0.20）；4）独立下拉菜单新增 InProcessBackdropBridge 实时宿主采样回退与视频覆盖率 >=60% 判定，修复贴边菜单半侧铺平问题；5）覆盖式更新微晶主题技能与功能文档基线。",
+  "changelogEn": "Completed pure in-process GraphicsLayer Liquid Glass adaptation for Virtual Display and sharpened floating toolbar & dropdown menu optics: 1) upgraded Compose Virtual Desktop/Recents (VirtualDisplayViewportOverlay) with frostedCanvas aurora backdrop, floating CrystalStickyBarHost glass top bar (live scroll-under blur), and dual-rim glass tiles/chips, plus aligned VirtualDisplayFlowControlCard; 2) upgraded the floating window virtual display overlay (vdispGlassView) with live InProcessBackdropBridge host blur, cached 1/4-res aurora fallback, and Liquid Glass tiles; 3) added resolveFloatingBarGlassAlphas / resolveFloatingPopupGlassAlphas plus softSheen top-edge glint to eliminate milky wash on tall menus, tightening blur and boosting AGSL refraction/dispersion (BAR 10dp/20dp/-26dp, POPUP 11dp/24dp/-30dp, chroma 0.20); 4) added InProcessBackdropBridge fallback and >=60% video-overlap routing to floating dropdown menus so edge-straddling menus never flat-fill one side; 5) overwrite-updated the theme skill and docs baseline."
 }

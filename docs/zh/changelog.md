@@ -4,6 +4,17 @@
 
 ---
 
+## v2.7.4（2026-12-27）
+
+- **虚拟屏全面适配 `GraphicsLayer` 液态玻璃**：
+  - **远程主界面虚拟桌面与多任务**（`VirtualDisplayViewportOverlay`）：底图升级为 `frostedCanvas` 极光雾底，顶部改为 `CrystalStickyBarHost` 浮动玻璃胶囊栏（滚动应用网格时瓷砖实时穿底模糊与折射），全部应用瓷砖、任务卡、物理屏任务行与快捷胶囊接入分级 `iosGlassRim` 双层棱线玻璃；同步对齐 `VirtualDisplayFlowControlCard` 玻璃层次与同心圆角。
+  - **后台小窗虚拟桌面与多任务**（`SystemFloatingWindowManager`）：新增 `vdispGlassView`（`NativeGlassBitmapView`），在宿主前台时经 `InProcessBackdropBridge` 实时模糊宿主页面，跨应用或 API 28–30 自动切换 1/4 分辨率极光雾底（`getFrostedAuroraBitmap`），全面替换原有不透明色块为 `createNativeLiquidGlassDrawable` 玻璃瓷砖与搜索胶囊。
+- **后台小窗工具栏与下拉菜单光学特征显著强化**：
+  - 新增 `resolveFloatingBarGlassAlphas`（暗 `0.32/0.40f`、亮 `0.36/0.30f`）与 `resolveFloatingPopupGlassAlphas`（暗 `0.36/0.44f`、亮 `0.42/0.34f`），搭配 `createNativeLiquidGlassDrawable(..., softSheen = true)` 轻薄顶缘光泽，彻底消除高面菜单整面乳白/灰雾；暗色底调整为深冷石板灰，收紧模糊并增强 AGSL 边缘折射与色散（`BAR 10dp/20dp/-26dp`、`POPUP 11dp/24dp/-30dp`、`chroma 0.20`）。
+  - 独立下拉菜单（`⋯` 等）补充 `InProcessBackdropBridge` 宿主实时模糊回退并引入视频覆盖率 `>=60%` 判定，修复贴边菜单半侧被 `baseColor` 铺平的问题，在日间与夜间模式下均清晰呈现实时折射与高光棱线。
+
+---
+
 ## v2.7.3（2026-12-27）
 
 - **原生浮层 `GraphicsLayer` 液态玻璃全量闭环**：

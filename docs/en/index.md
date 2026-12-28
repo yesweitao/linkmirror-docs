@@ -14,6 +14,6 @@ description: LinkMirror is an Android ADB remote assistant, SSH terminal manager
 
 ## Quick Links
 
-- **Latest Android APK (`v2.7.3`, `arm64-v8a`, updated `2026-12-27`)**: <a href="../downloads/lm-2.7.3-arm64-v8a.apk?rev=f426d6a">Download lm-2.7.3-arm64-v8a.apk</a> · <a href="../downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">ViewHook LSPosed Module v1.2.1</a> · <a href="changelog/" data-lm-changelog="1">Changelog</a>
-- **Highlights**: Completed pure in-process `GraphicsLayer` + `RenderEffect` Liquid Glass coverage across the Layout Inspector orb and half-screen sheet (plus exit pill), minimized floating orb, and background floating window normal-mode top toolbar via `InProcessBackdropBridge` and `NativeGlassBitmapView`, fixed bottom-corner specular arcs on half-screen sheets, and overwrite-updated the theme skill and docs baseline.
+- **Latest Android APK (`v2.7.4`, `arm64-v8a`, updated `2026-12-27`)**: <a href="../downloads/lm-2.7.4-arm64-v8a.apk?rev=9cd3e71">Download lm-2.7.4-arm64-v8a.apk</a> · <a href="../downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">ViewHook LSPosed Module v1.2.1</a> · <a href="changelog/" data-lm-changelog="1">Changelog</a>
+- **Highlights**: Adapted both Compose and floating-window Virtual Display overlays to pure in-process `GraphicsLayer` Liquid Glass (scroll-under floating glass top bar, live `InProcessBackdropBridge` host blur, cached aurora fallback), eliminated milky sheen wash on tall menus, and sharpened floating toolbar & dropdown menu AGSL lens refraction.
 - **Contact & Feedback**: `weitaosall@gmail.com`
