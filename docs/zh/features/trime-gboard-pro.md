@@ -1,19 +1,19 @@
 ---
 seo_title: Trime Gboard Pro 定制包下载与使用文档 - LinkMirror 文档站
-description: 同文输入法（Trime）Gboard M3 全能定制包 v2.0.0：雾凇拼音 + Noto Sans SC Bold 1:1 Gboard 粗体统一字重 + 顶栏「文A」一键内嵌中文拼音直译（微信/QQ 免无障碍）+ 系统音频双语字幕 + 交叉方向键「选择」+ 长按空格语音开关。
+description: 同文输入法（Trime）Gboard M3 全能定制包 v2.0.1：雾凇拼音 + Noto Sans SC Bold 1:1 Gboard 粗体 + 顶栏「文A」一键内嵌拼音直译（无空提示/长按连删/Keep-Alive 提速）+ 紧凑表情面板与拼音条 + 系统双语字幕。
 ---
 
-# Trime Gboard Pro 定制包（v2.0.0）
+# Trime Gboard Pro 定制包（v2.0.1）
 
 为 **一加 13T（`1216×2640` / `442dpi` ≈ `440dp` 宽，`SM8750`）** 与 **同文输入法（Trime v3.3.13+）** 打造的配套效率套件，包含：
 
 - **1:1 Gboard M3 日/夜间外观 + `noto_sc_bold.otf`（1:1 Gboard 粗体统一字重）**：自动跟随系统深浅色，内置官方 SIL OFL 1.1 **`Noto Sans SC Bold`**（`8.2 MiB` 完整简中+拉丁+常用符号静态 OTF，Weight `700`，字母 `25.0` / 角标 `10.5` / 标签 `16.5` / 主色 `#14161F`，与真机 Gboard `18.8.4` 笔画体量 1:1 对齐且中英文粗细一致零缺字）；紧凑 5 行编程/交叉方向板（中心 **`选择`** 键锁定 `Shift` 逐字/逐行/逐词选择；`Ctrl`/`Alt`/`Shift` 自动回弹），以及 **`空格·语音` / `空格·切换`** 一键开关（跨 `?123` / `ABC` 记忆）。
 - **中文全拼**：完整雾凇拼音（`rime-ice`）词库 + 英文混输 + 部件拆字 + Emoji + Lua 扩展。
-- **离线语音 + 顶栏 `文A` 一键内嵌拼音直译 + 系统双语字幕（`TrimeVoiceIme v1.8.0`）**：基于 `sherpa-onnx v2.0.4` + `SenseVoice-Small INT8`，**严格零联网权限（不含 `INTERNET`）**。
-  - **微信/QQ 顶栏 `文A` 一键直译（免无障碍，251ms）**：点击 Trime 顶栏 **`文A`** 无缝切换至内置 **`中/EN` 拼音候选条** 的 `TranslatePanelView`；拼写 `nihao` 选 **`你好`** 即实时直写 **`Hello`** 进微信/QQ 输入框；点 `✓` 或 `←` 提交并持久化恢复同文输入法；选区切入 **`🎤`** 或 **`译草稿:`** 一键 **`替换`**。
+- **离线语音 + 顶栏 `文A` 一键内嵌拼音直译 + 系统双语字幕（`TrimeVoiceIme v1.8.1`）**：基于 `sherpa-onnx v2.0.4` + `SenseVoice-Small INT8`，**严格零联网权限（不含 `INTERNET`）**。
+  - **微信/QQ 顶栏 `文A` 一键直译（免无障碍，251ms）**：点击 Trime 顶栏 **`文A`** 无缝切换至内置 **`中/EN` 拼音候选条** 的 `TranslatePanelView`；已移除占位提示行并自动折叠空行（省 `32dp`），支持 **`⌫` 长按连删**（`320ms` / `42ms`）、`ACTION_DOWN` 零抬手延迟与候选词 View 池化；点 `✓` 或 `←` 提交并持久化恢复同文输入法；选区切入 **`🎤`** 或 **`译草稿:`** 一键 **`替换`**。
   - **实时边说边译**：点击语音面板 **`译`**（`译·开`）直写微信/QQ/Chrome。
   - **系统音频双语字幕**：在设置页、Trime `⊞` **`系统字幕`** 或下拉磁贴启停（YouTube / B站 / 播客，双槽延迟一行并平滑渐隐，`4/6/9秒` 可调）。
-- **Google 拼音候选 IPC 桥 + 智能避让悬浮翻译条 + 系统选区菜单（`TrimeTranslate v1.7.3`）**：免费云端 + 本地 ML Kit 离线，新增 RAM LRU `"pinyin"` IPC 候选词接口，注册标准 **`ACTION_PROCESS_TEXT`** 选区菜单（QQ/浏览器/备忘录免无障碍原位回写），未授 `WRITE_SECURE_SETTINGS` 时 `文A` 自动优雅回退至悬浮翻译条。
+- **Google 拼音候选 IPC 桥 + TLS Keep-Alive + 悬浮翻译条（`TrimeTranslate v1.7.4`）**：免费云端 + 本地 ML Kit 离线，512 条 RAM LRU `"pinyin"` 缓存与 HTTP/1.1 Keep-Alive 复用（热连接 `286~323ms`、缓存 `0ms`），注册标准 **`ACTION_PROCESS_TEXT`** 选区菜单。
 
 ---
 
@@ -21,21 +21,21 @@ description: 同文输入法（Trime）Gboard M3 全能定制包 v2.0.0：雾凇
 
 | 版本 | 适用人群 | 大小 | SHA-256（前 12 位 / 全文） | 下载 |
 |---|---|---|---|---|
-| **用户安装版 v2.0.0** | 普通用户（开箱即用，不含源码/脚本） | `42.7 MiB`（`44,803,431` B） | `e3a9ecfbed28…` | <a class="md-button md-button--primary" href="../../downloads/Trime-Gboard-Pro-v2.0.0-OP13T-User.zip?rev=e3a9ecf">下载用户版</a> |
-| **完整源码版 v2.0.0** | 开发者 / 二次定制（含 Kotlin 源码、脚本与预编译 APK） | `43.1 MiB`（`45,194,264` B） | `74a09727bf6d…` | <a class="md-button" href="../../downloads/Trime-Gboard-Pro-v2.0.0-OP13T-Source.zip?rev=74a0972">下载源码版</a> |
+| **用户安装版 v2.0.1** | 普通用户（开箱即用，不含源码/脚本） | `42.7 MiB`（`44,804,503` B） | `9e80ac7c1a5c…` | <a class="md-button md-button--primary" href="../../downloads/Trime-Gboard-Pro-v2.0.1-OP13T-User.zip?rev=9e80ac7">下载用户版</a> |
+| **完整源码版 v2.0.1** | 开发者 / 二次定制（含 Kotlin 源码、脚本与预编译 APK） | `43.1 MiB`（`45,197,016` B） | `6bc226cc8048…` | <a class="md-button" href="../../downloads/Trime-Gboard-Pro-v2.0.1-OP13T-Source.zip?rev=6bc226c">下载源码版</a> |
 
 === "用户安装版校验值"
 
-    - 文件名：`Trime-Gboard-Pro-v2.0.0-OP13T-User.zip`
-    - SHA-256：`e3a9ecfbed283bd34d60b3869b1bbe1021e065c7e6b62a24a756a8d5e774be1a`
-    - MD5：`388dbfd7ffd90bbff04e52e7b0525597`
-    - 内含组件：`TrimeVoiceIme-v1.8.0-arm64-v8a.apk`（零联网权限）、`TrimeTranslate-v1.7.3-arm64-v8a.apk`、`rime/`（含 `fonts/noto_sc_bold.otf`）、`recommended_settings.md`、`README.md`
+    - 文件名：`Trime-Gboard-Pro-v2.0.1-OP13T-User.zip`
+    - SHA-256：`9e80ac7c1a5cbda0c8b0134314747e0841c40245d223c0064185a0324a61808e`
+    - MD5：`97f81bf6da1b36683e127d99dfb822a1`
+    - 内含组件：`TrimeVoiceIme-v1.8.1-arm64-v8a.apk`（零联网权限）、`TrimeTranslate-v1.7.4-arm64-v8a.apk`、`rime/`（含 `fonts/noto_sc_bold.otf`）、`recommended_settings.md`、`README.md`
 
 === "完整源码版校验值"
 
-    - 文件名：`Trime-Gboard-Pro-v2.0.0-OP13T-Source.zip`
-    - SHA-256：`74a09727bf6d664e1277d7cb6ccf3249f33c0fc7be249198f012997e7a9230c0`
-    - MD5：`48f432540d89bbb5153b1a01be62d2be`
+    - 文件名：`Trime-Gboard-Pro-v2.0.1-OP13T-Source.zip`
+    - SHA-256：`6bc226cc8048bfb486f05eee01a0c0b44bccec796290bfc3467b9d231bd38e96`
+    - MD5：`4cec6d2c1e30df36ba842e0f1e717f0e`
     - 内含组件：以上全部内容 + `source/voice_ime/` + `source/translate_ime/` + `scripts/`（`gen_theme.py`、`install_voice.sh`、`install_translate.sh`）
     - 代码分支：LinkMirror 仓库 `feat/trime-gboard-pro` 分支 `extras/trime-gboard-pro/` 目录
 
@@ -54,8 +54,8 @@ description: 同文输入法（Trime）Gboard M3 全能定制包 v2.0.0：雾凇
 4. 进入 **虚拟键盘**，关闭 **`hook_shift_arrow`**（否则 `Ctrl` / `Alt` 按方向键后不自动回弹）；进入 **高级**，关闭 **「忽略系统手势边衬区」**（否则底部导航栏快捷按钮会重叠）。
 5. 点击 Trime 主界面右上角 **部署（↻）**，等待约 10~20 秒完成编译。
 
-### 第 2 步：安装并配置「Trime 翻译」（`v1.7.3`）
-1. 安装包内 `apk/TrimeTranslate-v1.7.3-arm64-v8a.apk`。
+### 第 2 步：安装并配置「Trime 翻译」（`v1.7.4`）
+1. 安装包内 `apk/TrimeTranslate-v1.7.4-arm64-v8a.apk`。
 2. 打开桌面图标 **「Trime 翻译」**：
    - 保持翻译模式为 **`智能`**（Google 云端优先，断网/超时自动回落本地 ML Kit）。
    - 按需点击 **「一键下载常用包（中 / 英 / 日 / 韩）」**（每语种约 `30 MB`）。
@@ -64,8 +64,8 @@ description: 同文输入法（Trime）Gboard M3 全能定制包 v2.0.0：雾凇
 !!! tip "离线与权限说明"
     即使不开启无障碍服务，语音面板的 **`译·开`** 实时边说边译模式仍可通过原生 `InputConnection` 在微信、QQ、Chrome 中正常直写译文。
 
-### 第 3 步：安装并配置「Trime 本地语音」（`v1.8.0`）
-1. 安装包内 `apk/TrimeVoiceIme-v1.8.0-arm64-v8a.apk`（仅 `arm64-v8a`，**无联网权限**）。
+### 第 3 步：安装并配置「Trime 本地语音」（`v1.8.1`）
+1. 安装包内 `apk/TrimeVoiceIme-v1.8.1-arm64-v8a.apk`（仅 `arm64-v8a`，**无联网权限**）。
 2. 通过 ADB 授予一次 `WRITE_SECURE_SETTINGS`（启用微信/QQ 顶栏 **`文A`** 一键直达内嵌拼音直译并自动恢复同文输入法，免无障碍；未授时自动回退悬浮翻译条）：
    ```bash
    adb shell pm grant com.gboard.voiceime android.permission.WRITE_SECURE_SETTINGS
