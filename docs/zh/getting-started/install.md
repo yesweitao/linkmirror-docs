@@ -38,8 +38,8 @@
 
 ---
 
-## 配套工具下载：Trime Gboard Pro 定制包（v1.7.0）
+## 配套工具下载：Trime Gboard Pro 定制包（v1.8.0）
 
-针对一加 13T 定制的同文输入法（雾凇拼音 + 1:1 Gboard M3 外观 + 纯离线语音实时边说边译 + 智能避让悬浮翻译条，适配微信 / QQ / Chrome）：
+针对一加 13T 定制的同文输入法（雾凇拼音 + 1:1 Gboard M3 外观 + 交叉方向键「选择」+ 长按空格语音开关 + 离线语音实时边说边译 & 系统音频双语字幕 + 智能避让悬浮翻译条）：
 
-- <a href="../../downloads/Trime-Gboard-Pro-v1.7.0-OP13T-User.zip?rev=9fd3bdc">下载用户安装版（35.5 MiB）</a> · <a href="../../downloads/Trime-Gboard-Pro-v1.7.0-OP13T-Source.zip?rev=6921e91">下载完整源码版（35.8 MiB）</a> · [查看完整使用文档与校验值](../features/trime-gboard-pro.md)
+- <a href="../../downloads/Trime-Gboard-Pro-v1.8.0-OP13T-User.zip?rev=73cb855">下载用户安装版（35.6 MiB）</a> · <a href="../../downloads/Trime-Gboard-Pro-v1.8.0-OP13T-Source.zip?rev=590ef5f">下载完整源码版（36.0 MiB）</a> · [查看完整使用文档与校验值](../features/trime-gboard-pro.md)
