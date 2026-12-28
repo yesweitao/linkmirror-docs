@@ -14,3 +14,4 @@
 - [全局布局分析](layout-inspector.md)：本机跨应用悬浮分析与远程四栏检查器
 - [图案解锁与加密备份](unlock-and-backup.md)：预设/准星图案解锁与全量配置加密迁移
 - [USB Fastboot 刷机](fastboot.md)：OTG 线刷引导、快捷变量查验与终端刷写
+- [Trime Gboard Pro 定制包](trime-gboard-pro.md)：同文输入法 1:1 Gboard M3 主题、离线语音实时边说边译与智能避让翻译条（含下载与使用文档）

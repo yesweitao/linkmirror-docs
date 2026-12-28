@@ -83,6 +83,7 @@ plugins:
             全局布局分析: Global Layout Inspector
             图案解锁与加密备份: Pattern Unlock & Encrypted Backup
             USB Fastboot 刷机: USB Fastboot Flashing
+            Trime Gboard Pro 定制包: Trime Gboard Pro Bundle
             MCP 服务器（AI 接入）: MCP Server (AI Integration)
             服务启停与四大接入渠道: Setup & Four Access Channels
             工具能力、作用域与外部聚合: Tools, Scopes & Upstream Aggregation
@@ -175,6 +176,7 @@ nav:
       - 全局布局分析: features/layout-inspector.md
       - 图案解锁与加密备份: features/unlock-and-backup.md
       - USB Fastboot 刷机: features/fastboot.md
+      - Trime Gboard Pro 定制包: features/trime-gboard-pro.md
   - MCP 服务器（AI 接入）:
       - mcp/index.md
       - 服务启停与四大接入渠道: mcp/setup-and-channels.md

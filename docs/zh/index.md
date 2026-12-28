@@ -13,6 +13,7 @@ description: LinkMirror 是 Android ADB 远程助手、SSH 终端管理器与 AI
 
 - **Android 客户端（`v2.7.5` / `arm64-v8a`，更新日期：`2026-12-28`）**：<a class="md-button md-button--primary" href="downloads/lm-2.7.5-arm64-v8a.apk?rev=2e91ed1">下载 lm-2.7.5-arm64-v8a.apk</a> <a class="md-button" href="downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">下载 ViewHook LSPosed 模块 v1.2.1</a> <a class="md-button" href="changelog/" data-lm-changelog="1">版本更新记录</a>
 - **中继服务端二进制（`v2.3.0`）**：<a href="downloads/linkmirror-relay-linux-amd64">linux-amd64</a> · <a href="downloads/linkmirror-relay-linux-arm64">linux-arm64</a>
+- **配套输入法套件 · Trime Gboard Pro（`v1.7.0`，一加 13T / `arm64-v8a`）**：<a href="downloads/Trime-Gboard-Pro-v1.7.0-OP13T-User.zip?rev=9fd3bdc">下载用户版（35.5 MiB）</a> · <a href="downloads/Trime-Gboard-Pro-v1.7.0-OP13T-Source.zip?rev=6921e91">下载源码版（35.8 MiB）</a> · <a href="features/trime-gboard-pro/">用户使用文档</a>
 
 ---
 

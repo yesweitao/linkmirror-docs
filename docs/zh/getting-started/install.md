@@ -35,3 +35,11 @@
    需要在**主控端**与**被控端**均安装 LinkMirror。被控端开启「中继服务 → 本机被控」后，主控端即可优先经 WebRTC P2P 打洞或自建 Relay 虚拟网（`10.248.0.0/16`）跨网发现并连入；若使用 Tailscale 组网，建议直接运行官方/系统 Tailscale 客户端通过 `100.64.0.0/10` 直连。
 3. **需要通过手机外网访问家里 NAS / 路由器内网**：
    除了在手机安装 LinkMirror，你还可以在家中路由器、NAS 或 Linux 服务器部署纯 Go 服务端/网关（详见 [中继服务端部署](../relay-server/index.md)）。
+
+---
+
+## 配套工具下载：Trime Gboard Pro 定制包（v1.7.0）
+
+针对一加 13T 定制的同文输入法（雾凇拼音 + 1:1 Gboard M3 外观 + 纯离线语音实时边说边译 + 智能避让悬浮翻译条，适配微信 / QQ / Chrome）：
+
+- <a href="../../downloads/Trime-Gboard-Pro-v1.7.0-OP13T-User.zip?rev=9fd3bdc">下载用户安装版（35.5 MiB）</a> · <a href="../../downloads/Trime-Gboard-Pro-v1.7.0-OP13T-Source.zip?rev=6921e91">下载完整源码版（35.8 MiB）</a> · [查看完整使用文档与校验值](../features/trime-gboard-pro.md)
