@@ -22,7 +22,6 @@ description: 同文输入法（Trime）Gboard M3 全能定制包 v2.1.1：顶栏
 | 版本 | 适用人群 | 大小 | SHA-256（前 12 位 / 全文） | 下载 |
 |---|---|---|---|---|
 | **用户安装版 v2.1.1** | 普通用户（开箱即用，不含源码/脚本） | `42.7 MiB`（`44,806,991` B） | `a3c68a9d1115…` | <a class="md-button md-button--primary" href="../../downloads/Trime-Gboard-Pro-v2.1.1-OP13T-User.zip?rev=a3c68a9">下载用户版</a> |
-| **完整源码版 v2.1.1** | 开发者 / 二次定制（含 Kotlin 源码、脚本与预编译 APK） | `43.1 MiB`（`45,201,710` B） | `8c12303031c1…` | <a class="md-button" href="../../downloads/Trime-Gboard-Pro-v2.1.1-OP13T-Source.zip?rev=8c12303">下载源码版</a> |
 
 === "用户安装版校验值"
 
@@ -31,16 +30,8 @@ description: 同文输入法（Trime）Gboard M3 全能定制包 v2.1.1：顶栏
     - MD5：`76721837bb3406388703a86c9591b470`
     - 内含组件：`TrimeVoiceIme-v1.8.2-arm64-v8a.apk`（零联网权限）、`TrimeTranslate-v1.7.4-arm64-v8a.apk`、`rime/`（含 `fonts/noto_sc_bold.otf`）、`recommended_settings.md`、`README.md`
 
-=== "完整源码版校验值"
-
-    - 文件名：`Trime-Gboard-Pro-v2.1.1-OP13T-Source.zip`
-    - SHA-256：`8c12303031c1b964a1cbb6956b223fb559b27178e3dd242ef413f1a21d437339`
-    - MD5：`f813423eb9e5912839d6ad6bb3c009a3`
-    - 内含组件：以上全部内容 + `source/voice_ime/` + `source/translate_ime/` + `scripts/`（`gen_theme.py`、`install_voice.sh`、`install_translate.sh`）
-    - 代码分支：LinkMirror 仓库 `feat/trime-gboard-pro` 分支 `extras/trime-gboard-pro/` 目录
-
 !!! note "未内置大型第三方模型文件"
-    为控制下载包体积，压缩包未内置 `sherpa-onnx` AAR（源码编译需自行拉取）与 `SenseVoice-Small INT8` 语音模型（约 `228 MB`，见下方第 3 步）。
+    为控制下载包体积，压缩包未内置 `SenseVoice-Small INT8` 语音模型（约 `228 MB`，见下方第 3 步）。
 
 ---
 
@@ -139,6 +130,6 @@ description: 同文输入法（Trime）Gboard M3 全能定制包 v2.1.1：顶栏
 4. **打开「忽略系统手势边衬区」后底部 `v` 和 `⌨` 按钮重叠？**
    这两个按钮由系统导航栏绘制，请保持该选项**关闭**；如需隐藏可在 ColorOS 系统导航方式设置中关闭键盘快捷按钮。
 5. **需要为其他分辨率/DPI 的手机调整表情列宽？**
-   下载 **完整源码版**，使用 `scripts/gen_theme.py` 按手机逻辑宽度重算 `single_width` 与 `margin_x` 后重新生成主题。
+   解压用户版后直接编辑 `rime/gboard_pro.trime.yaml` 中 `liquid_keyboard` 下的 `single_width` 与 `margin_x`，重新部署 Trime 即可生效。
 6. **表情面板与原生 Gboard 的差异说明**
    v2.1.0 已通过 `style.key_height: 34 / style.vertical_gap: 2 / liquid_keyboard: {single_width: 42, margin_x: 3}` 实现 **9 列对称卡片 + `3.45` 行可见**；但受限于 Trime v3.3.13 `LiquidKeyboard` 引擎，仍固定渲染白色圆角卡片与 `129px / 46.7dp` 高底栏按钮，不支持无边框表情流、内嵌搜索框或 GIF/贴纸标签页。

@@ -42,4 +42,4 @@
 
 针对一加 13T 定制的同文输入法（雾凇拼音 + `Noto Sans SC Bold` 1:1 Gboard 粗体与几何 `46.7..47.4dp` 行高 / `11.6dp` 行距 / 顶栏 7 键等距 `button_spacing: 11` / `ic@check` / `#E5E2FF` + 9 列高密表情卡片 `3.45` 行 + 1:1 `t.png` 内嵌中文拼音直译 `TrimeVoiceIme v1.8.2` 免无障碍直写微信/QQ + 离线语音实时边说边译 & 系统双语字幕 + 交叉方向键「选择」+ 长按空格语音开关）：
 
-- <a href="../../downloads/Trime-Gboard-Pro-v2.1.1-OP13T-User.zip?rev=a3c68a9">下载用户安装版（42.7 MiB）</a> · <a href="../../downloads/Trime-Gboard-Pro-v2.1.1-OP13T-Source.zip?rev=8c12303">下载完整源码版（43.1 MiB）</a> · [查看完整使用文档与校验值](../features/trime-gboard-pro.md)
+- <a href="../../downloads/Trime-Gboard-Pro-v2.1.1-OP13T-User.zip?rev=a3c68a9">下载用户安装版（42.7 MiB）</a> · [查看完整使用文档与校验值](../features/trime-gboard-pro.md)
