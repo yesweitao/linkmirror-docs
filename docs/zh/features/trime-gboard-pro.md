@@ -1,9 +1,9 @@
 ---
 seo_title: Trime Gboard Pro 定制包下载与使用文档 - LinkMirror 文档站
-description: 同文输入法（Trime）Gboard M3 全能定制包 v2.0.3：雾凇拼音 + Noto Sans SC Bold 1:1 Gboard 粗体 + 候选词 20.0 / 工具栏 48 + 疏朗等宽表情底栏 + 顶栏「文A」一键内嵌拼音直译 + 系统双语字幕。
+description: 同文输入法（Trime）Gboard M3 全能定制包 v2.0.4：雾凇拼音 + Noto Sans SC Bold 1:1 Gboard 粗体 + 候选词 20.0 / 工具栏 48 + 表情面板 3.3+ 行与矮底栏 48px + 顶栏「文A」一键内嵌拼音直译 + 系统双语字幕。
 ---
 
-# Trime Gboard Pro 定制包（v2.0.3）
+# Trime Gboard Pro 定制包（v2.0.4）
 
 为 **一加 13T（`1216×2640` / `442dpi` ≈ `440dp` 宽，`SM8750`）** 与 **同文输入法（Trime v3.3.13+）** 打造的配套效率套件，包含：
 
@@ -21,21 +21,21 @@ description: 同文输入法（Trime）Gboard M3 全能定制包 v2.0.3：雾凇
 
 | 版本 | 适用人群 | 大小 | SHA-256（前 12 位 / 全文） | 下载 |
 |---|---|---|---|---|
-| **用户安装版 v2.0.3** | 普通用户（开箱即用，不含源码/脚本） | `42.7 MiB`（`44,803,930` B） | `0c4d50f56a15…` | <a class="md-button md-button--primary" href="../../downloads/Trime-Gboard-Pro-v2.0.3-OP13T-User.zip?rev=0c4d50f">下载用户版</a> |
-| **完整源码版 v2.0.3** | 开发者 / 二次定制（含 Kotlin 源码、脚本与预编译 APK） | `43.1 MiB`（`45,197,499` B） | `4c8306103c7b…` | <a class="md-button" href="../../downloads/Trime-Gboard-Pro-v2.0.3-OP13T-Source.zip?rev=4c83061">下载源码版</a> |
+| **用户安装版 v2.0.4** | 普通用户（开箱即用，不含源码/脚本） | `42.7 MiB`（`44,803,996` B） | `f9b0b80be165…` | <a class="md-button md-button--primary" href="../../downloads/Trime-Gboard-Pro-v2.0.4-OP13T-User.zip?rev=f9b0b80">下载用户版</a> |
+| **完整源码版 v2.0.4** | 开发者 / 二次定制（含 Kotlin 源码、脚本与预编译 APK） | `43.1 MiB`（`45,197,550` B） | `688b5b0442cb…` | <a class="md-button" href="../../downloads/Trime-Gboard-Pro-v2.0.4-OP13T-Source.zip?rev=688b5b0">下载源码版</a> |
 
 === "用户安装版校验值"
 
-    - 文件名：`Trime-Gboard-Pro-v2.0.3-OP13T-User.zip`
-    - SHA-256：`0c4d50f56a15dad5a4df0b2a05b734996037cd239e154e94c0ac641983181164`
-    - MD5：`d0d464a6bc151296eb57552942d756f3`
+    - 文件名：`Trime-Gboard-Pro-v2.0.4-OP13T-User.zip`
+    - SHA-256：`f9b0b80be165dce789756eb5e729a414b404505d0d3d0933e530a150e03804aa`
+    - MD5：`a6e34f5d5c036825fc985fe08abee46a`
     - 内含组件：`TrimeVoiceIme-v1.8.1-arm64-v8a.apk`（零联网权限）、`TrimeTranslate-v1.7.4-arm64-v8a.apk`、`rime/`（含 `fonts/noto_sc_bold.otf`）、`recommended_settings.md`、`README.md`
 
 === "完整源码版校验值"
 
-    - 文件名：`Trime-Gboard-Pro-v2.0.3-OP13T-Source.zip`
-    - SHA-256：`4c8306103c7b537aea2245af0c35f628234bc50e86a40034e0d74d265df504d6`
-    - MD5：`cf544030a1dbce43258fa418e591e3f9`
+    - 文件名：`Trime-Gboard-Pro-v2.0.4-OP13T-Source.zip`
+    - SHA-256：`688b5b0442cb2e61a8b265bb8b36915845ebe098a24ce556f0e71a1445045b3b`
+    - MD5：`5aa9350250924d848bcb1650f93ff10d`
     - 内含组件：以上全部内容 + `source/voice_ime/` + `source/translate_ime/` + `scripts/`（`gen_theme.py`、`install_voice.sh`、`install_translate.sh`）
     - 代码分支：LinkMirror 仓库 `feat/trime-gboard-pro` 分支 `extras/trime-gboard-pro/` 目录
 
