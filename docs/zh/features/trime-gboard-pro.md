@@ -1,13 +1,13 @@
 ---
 seo_title: Trime Gboard Pro 定制包下载与使用文档 - LinkMirror 文档站
-description: 同文输入法（Trime）Gboard M3 全能定制包 v1.9.0：雾凇拼音 + 粗体 Rubik 字形 + Gboard 同款内嵌直译（微信/QQ 免无障碍）+ 系统音频双语字幕 + 交叉方向键「选择」+ 长按空格语音开关。
+description: 同文输入法（Trime）Gboard M3 全能定制包 v1.9.0：雾凇拼音 + Noto Sans SC Medium 中英同字重字体 + Gboard 同款内嵌直译（微信/QQ 免无障碍）+ 系统音频双语字幕 + 交叉方向键「选择」+ 长按空格语音开关。
 ---
 
 # Trime Gboard Pro 定制包（v1.9.0）
 
 为 **一加 13T（`1216×2640` / `442dpi` ≈ `440dp` 宽，`SM8750`）** 与 **同文输入法（Trime v3.3.13+）** 打造的配套效率套件，包含：
 
-- **1:1 Gboard M3 日/夜间外观 + `rubik_bold.ttf` 粗体字形**：自动跟随系统深浅色，内置完整 `140 KB` 几何圆润粗体（主字母 `23.5` / 角标 `10.5`，对齐 Gboard 粗细且符号零缺字），紧凑 5 行编程/交叉方向板（中心 **`选择`** 键锁定 `Shift` 逐字/逐行/逐词选择；`Ctrl`/`Alt`/`Shift` 自动回弹），以及 **`空格·语音` / `空格·切换`** 一键开关（跨 `?123` / `ABC` 记忆）。
+- **1:1 Gboard M3 日/夜间外观 + `noto_sc_medium.otf` 中英同字重字体**：自动跟随系统深浅色，内置官方 SIL OFL 1.1 **`Noto Sans SC Medium`**（`8.0 MiB` 完整简中+拉丁+常用符号静态 OTF，Weight `500`，候选词与中英文键面粗细完全一致且零缺字），紧凑 5 行编程/交叉方向板（中心 **`选择`** 键锁定 `Shift` 逐字/逐行/逐词选择；`Ctrl`/`Alt`/`Shift` 自动回弹），以及 **`空格·语音` / `空格·切换`** 一键开关（跨 `?123` / `ABC` 记忆）。
 - **中文全拼**：完整雾凇拼音（`rime-ice`）词库 + 英文混输 + 部件拆字 + Emoji + Lua 扩展。
 - **离线语音 + Gboard 同款内嵌直译 + 系统双语字幕（`TrimeVoiceIme v1.7.0`）**：基于 `sherpa-onnx v2.0.4` + `SenseVoice-Small INT8`，**严格零联网权限（不含 `INTERNET`）**。
   - **微信/QQ 免无障碍直译**：在聊天框选中文字切入 **`🎤`** 自动原位 **`替换`**；或点 **`🎤 → 直译`** 直接打字边译边写、一键 **`译草稿:`** 替换整句（原生 `InputConnection`，零抢焦点、零遮挡）。
@@ -21,21 +21,21 @@ description: 同文输入法（Trime）Gboard M3 全能定制包 v1.9.0：雾凇
 
 | 版本 | 适用人群 | 大小 | SHA-256（前 12 位 / 全文） | 下载 |
 |---|---|---|---|---|
-| **用户安装版 v1.9.0** | 普通用户（开箱即用，不含源码/脚本） | `35.7 MiB`（`37,410,899` B） | `ca6358dfc55d…` | <a class="md-button md-button--primary" href="../../downloads/Trime-Gboard-Pro-v1.9.0-OP13T-User.zip?rev=ca6358d">下载用户版</a> |
-| **完整源码版 v1.9.0** | 开发者 / 二次定制（含 Kotlin 源码、脚本与预编译 APK） | `36.0 MiB`（`37,795,552` B） | `e2b56af7ea5a…` | <a class="md-button" href="../../downloads/Trime-Gboard-Pro-v1.9.0-OP13T-Source.zip?rev=e2b56af">下载源码版</a> |
+| **用户安装版 v1.9.0** | 普通用户（开箱即用，不含源码/脚本） | `42.6 MiB`（`44,629,725` B） | `545ab612a713…` | <a class="md-button md-button--primary" href="../../downloads/Trime-Gboard-Pro-v1.9.0-OP13T-User.zip?rev=545ab61">下载用户版</a> |
+| **完整源码版 v1.9.0** | 开发者 / 二次定制（含 Kotlin 源码、脚本与预编译 APK） | `42.9 MiB`（`45,014,411` B） | `127f0c4351cf…` | <a class="md-button" href="../../downloads/Trime-Gboard-Pro-v1.9.0-OP13T-Source.zip?rev=127f0c4">下载源码版</a> |
 
 === "用户安装版校验值"
 
     - 文件名：`Trime-Gboard-Pro-v1.9.0-OP13T-User.zip`
-    - SHA-256：`ca6358dfc55da9c2b6f0a027a968f2128f34ea4a0ec7f4091d4a709b214f7e9a`
-    - MD5：`d90d708b1457174856c89cb06b63d62b`
-    - 内含组件：`TrimeVoiceIme-v1.7.0-arm64-v8a.apk`（零联网权限）、`TrimeTranslate-v1.7.2-arm64-v8a.apk`、`rime/`（含 `fonts/rubik_bold.ttf`）、`recommended_settings.md`、`README.md`
+    - SHA-256：`545ab612a713ff496b19140c66104cfb085826345d4514b66b22b1f5772d5780`
+    - MD5：`db7c17282cdcc4c2ba1657be2c90a40b`
+    - 内含组件：`TrimeVoiceIme-v1.7.0-arm64-v8a.apk`（零联网权限）、`TrimeTranslate-v1.7.2-arm64-v8a.apk`、`rime/`（含 `fonts/noto_sc_medium.otf`）、`recommended_settings.md`、`README.md`
 
 === "完整源码版校验值"
 
     - 文件名：`Trime-Gboard-Pro-v1.9.0-OP13T-Source.zip`
-    - SHA-256：`e2b56af7ea5a154539606398c79eb9f71805fa04803fd36f5e5abb0eac4f6c21`
-    - MD5：`1db4b7dec043f76a1c7fed886b665c06`
+    - SHA-256：`127f0c4351cf16820016549a9620894176f1a277dd53756ae929bad28848aa61`
+    - MD5：`c299ee396c94e47e4f2129f39c900ab6`
     - 内含组件：以上全部内容 + `source/voice_ime/` + `source/translate_ime/` + `scripts/`（`gen_theme.py`、`install_voice.sh`、`install_translate.sh`）
     - 代码分支：LinkMirror 仓库 `feat/trime-gboard-pro` 分支 `extras/trime-gboard-pro/` 目录
 
