@@ -4,6 +4,15 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 
 ---
 
+## v2.7.5 (2026-12-28)
+
+- **Hardened `GraphicsLayer` Blur Fallbacks on Virtual Displays & Low Glass Tint**:
+  - Gated translucent glass fills in `UnifiedBottomNavBar`, `UnifiedSideNavRail`, and `CrystalFloatingSnackbar` on `backdrop.hasRecordedFrame == true`, falling back to frosted/solid fills before the first recorded backdrop frame so sharp unblurred text cannot bleed through.
+  - Enabled `drawCanvasBase = true` in `LiquidGlassBarBackdropLayer` and incremented `originTick` inside `CrystalGraphicsBackdropSlice` when `positionInWindow()` changes so position-only shifts redraw immediately.
+  - Wrapped API 33+ AGSL `RuntimeShader` uniform/effect creation in `runCatching` with automatic fallback to pure `RenderEffect` blur, increased nav bar/rail base blur from `16dp` to `20dp` (`13dp` floor at `tint=0`), and guarded `hasRecordedFrame = true` to avoid redundant per-frame writes.
+
+---
+
 ## v2.7.4 (2026-12-27)
 
 - **Full `GraphicsLayer` Liquid Glass Adaptation for Virtual Display**:

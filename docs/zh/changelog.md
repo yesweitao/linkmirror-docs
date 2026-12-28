@@ -4,6 +4,15 @@
 
 ---
 
+## v2.7.5（2026-12-28）
+
+- **加固虚拟屏下导航栏 / 侧轨 / 浮条的 `GraphicsLayer` 模糊兜底**：
+  - `UnifiedBottomNavBar`、`UnifiedSideNavRail` 与 `CrystalFloatingSnackbar` 仅在 `backdrop.hasRecordedFrame == true` 时使用通透液态玻璃填充；首帧或虚拟屏切换尚未完成录制时自动回退高密雾面 / 实色底，杜绝低 `glassTint` 设置下透出未模糊锐利正文。
+  - `LiquidGlassBarBackdropLayer` 开启 `drawCanvasBase = true`，`CrystalGraphicsBackdropSlice` 在 `positionInWindow()` 位移变化时递增 `originTick` 强制重绘采样切片，避免尺寸不变但位置变化时的滞后穿底。
+  - `buildLiquidGlassBackdropEffect` 对 API 33+ AGSL `RuntimeShader` 创建施加 `runCatching` 保护并自动回退纯 `RenderEffect` 模糊；底栏与侧轨基准模糊半径由 `16dp` 提至 `20dp`（`tint=0` 时保底 `13dp`）；`crystalBackdropSource` 仅在首次录制后写入 `hasRecordedFrame`，消除每帧冗余状态写入。
+
+---
+
 ## v2.7.4（2026-12-27）
 
 - **虚拟屏全面适配 `GraphicsLayer` 液态玻璃**：

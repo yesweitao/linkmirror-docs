@@ -3,15 +3,24 @@
   var DATA = {
     zh: {
       title: "版本更新记录",
-      latest: "最新 v2.7.4",
+      latest: "最新 v2.7.5",
       fullLabel: "查看完整更新日志 →",
       hint: "按 Esc 或点击遮罩关闭",
       closeLabel: "关闭",
       entries: [
         {
+          version: "v2.7.5",
+          date: "2026-12-28",
+          latest: true,
+          items: [
+            "底栏、侧轨与悬浮提示条仅在 backdrop.hasRecordedFrame 就绪后启用通透填充，未就绪时回退高密雾面/实色底，并开启 drawCanvasBase 杜绝虚拟屏切换露出锐利正文。",
+            "CrystalGraphicsBackdropSlice 新增 originTick 位移重绘触发；buildLiquidGlassBackdropEffect 对 AGSL RuntimeShader 加 runCatching 回退纯 RenderEffect 模糊。",
+            "底栏与侧轨基准模糊提升至 20dp（tint=0 时保底 13dp），crystalBackdropSource 消除每帧重复写 hasRecordedFrame。",
+          ],
+        },
+        {
           version: "v2.7.4",
           date: "2026-12-27",
-          latest: true,
           items: [
             "虚拟屏全面适配纯进程内 GraphicsLayer 液态玻璃：远程主界面虚拟桌面/多任务升级 frostedCanvas + CrystalStickyBarHost 浮顶玻璃栏与双层棱线玻璃瓷砖；浮窗虚拟屏新增 InProcessBackdropBridge 实时宿主模糊与 1/4 极光雾底兜底。",
             "显著强化后台小窗工具栏与下拉菜单液态玻璃特征：新增独立清透透明度与 softSheen 轻薄顶缘光泽消除乳白/灰雾，收紧模糊并强化 AGSL 边缘折射与色散。",
@@ -169,15 +178,24 @@
     },
     en: {
       title: "Release Changelog",
-      latest: "Latest v2.7.4",
+      latest: "Latest v2.7.5",
       fullLabel: "View full changelog →",
       hint: "Press Esc or click backdrop to close",
       closeLabel: "Close",
       entries: [
         {
+          version: "v2.7.5",
+          date: "2026-12-28",
+          latest: true,
+          items: [
+            "Gated translucent fills in nav bars/rail/snackbar on backdrop.hasRecordedFrame and enabled drawCanvasBase = true so sharp text cannot bleed through during virtual display transitions.",
+            "Added originTick redraw tracking in CrystalGraphicsBackdropSlice and wrapped AGSL RuntimeShader creation in runCatching with pure RenderEffect blur fallback.",
+            "Bumped nav bar/rail base blur from 16dp to 20dp (13dp floor at tint=0) and removed redundant per-frame hasRecordedFrame writes.",
+          ],
+        },
+        {
           version: "v2.7.4",
           date: "2026-12-27",
-          latest: true,
           items: [
             "Adapted both Compose and floating-window Virtual Display overlays to pure in-process GraphicsLayer Liquid Glass (frostedCanvas + scroll-under CrystalStickyBarHost glass bar, vdispGlassView live host blur + 1/4-res aurora fallback).",
             "Sharpened floating toolbar and dropdown menu optics with dedicated clear alphas, softSheen top-edge glint, tighter blur, and stronger AGSL edge refraction/dispersion.",
