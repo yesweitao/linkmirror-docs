@@ -15,6 +15,6 @@ description: LinkMirror is an Android ADB remote assistant, SSH terminal manager
 ## Quick Links
 
 - **Latest Android APK (`v2.7.5`, `arm64-v8a`, updated `2026-12-28`)**: <a href="../downloads/lm-2.7.5-arm64-v8a.apk?rev=2e91ed1">Download lm-2.7.5-arm64-v8a.apk</a> · <a href="../downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">ViewHook LSPosed Module v1.2.1</a> · <a href="changelog/" data-lm-changelog="1">Changelog</a>
-- **Companion Bundle · Trime Gboard Pro (`v2.0.1`, OnePlus 13T / `arm64-v8a`)**: <a href="../downloads/Trime-Gboard-Pro-v2.0.1-OP13T-User.zip?rev=9e80ac7">User ZIP (42.7 MiB)</a> · <a href="../downloads/Trime-Gboard-Pro-v2.0.1-OP13T-Source.zip?rev=6bc226c">Source ZIP (43.1 MiB)</a> · <a href="../features/trime-gboard-pro/">User Guide (ZH)</a>
+- **Companion Bundle · Trime Gboard Pro (`v2.0.2`, OnePlus 13T / `arm64-v8a`)**: <a href="../downloads/Trime-Gboard-Pro-v2.0.2-OP13T-User.zip?rev=7c6a464">User ZIP (42.7 MiB)</a> · <a href="../downloads/Trime-Gboard-Pro-v2.0.2-OP13T-Source.zip?rev=255c0b4">Source ZIP (43.1 MiB)</a> · <a href="../features/trime-gboard-pro/">User Guide (ZH)</a>
 - **Highlights**: Hardened pure in-process `GraphicsLayer` blur fallbacks on nav bars/rail/snackbar across virtual display transitions and low `glassTint` settings (`hasRecordedFrame` fill gating, `drawCanvasBase = true`, `originTick` redraw tracking, `RuntimeShader` `runCatching` fallback, `20dp` base blur).
 - **Contact & Feedback**: `weitaosall@gmail.com`
