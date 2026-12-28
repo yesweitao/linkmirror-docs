@@ -4,6 +4,17 @@
 
 ---
 
+## v2.7.3（2026-12-27）
+
+- **原生浮层 `GraphicsLayer` 液态玻璃全量闭环**：
+  - 新增 `InProcessBackdropBridge`（`InProcessBackdropSamplerHost`）与共用 `NativeGlassBitmapView`：仅在宿主 `ON_RESUME` 且存在活跃浮层请求时按目标矩形 1/2 分辨率裁切 `backdropState.layer`（零系统跨窗模糊、零 UI `PixelCopy`），切离前台或注销即刻清空回收位图，杜绝跨应用残影。
+  - **布局分析悬浮球 & 后台小窗最小化悬浮球**（`FloatingOrbCoordinator`）：启用 `FLAG_HARDWARE_ACCELERATED`，升级 `createNativeLiquidGlassDrawable`（Fresnel + API 33+ AGSL 高光描边）并实时折射宿主页面。
+  - **本机布局分析半屏信息栏 & 「退出分析」胶囊**（`LocalLayoutInspectorOverlay`）：抓取时同步获取 1/2 分辨率冻结底图并经 `RenderEffect` + G2 AGSL 折射渲染，拖动收起/半屏/全屏档位零重抓；修复 `LiquidSpecularRimDrawable` 在 `bottomCornersZero` 面板底部误画圆角高光弧线的问题（改用缓存 `Path.addRoundRect`）。
+  - **后台系统浮窗顶部工具栏**（`FloatingGlassBackdropController`）：重叠实时视频区维持 1/2 分辨率 `TextureView.draw` + `RenderEffect`；非重叠正常态（`topDockReservePx > 0`）且宿主在前台时经 `InProcessBackdropBridge` 实时模糊宿主页面；独立弹出菜单与非视频跨应用区域保持清晰实色/视频切片。
+- **规范与文档基线覆盖式更新**：同步覆盖式更新微晶主题技能规范、架构基线与后台小窗/布局分析功能文档，彻底清理旧版跨窗模糊与 `softShadow` 残留表述。
+
+---
+
 ## v2.7.2（2026-12-27）
 
 - **纯进程内 `GraphicsLayer` 液态玻璃引擎重构（零系统跨窗模糊 / 零 UI `PixelCopy`）**：

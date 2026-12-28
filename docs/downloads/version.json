@@ -1,11 +1,11 @@
 {
-  "version": "2.7.2",
-  "versionCode": 275,
+  "version": "2.7.3",
+  "versionCode": 276,
   "releaseDate": "2026-12-27",
-  "apkFile": "lm-2.7.2-arm64-v8a.apk",
-  "apkUrl": "https://020892.xyz/downloads/lm-2.7.2-arm64-v8a.apk?rev=ab2c408",
-  "sizeBytes": 16256308,
-  "sha256": "ab2c408f7264c73751f65d1a651eeabdb1c0eb824ec21ba23a2061372a158754",
-  "changelog": "全面迁移至纯进程内 GraphicsLayer 液态玻璃引擎（彻底移除系统跨窗模糊与 UI PixelCopy 依赖，API 31+ 全厂商 ROM 渲染完全一致）：1）通过 CrystalOverlayHost / CrystalStickyBarHost + CrystalGraphicsBackdropSlice 统一驱动底栏、侧轨、全部弹窗/嵌套弹窗、底部弹层、下拉菜单、选区工具条、连接页与 MCP 页吸顶胶囊栏；2）修复画面旋转、抓包参数等二级弹层点不开与 Back 返回栈层级问题；3）API 31+ 默认使用 TextureView（一次性迁移旧默认）使远程画面直入采样层，布局检查器、折叠拾取条、全屏展开工具条与 1.0x 复位胶囊全部实时模糊远程视频；4）后台系统浮窗新增 FloatingGlassBackdropController，重叠实时视频区时以同窗 1/2 分辨率 TextureView.draw 与独立弹层 ~15fps TextureView.getBitmap + RenderEffect 呈现液态玻璃，非视频与跨应用区域回退纯净日间/夜间实色底。",
-  "changelogEn": "Migrated all Liquid Glass effects to a pure in-process GraphicsLayer + RenderEffect engine (zero OS cross-window blur, zero UI PixelCopy, consistent rendering across all API 31+ OEM ROMs): 1) unified CrystalOverlayHost, CrystalStickyBarHost, and CrystalGraphicsBackdropSlice across nav bars, dialogs, nested sheets, dropdowns, editor selection popup, and Connections/MCP sticky bars; 2) fixed nested popup/menu dismissal and Back-stack priority issues (including rotation and eCapture settings menus); 3) defaulted API 31+ remote mirroring to TextureView (with one-time migration) so nav bars, LayoutInspectorSheet, CollapsedInspectorBar, ScrcpyExpandedToolbar, and the reset-zoom pill blur live video directly; 4) added FloatingGlassBackdropController for the background floating window (same-window 1/2-res TextureView.draw and ~15fps TextureView.getBitmap + RenderEffect for overlapping popups), falling back to solid Light/Dark base over non-video areas."
+  "apkFile": "lm-2.7.3-arm64-v8a.apk",
+  "apkUrl": "https://020892.xyz/downloads/lm-2.7.3-arm64-v8a.apk?rev=f426d6a",
+  "sizeBytes": 16272692,
+  "sha256": "f426d6a1e77e1ec968c694484820117f2e3056077424129cfc34189f9de90e67",
+  "changelog": "补齐原生浮层纯进程内 GraphicsLayer 液态玻璃最后一环（零系统跨窗模糊、零 UI PixelCopy）：1）新增 InProcessBackdropBridge 与共用 NativeGlassBitmapView，按需向本进程浮层提供 1/2 分辨率 Compose GraphicsLayer 实时裁切（离场立即清空回收，无跨应用残影）；2）设置 → 布局分析悬浮球与后台小窗最小化悬浮球全面开启硬件加速并接入实时折射玻璃材质；3）本机布局分析半屏信息栏与收起态「退出分析」胶囊支持冻结背景图 1/2 分辨率 RenderEffect + G2 AGSL 折射渲染，并修复底部直角面板的高光描边弧线问题（LiquidSpecularRimDrawable 改用 Path.addRoundRect）；4）后台系统浮窗顶部工具栏在非重叠正常态（宿主在前台时）同步接入 InProcessBackdropBridge 实时模糊宿主页面，重叠视频时保持 TextureView.draw 实时模糊，切出宿主与非视频区自动回退纯净日/夜实色底；5）覆盖式更新微晶主题技能与功能文档基线。",
+  "changelogEn": "Completed pure in-process GraphicsLayer Liquid Glass coverage across remaining native overlays (zero OS cross-window blur, zero UI PixelCopy): 1) added InProcessBackdropBridge and shared NativeGlassBitmapView for on-demand 1/2-res Compose GraphicsLayer cropping with automatic recycle on pause/unregister; 2) upgraded both the Layout Inspector orb and minimized floating orb with FLAG_HARDWARE_ACCELERATED, Fresnel/AGSL rim glass, and live host backdrop refraction; 3) upgraded the local Layout Inspector half-screen sheet and exit pill with 1/2-res RenderEffect + G2 AGSL refraction over a frozen capture snapshot and fixed curved bottom-corner specular strokes via Path.addRoundRect in LiquidSpecularRimDrawable; 4) enabled live InProcessBackdropBridge blur on the background floating window's non-overlapping normal-mode top toolbar when LinkMirror is foreground (retaining TextureView.draw blur over live video and solid Light/Dark fallback elsewhere); 5) overwrite-updated the theme skill and feature baseline docs."
 }

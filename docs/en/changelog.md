@@ -4,6 +4,17 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 
 ---
 
+## v2.7.3 (2026-12-27)
+
+- **Complete Pure `GraphicsLayer` Liquid Glass Coverage for Native Overlays**:
+  - Added `InProcessBackdropBridge` (`InProcessBackdropSamplerHost`) and shared `NativeGlassBitmapView` to serve on-demand 1/2-res cropped bitmaps from `backdropState.layer` only while the host Activity is resumed (zero OS cross-window blur, zero UI `PixelCopy`), clearing and recycling bitmaps immediately on pause/unregister.
+  - **Layout Inspector Orb & Minimized Floating Orb** (`FloatingOrbCoordinator`): Enabled `FLAG_HARDWARE_ACCELERATED`, upgraded to `createNativeLiquidGlassDrawable` (Fresnel + API 33+ AGSL specular rim), and added live host backdrop refraction.
+  - **Local Layout Inspector Half-Screen Sheet & Exit Pill** (`LocalLayoutInspectorOverlay`): Captured a 1/2-res frozen backdrop snapshot on inspect and rendered it through `RenderEffect` + G2 AGSL refraction across collapsed/half/full detents; fixed bottom-corner specular arcs in `LiquidSpecularRimDrawable` using cached `Path.addRoundRect`.
+  - **Background Floating Window Top Toolbar** (`FloatingGlassBackdropController`): Kept 1/2-res `TextureView.draw` + `RenderEffect` when overlapping live video and added live `InProcessBackdropBridge` blur for the non-overlapping normal-mode toolbar over LinkMirror foreground pages.
+- **Overwrite-Updated Theme Skill & Docs Baseline**: Replaced legacy cross-window blur and `softShadow` references across the theme skill, architecture rules, and feature docs.
+
+---
+
 ## v2.7.2 (2026-12-27)
 
 - **Pure In-Process `GraphicsLayer` Liquid Glass Engine (Zero Cross-Window Blur, Zero UI `PixelCopy`)**:

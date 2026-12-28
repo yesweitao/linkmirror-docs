@@ -3,15 +3,24 @@
   var DATA = {
     zh: {
       title: "版本更新记录",
-      latest: "最新 v2.7.2",
+      latest: "最新 v2.7.3",
       fullLabel: "查看完整更新日志 →",
       hint: "按 Esc 或点击遮罩关闭",
       closeLabel: "关闭",
       entries: [
         {
-          version: "v2.7.2",
+          version: "v2.7.3",
           date: "2026-12-27",
           latest: true,
+          items: [
+            "补齐原生浮层纯进程内 GraphicsLayer 液态玻璃适配：新增 InProcessBackdropBridge 与 NativeGlassBitmapView，覆盖布局分析悬浮球、半屏信息栏（「退出分析」胶囊）、最小化悬浮球与后台小窗非重叠顶部工具栏。",
+            "修复 LiquidSpecularRimDrawable 在底部直角半屏面板误绘圆角高光弧线问题（改用 Path.addRoundRect）。",
+            "覆盖式更新微晶主题技能与功能文档基线，彻底清理旧版跨窗模糊与阴影残留描述。",
+          ],
+        },
+        {
+          version: "v2.7.2",
+          date: "2026-12-27",
           items: [
             "全面迁移至纯进程内 GraphicsLayer + RenderEffect 液态玻璃引擎（零系统跨窗模糊、零 UI PixelCopy），覆盖底栏/侧轨、弹窗与嵌套弹窗、底部弹层、下拉菜单、选区浮条与连接/MCP 吸顶胶囊栏。",
             "修复画面旋转、抓包参数等二级菜单点不开、遮罩点击关闭失效与 Back 返回栈层级问题。",
@@ -151,15 +160,24 @@
     },
     en: {
       title: "Release Changelog",
-      latest: "Latest v2.7.2",
+      latest: "Latest v2.7.3",
       fullLabel: "View full changelog →",
       hint: "Press Esc or click backdrop to close",
       closeLabel: "Close",
       entries: [
         {
-          version: "v2.7.2",
+          version: "v2.7.3",
           date: "2026-12-27",
           latest: true,
+          items: [
+            "Completed pure in-process GraphicsLayer Liquid Glass coverage via InProcessBackdropBridge and NativeGlassBitmapView across the Layout Inspector orb, half-screen sheet (plus exit pill), minimized floating orb, and background floating window normal-mode top toolbar.",
+            "Fixed curved bottom-corner specular arcs on bottom-square half-screen sheets in LiquidSpecularRimDrawable via Path.addRoundRect.",
+            "Overwrite-updated the theme skill and feature baseline documentation, removing legacy cross-window blur and shadow wording.",
+          ],
+        },
+        {
+          version: "v2.7.2",
+          date: "2026-12-27",
           items: [
             "Migrated all Liquid Glass effects to a pure in-process GraphicsLayer + RenderEffect engine (zero OS cross-window blur, zero UI PixelCopy) across nav bars, dialogs/nested sheets, dropdowns, editor selection popup, and Connections/MCP sticky bars.",
             "Fixed nested popup/menu dismissal, rotation and eCapture menu interaction issues, and Back-stack priority above fullscreen modal screens.",
