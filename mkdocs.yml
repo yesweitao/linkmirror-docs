@@ -142,9 +142,11 @@ extra:
 
 extra_css:
   - assets/changelog-modal.css
+  - assets/home-landing.css
 
 extra_javascript:
   - assets/changelog-modal.js
+  - assets/home-landing.js
 
 nav:
   - 概览: index.md
