@@ -58,21 +58,11 @@ hide:
 <span class="lm-pulse-dot"></span>
 <span>Tailscale · Relay</span>
 </div>
-<div class="lm-phone" role="img" aria-label="LinkMirror main dashboard showing telemetry, Tailscale mesh and relay devices">
+<div class="lm-phone" role="img" aria-label="LinkMirror main dashboard showing telemetry and relay devices">
 <div class="lm-phone-screen">
-<div class="lm-phone-statusbar" aria-hidden="true">
-<span>09:41</span>
-<span class="lm-phone-camera"></span>
-<span class="lm-phone-icons">
-<svg viewBox="0 0 16 16" fill="currentColor"><rect x="1" y="10" width="2.4" height="4" rx="0.6"/><rect x="4.8" y="7.5" width="2.4" height="6.5" rx="0.6"/><rect x="8.6" y="4.8" width="2.4" height="9.2" rx="0.6"/><rect x="12.4" y="2" width="2.4" height="12" rx="0.6"/></svg>
-<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.8 6a9.5 9.5 0 0 1 12.4 0"/><path d="M4.2 8.7a6 6 0 0 1 7.6 0"/><path d="M6.6 11.4a2.4 2.4 0 0 1 2.8 0"/><circle cx="8" cy="13.2" r="0.9" fill="currentColor" stroke="none"/></svg>
-<svg viewBox="0 0 18 14" fill="none"><rect x="1" y="2.5" width="13.5" height="9" rx="2.2" stroke="currentColor" stroke-width="1.3"/><rect x="2.8" y="4.3" width="9.8" height="5.4" rx="1" fill="#34d399"/><path d="M16 5.2v3.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-</span>
-</div>
 <div class="lm-phone-viewport">
-<img class="lm-phone-img" src="../assets/showcase/hero-home.webp" alt="LinkMirror home dashboard (dark mode, sanitized demo data)" width="497" height="1004" loading="eager">
+<img class="lm-phone-img" src="../assets/showcase/hero-home.webp" alt="LinkMirror home dashboard (full dark mode screenshot)" width="608" height="1320" loading="eager">
 </div>
-<div class="lm-phone-gesture" aria-hidden="true"></div>
 </div>
 </div>
 <div class="lm-float-badge lm-float-badge--bottom" aria-hidden="true">
@@ -89,7 +79,7 @@ hide:
 <div class="lm-showcase-head">
 <span class="lm-section-kicker">Interactive Preview</span>
 <h2>Five Core Tabs at a Glance</h2>
-<p>Explore LinkMirror's dark Microcrystal interface with sanitized demo addresses.</p>
+<p>Explore LinkMirror's full dark Liquid Glass screenshots across all five core tabs.</p>
 </div>
 <div class="lm-showcase-grid">
 <div class="lm-tab-list" role="tablist" aria-label="Feature preview tabs">
@@ -162,23 +152,13 @@ hide:
 <div class="lm-showcase-preview">
 <div class="lm-phone lm-phone--showcase">
 <div class="lm-phone-screen">
-<div class="lm-phone-statusbar" aria-hidden="true">
-<span>09:41</span>
-<span class="lm-phone-camera"></span>
-<span class="lm-phone-icons">
-<svg viewBox="0 0 16 16" fill="currentColor"><rect x="1" y="10" width="2.4" height="4" rx="0.6"/><rect x="4.8" y="7.5" width="2.4" height="6.5" rx="0.6"/><rect x="8.6" y="4.8" width="2.4" height="9.2" rx="0.6"/><rect x="12.4" y="2" width="2.4" height="12" rx="0.6"/></svg>
-<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.8 6a9.5 9.5 0 0 1 12.4 0"/><path d="M4.2 8.7a6 6 0 0 1 7.6 0"/><path d="M6.6 11.4a2.4 2.4 0 0 1 2.8 0"/><circle cx="8" cy="13.2" r="0.9" fill="currentColor" stroke="none"/></svg>
-<svg viewBox="0 0 18 14" fill="none"><rect x="1" y="2.5" width="13.5" height="9" rx="2.2" stroke="currentColor" stroke-width="1.3"/><rect x="2.8" y="4.3" width="9.8" height="5.4" rx="1" fill="#34d399"/><path d="M16 5.2v3.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-</span>
-</div>
 <div class="lm-phone-viewport">
-<img class="lm-phone-slide is-active" src="../assets/showcase/tab-mirror.webp" alt="Live cross-network relay screen mirroring inside dark Liquid Glass UI" data-caption="Live relay mirroring · low-latency stream, recording, intercom &amp; nav keys" width="497" height="1004" loading="eager">
-<img class="lm-phone-slide" src="../assets/showcase/tab-network.webp" alt="Relay device list with sanitized demo codes" data-caption="Relay device hub · 10.248.0.0/16 mesh &amp; SOCKS5/HTTP proxy" width="497" height="1004" loading="lazy" aria-hidden="true">
-<img class="lm-phone-slide" src="../assets/showcase/tab-terminal.webp" alt="PTY terminal and dual-pane file bridge" data-caption="PTY terminal &amp; file bridge · shortcut bar &amp; /sdcard/Download" width="497" height="1004" loading="lazy" aria-hidden="true">
-<img class="lm-phone-slide" src="../assets/showcase/tab-mcp.webp" alt="Embedded MCP server panel with channels and masked token" data-caption="MCP server console · active channels &amp; masked token (:8765)" width="497" height="1004" loading="lazy" aria-hidden="true">
-<img class="lm-phone-slide" src="../assets/showcase/tab-toolbox.webp" alt="Settings and toolbox screen with Liquid Glass slider and eBPF capture" data-caption="Settings &amp; toolbox · Liquid Glass, port 5555, layout inspector &amp; eBPF" width="497" height="1004" loading="lazy" aria-hidden="true">
+<img class="lm-phone-slide is-active" src="../assets/showcase/tab-mirror.webp" alt="Live cross-network relay screen mirroring of OnePlus PHB110" data-caption="Live relay mirroring · PHB110 stream, recording, intercom &amp; nav keys" width="608" height="1320" loading="eager">
+<img class="lm-phone-slide" src="../assets/showcase/tab-network.webp" alt="Relay device list and exit gateway" data-caption="Relay device hub · 10.248.0.0/16 mesh, exit node &amp; 10809 proxy" width="608" height="1320" loading="lazy" aria-hidden="true">
+<img class="lm-phone-slide" src="../assets/showcase/tab-terminal.webp" alt="PTY terminal and app manager drawer" data-caption="PTY terminal &amp; drawer · local ADB shell, shortcut bar &amp; app manager" width="608" height="1320" loading="lazy" aria-hidden="true">
+<img class="lm-phone-slide" src="../assets/showcase/tab-mcp.webp" alt="Embedded MCP server panel with channels and Web Console" data-caption="MCP server console · channels, Bearer token &amp; Web Console (:8765 / :8766)" width="608" height="1320" loading="lazy" aria-hidden="true">
+<img class="lm-phone-slide" src="../assets/showcase/tab-toolbox.webp" alt="Settings and toolbox screen with Liquid Glass slider and eBPF capture" data-caption="Settings &amp; toolbox · Liquid Glass, port 5555, layout inspector &amp; eBPF" width="608" height="1320" loading="lazy" aria-hidden="true">
 </div>
-<div class="lm-phone-gesture" aria-hidden="true"></div>
 </div>
 </div>
 <div class="lm-preview-controls">
@@ -196,7 +176,7 @@ hide:
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
 </button>
 </div>
-<p class="lm-preview-caption">Live relay mirroring · low-latency stream, recording, intercom &amp; nav keys</p>
+<p class="lm-preview-caption">Live relay mirroring · PHB110 stream, recording, intercom &amp; nav keys</p>
 </div>
 </div>
 </section>

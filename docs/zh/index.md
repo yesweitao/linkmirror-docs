@@ -58,21 +58,11 @@ hide:
 <span class="lm-pulse-dot"></span>
 <span>Tailscale · Relay</span>
 </div>
-<div class="lm-phone" role="img" aria-label="LinkMirror 主界面：实时仪表、Tailscale 专网与中继设备列表">
+<div class="lm-phone" role="img" aria-label="LinkMirror 主界面：实时仪表、Relay 连接与设备列表">
 <div class="lm-phone-screen">
-<div class="lm-phone-statusbar" aria-hidden="true">
-<span>09:41</span>
-<span class="lm-phone-camera"></span>
-<span class="lm-phone-icons">
-<svg viewBox="0 0 16 16" fill="currentColor"><rect x="1" y="10" width="2.4" height="4" rx="0.6"/><rect x="4.8" y="7.5" width="2.4" height="6.5" rx="0.6"/><rect x="8.6" y="4.8" width="2.4" height="9.2" rx="0.6"/><rect x="12.4" y="2" width="2.4" height="12" rx="0.6"/></svg>
-<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.8 6a9.5 9.5 0 0 1 12.4 0"/><path d="M4.2 8.7a6 6 0 0 1 7.6 0"/><path d="M6.6 11.4a2.4 2.4 0 0 1 2.8 0"/><circle cx="8" cy="13.2" r="0.9" fill="currentColor" stroke="none"/></svg>
-<svg viewBox="0 0 18 14" fill="none"><rect x="1" y="2.5" width="13.5" height="9" rx="2.2" stroke="currentColor" stroke-width="1.3"/><rect x="2.8" y="4.3" width="9.8" height="5.4" rx="1" fill="#34d399"/><path d="M16 5.2v3.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-</span>
-</div>
 <div class="lm-phone-viewport">
-<img class="lm-phone-img" src="assets/showcase/hero-home.webp" alt="LinkMirror 连接管理主界面（深色模式脱敏示例）" width="497" height="1004" loading="eager">
+<img class="lm-phone-img" src="assets/showcase/hero-home.webp" alt="LinkMirror 连接管理主界面（深色模式完整截图）" width="608" height="1320" loading="eager">
 </div>
-<div class="lm-phone-gesture" aria-hidden="true"></div>
 </div>
 </div>
 <div class="lm-float-badge lm-float-badge--bottom" aria-hidden="true">
@@ -89,7 +79,7 @@ hide:
 <div class="lm-showcase-head">
 <span class="lm-section-kicker">Interactive Preview</span>
 <h2>五页核心界面，一眼看懂全链路能力</h2>
-<p>点击左侧功能标签，实时预览 LinkMirror 深色微晶界面与核心操作流程（已裁剪状态栏并替换为示例地址）。</p>
+<p>点击左侧功能标签，实时预览 LinkMirror 深色液态玻璃完整实机界面与核心操作流程。</p>
 </div>
 <div class="lm-showcase-grid">
 <div class="lm-tab-list" role="tablist" aria-label="核心功能预览">
@@ -162,23 +152,13 @@ hide:
 <div class="lm-showcase-preview">
 <div class="lm-phone lm-phone--showcase">
 <div class="lm-phone-screen">
-<div class="lm-phone-statusbar" aria-hidden="true">
-<span>09:41</span>
-<span class="lm-phone-camera"></span>
-<span class="lm-phone-icons">
-<svg viewBox="0 0 16 16" fill="currentColor"><rect x="1" y="10" width="2.4" height="4" rx="0.6"/><rect x="4.8" y="7.5" width="2.4" height="6.5" rx="0.6"/><rect x="8.6" y="4.8" width="2.4" height="9.2" rx="0.6"/><rect x="12.4" y="2" width="2.4" height="12" rx="0.6"/></svg>
-<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.8 6a9.5 9.5 0 0 1 12.4 0"/><path d="M4.2 8.7a6 6 0 0 1 7.6 0"/><path d="M6.6 11.4a2.4 2.4 0 0 1 2.8 0"/><circle cx="8" cy="13.2" r="0.9" fill="currentColor" stroke="none"/></svg>
-<svg viewBox="0 0 18 14" fill="none"><rect x="1" y="2.5" width="13.5" height="9" rx="2.2" stroke="currentColor" stroke-width="1.3"/><rect x="2.8" y="4.3" width="9.8" height="5.4" rx="1" fill="#34d399"/><path d="M16 5.2v3.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-</span>
-</div>
 <div class="lm-phone-viewport">
-<img class="lm-phone-slide is-active" src="assets/showcase/tab-mirror.webp" alt="实时中继投屏画面：深色液态玻璃控制栏与远程 Android 屏幕" data-caption="实时跨公网中继投屏 · 低延迟画面镜像、录屏、对讲与导航控制" width="497" height="1004" loading="eager">
-<img class="lm-phone-slide" src="assets/showcase/tab-network.webp" alt="中继服务设备列表（示例设备码已脱敏）" data-caption="中继与跨公网设备面板 · 10.248.0.0/16 虚拟网与 SOCKS5/HTTP 代理" width="497" height="1004" loading="lazy" aria-hidden="true">
-<img class="lm-phone-slide" src="assets/showcase/tab-terminal.webp" alt="PTY 终端与双栏文件桥界面" data-caption="PTY 终端与双栏文件桥 · 扩展键栏与 /sdcard/Download 直传" width="497" height="1004" loading="lazy" aria-hidden="true">
-<img class="lm-phone-slide" src="assets/showcase/tab-mcp.webp" alt="内置 MCP 服务器：运行状态与四大接入渠道地址" data-caption="MCP 服务器控制台 · 运行状态、接入渠道与脱敏令牌（:8765）" width="497" height="1004" loading="lazy" aria-hidden="true">
-<img class="lm-phone-slide" src="assets/showcase/tab-toolbox.webp" alt="软件设置与底层工具箱：液态玻璃滑块、常驻端口、布局分析、eBPF 抓包与备份" data-caption="系统设置与工具箱 · 液态玻璃、常驻端口 5555、布局分析与 eBPF 抓包" width="497" height="1004" loading="lazy" aria-hidden="true">
+<img class="lm-phone-slide is-active" src="assets/showcase/tab-mirror.webp" alt="实时中继投屏画面：深色液态玻璃控制栏与远程 OnePlus PHB110 屏幕" data-caption="实时跨公网中继投屏 · 低延迟镜像 PHB110 画面、录屏、对讲与导航" width="608" height="1320" loading="eager">
+<img class="lm-phone-slide" src="assets/showcase/tab-network.webp" alt="中继服务设备列表与出口网关" data-caption="中继与跨公网设备面板 · 10.248.0.0/16 虚拟网、出口网关与 10809 代理" width="608" height="1320" loading="lazy" aria-hidden="true">
+<img class="lm-phone-slide" src="assets/showcase/tab-terminal.webp" alt="PTY 终端与应用管理界面" data-caption="PTY 终端与工具抽屉 · 本机 ADB 终端、扩展键栏与系统应用管理" width="608" height="1320" loading="lazy" aria-hidden="true">
+<img class="lm-phone-slide" src="assets/showcase/tab-mcp.webp" alt="内置 MCP 服务器：运行状态、渠道地址与 Web 控制台旁路" data-caption="MCP 服务器控制台 · 运行状态、接入渠道与 Web 控制台（:8765 / :8766）" width="608" height="1320" loading="lazy" aria-hidden="true">
+<img class="lm-phone-slide" src="assets/showcase/tab-toolbox.webp" alt="软件设置与底层工具箱：液态玻璃、常驻端口、布局分析、eBPF 抓包与更新" data-caption="系统设置与工具箱 · 液态玻璃、常驻端口 5555、布局分析与 eBPF 抓包" width="608" height="1320" loading="lazy" aria-hidden="true">
 </div>
-<div class="lm-phone-gesture" aria-hidden="true"></div>
 </div>
 </div>
 <div class="lm-preview-controls">
@@ -196,7 +176,7 @@ hide:
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
 </button>
 </div>
-<p class="lm-preview-caption">实时跨公网中继投屏 · 低延迟画面镜像、录屏、对讲与导航控制</p>
+<p class="lm-preview-caption">实时跨公网中继投屏 · 低延迟镜像 PHB110 画面、录屏、对讲与导航</p>
 </div>
 </div>
 </section>
