@@ -38,8 +38,8 @@
 
 ---
 
-## 配套工具下载：Trime Gboard Pro 定制包（v2.1.1）
+## 配套工具下载：Trime Gboard Pro 定制包（v2.2.0）
 
-针对一加 13T 定制的同文输入法（雾凇拼音 + `Noto Sans SC Bold` 1:1 Gboard 粗体与几何 `46.7..47.4dp` 行高 / `11.6dp` 行距 / 顶栏 7 键等距 `button_spacing: 11` / `ic@check` / `#E5E2FF` + 9 列高密表情卡片 `3.45` 行 + 1:1 `t.png` 内嵌中文拼音直译 `TrimeVoiceIme v1.8.2` 免无障碍直写微信/QQ + 离线语音实时边说边译 & 系统双语字幕 + 交叉方向键「选择」+ 长按空格语音开关）：
+针对一加 13T 定制的同文输入法（雾凇拼音 + `Noto Sans SC Bold` 1:1 Gboard 粗体与几何 / 顶栏 7 键等距 + 9 列高密表情卡片 + 1:1 `t.png` 内嵌中文拼音直译 + `TrimeVoiceIme v1.8.3` 模型下载/更新/本地导入/SHA-256 校验（保持零联网权限）+ 系统双语字幕保存原文和译文到本地 & 自动换行不截断 + 交叉方向键「选择」+ 长按空格语音开关）：
 
-- <a href="../../downloads/Trime-Gboard-Pro-v2.1.1-OP13T-User.zip?rev=a3c68a9">下载用户安装版（42.7 MiB）</a> · [查看完整使用文档与校验值](../features/trime-gboard-pro.md)
+- <a href="../../downloads/Trime-Gboard-Pro-v2.2.0-OP13T-User.zip?rev=45c3f83">下载用户安装版（43.7 MiB）</a> · [查看完整使用文档与校验值](../features/trime-gboard-pro.md)

@@ -15,6 +15,6 @@ description: LinkMirror is an Android ADB remote assistant, SSH terminal manager
 ## Quick Links
 
 - **Latest Android APK (`v2.7.6`, `arm64-v8a`, updated `2026-12-28`)**: <a href="../downloads/lm-2.7.6-arm64-v8a.apk?rev=e6e5a16">Download lm-2.7.6-arm64-v8a.apk</a> · <a href="../downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">ViewHook LSPosed Module v1.2.1</a> · <a href="changelog/" data-lm-changelog="1">Changelog</a>
-- **Companion Bundle · Trime Gboard Pro (`v2.1.1`, OnePlus 13T / `arm64-v8a`)**: <a href="../downloads/Trime-Gboard-Pro-v2.1.1-OP13T-User.zip?rev=a3c68a9">User ZIP (42.7 MiB)</a> · <a href="../features/trime-gboard-pro/">User Guide (ZH)</a>
+- **Companion Bundle · Trime Gboard Pro (`v2.2.0`, OnePlus 13T / `arm64-v8a`)**: <a href="../downloads/Trime-Gboard-Pro-v2.2.0-OP13T-User.zip?rev=45c3f83">User ZIP (43.7 MiB)</a> · <a href="../features/trime-gboard-pro/">User Guide (ZH)</a>
 - **Highlights**: Universal multi-mode screen unlock (pre-recorded gestures with 4-tier speed & corner-preserving simplification, per-device pattern calibration & lockout guard, encrypted PIN/password unlock, ColorOS A14/A17 & relay batch replay fixes), plus clickable terminal URLs/paths (browser & file-bridge jump) and alt-screen copy/link fixes.
 - **Contact & Feedback**: `weitaosall@gmail.com`
