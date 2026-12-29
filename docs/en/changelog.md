@@ -4,6 +4,20 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 
 ---
 
+## v2.7.6 (2026-12-28)
+
+- **Universal Multi-Mode Screen Unlock (Pre-Recorded Gestures, 4-Tier Speed, Calibration & PIN/Password)**:
+  - Added **pre-recorded unlock gestures** (`UnlockGesture.kt` / `GestureRecordDialog`) via `getevent -t` streaming capture with multi-stroke gap handling and `SecretStore` (`AES-256-GCM`) encrypted persistence (never logs coordinates; cleared on device deletion).
+  - Added **4-tier unlock speed** (`0.75x` / `1.0x` / `1.6x` default / `2.5x`) with angle-based corner-preserving simplification; relay links (`RELAY:`) replay via single-shell batched `input motionevent`.
+  - Fixed **ColorOS / Android 14** `mAodShowing=true` detection and central swipe-up bouncer wakeup, plus **Android 17** top-level `isKeyguardShowing` parsing.
+  - Unified `PatternLockGeometry` across overlay and injection with per-device calibration cache (`uia_dump` auto-calibration + reset), closed-loop verification, and 2-failure lockout guard; added encrypted **PIN/password unlock** (`CredentialUnlockDialog`, `KEYCODE_0..9` for numeric PINs) with unified gesture → pattern → credential priority across remote mirror and floating window.
+- **Terminal Smart Links, File Path Jumping & Alt-Screen Selection Fix**:
+  - Made `http://` / `https://` and `OSC 8` hyperlinks clickable (trimming adjacent CJK boundaries), opening the system browser after confirmation.
+  - Made absolute and `~/`, `./`, `../` paths (including wrapped lines) clickable, routing to the local/remote dual-pane file bridge via `locatePath()` with auto-scroll highlighting (plus a selection-menu action).
+  - Unified main/alt-screen scroll offset and history calculations with locked selection reads and clean reset on alt-screen toggle, fixing copy and link-click failures in TUIs such as CLI relogin prompts.
+
+---
+
 ## v2.7.5 (2026-12-28)
 
 - **Hardened `GraphicsLayer` Blur Fallbacks on Virtual Displays & Low Glass Tint**:

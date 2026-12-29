@@ -11,7 +11,7 @@ description: LinkMirror 是 Android ADB 远程助手、SSH 终端管理器与 AI
 
 ## 立即下载
 
-- **Android 客户端（`v2.7.5` / `arm64-v8a`，更新日期：`2026-12-28`）**：<a class="md-button md-button--primary" href="downloads/lm-2.7.5-arm64-v8a.apk?rev=2e91ed1">下载 lm-2.7.5-arm64-v8a.apk</a> <a class="md-button" href="downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">下载 ViewHook LSPosed 模块 v1.2.1</a> <a class="md-button" href="changelog/" data-lm-changelog="1">版本更新记录</a>
+- **Android 客户端（`v2.7.6` / `arm64-v8a`，更新日期：`2026-12-28`）**：<a class="md-button md-button--primary" href="downloads/lm-2.7.6-arm64-v8a.apk?rev=e6e5a16">下载 lm-2.7.6-arm64-v8a.apk</a> <a class="md-button" href="downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">下载 ViewHook LSPosed 模块 v1.2.1</a> <a class="md-button" href="changelog/" data-lm-changelog="1">版本更新记录</a>
 - **中继服务端二进制（`v2.3.0`）**：<a href="downloads/linkmirror-relay-linux-amd64">linux-amd64</a> · <a href="downloads/linkmirror-relay-linux-arm64">linux-arm64</a>
 - **配套输入法套件 · Trime Gboard Pro（`v2.1.1`，一加 13T / `arm64-v8a`）**：<a href="downloads/Trime-Gboard-Pro-v2.1.1-OP13T-User.zip?rev=a3c68a9">下载用户版（42.7 MiB）</a> · <a href="features/trime-gboard-pro/">用户使用文档</a>
 
@@ -25,7 +25,7 @@ description: LinkMirror 是 Android ADB 远程助手、SSH 终端管理器与 AI
 
     ---
 
-    下载最新安装包 `v2.7.5`（2026-12-28），了解主控端与被控端角色分工、权限配置与五页导航。
+    下载最新安装包 `v2.7.6`（2026-12-28），了解主控端与被控端角色分工、权限配置与五页导航。
 
     [:octicons-arrow-right-24: 前往快速开始](getting-started/index.md)
 
@@ -105,4 +105,4 @@ flowchart LR
 ```
 
 !!! tip "最新版本下载"
-    当前最新生产版本为 **LinkMirror v2.7.5（`arm64-v8a`，更新于 `2026-12-28`）**，可直接从文档站下载 APK：[前往下载与安装](getting-started/install.md) · [查看版本更新记录](changelog.md){ data-lm-changelog="1" }。本次更新加固虚拟屏切换与低 `glassTint` 设置下底栏、侧轨与悬浮提示条的纯进程内 `GraphicsLayer` 模糊兜底（`hasRecordedFrame` 闸门、`drawCanvasBase = true`、`originTick` 位移重绘、`RuntimeShader` 异常回退与 `20dp` 基准模糊），防止透明穿底露出锐利正文。
+    当前最新生产版本为 **LinkMirror v2.7.6（`arm64-v8a`，更新于 `2026-12-28`）**，可直接从文档站下载 APK：[前往下载与安装](getting-started/install.md) · [查看版本更新记录](changelog.md){ data-lm-changelog="1" }。本次更新上线全机型通用屏幕解锁（预录制手势 + 四档速度调速、九宫格设备级校准与加密 PIN/密码解锁，兼容 ColorOS A14 / Android 17 与中继批处理回放），并增强终端链接/路径点击跳转与备用屏选区复制。

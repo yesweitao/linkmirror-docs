@@ -3,15 +3,24 @@
   var DATA = {
     zh: {
       title: "版本更新记录",
-      latest: "最新 v2.7.5",
+      latest: "最新 v2.7.6",
       fullLabel: "查看完整更新日志 →",
       hint: "按 Esc 或点击遮罩关闭",
       closeLabel: "关闭",
       entries: [
         {
-          version: "v2.7.5",
+          version: "v2.7.6",
           date: "2026-12-28",
           latest: true,
+          items: [
+            "新增预录制解锁手势（getevent -t 流式采集、多笔画支持、SecretStore 加密存储）与四档解锁速度（0.75x / 1.0x / 1.6x 默认 / 2.5x，保留拐点共线抽稀）；中继链路走单条 input motionevent 批处理回放，适配 ColorOS A14 AOD/上滑唤醒与 Android 17 isKeyguardShowing 检测。",
+            "九宫格图案解锁新增设备级自动校准缓存、闭环校验与连续失败 2 次熔断保护；新增加密 PIN/密码一键解锁（数字 PIN 走 KEYCODE_0..9），统一「手势 → 图案 → 密码」优先级。",
+            "终端支持点击 http/https、OSC 8 链接跳转浏览器（自动裁除紧邻中文）与点击绝对/~/./../ 路径确认后定位到双栏文件桥高亮；修复备用屏（如 CLI 注销重登录 TUI）无法选区复制与跳转的问题。",
+          ],
+        },
+        {
+          version: "v2.7.5",
+          date: "2026-12-28",
           items: [
             "底栏、侧轨与悬浮提示条仅在 backdrop.hasRecordedFrame 就绪后启用通透填充，未就绪时回退高密雾面/实色底，并开启 drawCanvasBase 杜绝虚拟屏切换露出锐利正文。",
             "CrystalGraphicsBackdropSlice 新增 originTick 位移重绘触发；buildLiquidGlassBackdropEffect 对 AGSL RuntimeShader 加 runCatching 回退纯 RenderEffect 模糊。",
@@ -178,15 +187,24 @@
     },
     en: {
       title: "Release Changelog",
-      latest: "Latest v2.7.5",
+      latest: "Latest v2.7.6",
       fullLabel: "View full changelog →",
       hint: "Press Esc or click backdrop to close",
       closeLabel: "Close",
       entries: [
         {
-          version: "v2.7.5",
+          version: "v2.7.6",
           date: "2026-12-28",
           latest: true,
+          items: [
+            "Added pre-recorded unlock gestures (getevent -t streaming capture, multi-stroke support, SecretStore AES-256-GCM storage) with 4-tier speed (0.75x / 1.0x / 1.6x default / 2.5x) and corner-preserving simplification; relay links replay via batched input motionevent with ColorOS A14 AOD/swipe-bouncer and Android 17 isKeyguardShowing fixes.",
+            "Added per-device pattern calibration caching, closed-loop verification, and 2-failure lockout guard; added encrypted PIN/password unlock (KEYCODE_0..9 for numeric PINs) with unified gesture → pattern → credential priority.",
+            "Made http/https and OSC 8 URLs (trimming adjacent CJK) and absolute/~/./../ wrapped file paths clickable with confirmation dialogs to browser or dual-pane file bridge highlight; fixed alt-screen text selection/copy and link clicks (e.g. CLI relogin TUIs).",
+          ],
+        },
+        {
+          version: "v2.7.5",
+          date: "2026-12-28",
           items: [
             "Gated translucent fills in nav bars/rail/snackbar on backdrop.hasRecordedFrame and enabled drawCanvasBase = true so sharp text cannot bleed through during virtual display transitions.",
             "Added originTick redraw tracking in CrystalGraphicsBackdropSlice and wrapped AGSL RuntimeShader creation in runCatching with pure RenderEffect blur fallback.",
