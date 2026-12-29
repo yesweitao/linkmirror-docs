@@ -3,15 +3,24 @@
   var DATA = {
     zh: {
       title: "版本更新记录",
-      latest: "最新 v2.7.6",
+      latest: "最新 v2.7.7",
       fullLabel: "查看完整更新日志 →",
       hint: "按 Esc 或点击遮罩关闭",
       closeLabel: "关闭",
       entries: [
         {
+          version: "v2.7.7",
+          date: "2026-12-29",
+          latest: true,
+          items: [
+            "默认回归零拷贝 SurfaceView，弹层/菜单/检查器打开期间原地热切预热 TextureView 保留 GraphicsLayer 液态玻璃模糊；移除远程页底栏实底污染；修复全页面切后台返前台黑屏。",
+            "虚拟屏跳过空 cmd=12 热重建根治静态应用（如「系统设置」）零帧黑屏，补齐 cmd=11/13 暂存队列、静态应用强制 IDR 与防自身包套娃。",
+            "后台小窗支持全页面切后台触发（防通知栏误触）并秒出画面，修复「...」菜单二次点击不收起，顶部药丸改轻透磨砂质感；统一主/危险按钮、开关、拾取按钮及音频/解锁条玻璃底色；精简空状态与连接页四按钮栏；中继设置改为显式手动保存并限制占位提示单行省略。",
+          ],
+        },
+        {
           version: "v2.7.6",
           date: "2026-12-28",
-          latest: true,
           items: [
             "新增预录制解锁手势（getevent -t 流式采集、多笔画支持、SecretStore 加密存储）与四档解锁速度（0.75x / 1.0x / 1.6x 默认 / 2.5x，保留拐点共线抽稀）；中继链路走单条 input motionevent 批处理回放，适配 ColorOS A14 AOD/上滑唤醒与 Android 17 isKeyguardShowing 检测。",
             "九宫格图案解锁新增设备级自动校准缓存、闭环校验与连续失败 2 次熔断保护；新增加密 PIN/密码一键解锁（数字 PIN 走 KEYCODE_0..9），统一「手势 → 图案 → 密码」优先级。",
@@ -187,15 +196,24 @@
     },
     en: {
       title: "Release Changelog",
-      latest: "Latest v2.7.6",
+      latest: "Latest v2.7.7",
       fullLabel: "View full changelog →",
       hint: "Press Esc or click backdrop to close",
       closeLabel: "Close",
       entries: [
         {
+          version: "v2.7.7",
+          date: "2026-12-29",
+          latest: true,
+          items: [
+            "Defaulted to zero-copy SurfaceView with in-place hot-swap to pre-warmed TextureView while overlays open to keep GraphicsLayer liquid glass blur; fixed remote nav bar transparency and multi-tab background return black screens.",
+            "Skipped no-op cmd=12 rebuilds causing permanent 0-frame stalls on static virtual display apps like Settings, queued pre-LMVD cmd=11/13 ops, forced IDR on static VD launch, and blocked self-nesting.",
+            "Enabled auto-floating from all tabs with notification shade guards and instant keyframe replay, fixed second-tap close on the overflow menu, softened pill fallback glass, unified glass buttons/switches/strips, simplified empty state & 4-button ADB bar, added single-line Relay URL placeholder ellipsis, and switched Relay settings to manual Discard/Save.",
+          ],
+        },
+        {
           version: "v2.7.6",
           date: "2026-12-28",
-          latest: true,
           items: [
             "Added pre-recorded unlock gestures (getevent -t streaming capture, multi-stroke support, SecretStore AES-256-GCM storage) with 4-tier speed (0.75x / 1.0x / 1.6x default / 2.5x) and corner-preserving simplification; relay links replay via batched input motionevent with ColorOS A14 AOD/swipe-bouncer and Android 17 isKeyguardShowing fixes.",
             "Added per-device pattern calibration caching, closed-loop verification, and 2-failure lockout guard; added encrypted PIN/password unlock (KEYCODE_0..9 for numeric PINs) with unified gesture → pattern → credential priority.",

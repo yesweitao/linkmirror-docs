@@ -1,11 +1,11 @@
 {
-  "version": "2.7.6",
-  "versionCode": 279,
-  "releaseDate": "2026-12-28",
-  "apkFile": "lm-2.7.6-arm64-v8a.apk",
-  "apkUrl": "https://020892.xyz/downloads/lm-2.7.6-arm64-v8a.apk?rev=e6e5a16",
-  "sizeBytes": 16379188,
-  "sha256": "e6e5a1604d007062f146405619165ffc4380899e0b03ec581e052fc1a02f5f4d",
-  "changelog": "1）多方案通用屏幕解锁（手势预录制 / 四档速度 / 九宫格自动校准 / PIN 与密码）：新增 getevent -t 流式手势预录制与 SecretStore AES-256-GCM 加密存储（支持多笔画与 0.75x/1.0x/1.6x/2.5x 四档速度及保拐点抽稀），跨公网中继自动走单条 input motionevent 批处理回放，适配 ColorOS A14 AOD 判定与上滑唤醒密码盘及 Android 17 isKeyguardShowing；图案解锁支持每设备自动校准缓存、闭环校验与连续失败 2 次熔断；新增加密 PIN/密码一键解锁（纯数字走 KEYCODE_0..9）。2）终端交互增强与备用屏修复：支持轻点 http/https 与 OSC 8 链接跳转浏览器（自动裁除紧邻中文边界），轻点绝对/~/./../ 路径与折行输出经确认后定位到双栏文件桥并自动滚动高亮；修复备用屏（如 CLI 注销重登录 TUI）无法选区复制与跳转的问题。",
-  "changelogEn": "1) Universal multi-mode screen unlock (pre-recorded gestures, 4-tier speed, per-device pattern calibration & PIN/password): added getevent -t gesture recording stored encrypted via SecretStore (AES-256-GCM) with multi-stroke support, 0.75x/1.0x/1.6x/2.5x speed selector, and corner-preserving simplification; relay links replay via single-shell batched input motionevent with ColorOS A14 AOD/swipe-bouncer and Android 17 isKeyguardShowing fixes; pattern unlock gains per-device calibration cache, closed-loop verification, and 2-failure lockout guard; added encrypted PIN/password unlock (KEYCODE_0..9 for digits). 2) Terminal links, path navigation & alt-screen fix: clickable http/https & OSC 8 URLs (trimming adjacent CJK) open the browser after confirmation; clickable absolute/~/./../ and wrapped paths jump to the dual-pane file bridge with auto-scroll highlight; fixed alt-screen text selection/copy and link clicks (e.g. CLI relogin TUIs)."
+  "version": "2.7.7",
+  "versionCode": 280,
+  "releaseDate": "2026-12-29",
+  "apkFile": "lm-2.7.7-arm64-v8a.apk",
+  "apkUrl": "https://020892.xyz/downloads/lm-2.7.7-arm64-v8a.apk?rev=b3e3385",
+  "sizeBytes": 16399668,
+  "sha256": "b3e3385bda9078370435c54df4f184c2b5854a57178ac8bd07b594e395c7a887",
+  "changelog": "1）远程渲染与多场景稳定性修复：默认使用零拷贝 SurfaceView 并在弹窗/底部弹层/菜单/布局检查器打开期间原地热切预热 TextureView，兼顾极致流畅与纯进程内 GraphicsLayer 液态玻璃模糊；移除远程页底部导航栏实底污染；修复跨页面切后台返前台黑屏（防备用 TextureView 污染槽位 + 回放缓存 SPS/PPS/IDR 秒填首帧）。2）虚拟屏关键缺陷修复：跳过无变化的 cmd=12 空热重建（根治静态应用如「系统设置」永久零帧黑屏），补齐 cmd=11/cmd=13 未就绪暂存队列与关键帧强制注入，防止回切虚拟屏自套娃本机应用。3）后台小窗与静谧微晶 UI 打磨：支持全页面切后台触发小窗（防通知栏与上层遮挡误触）并在非远程页秒出画面；修复顶部「...」菜单二次点击不收起；顶部药丸改为轻透磨砂质感；统一主/危险按钮、开关轨道、布局拾取按钮及音频/解锁控制条玻璃底色；精简远程待机空状态与连接页四按钮栏；中继服务参数改为显式手动保存并限制占位提示单行省略。",
+  "changelogEn": "1) Remote rendering & multi-tab stability: defaulted to zero-copy SurfaceView with in-place hot-swap to a pre-warmed TextureView while overlays/sheets/menus/inspector are open, preserving crisp GraphicsLayer liquid glass blur; removed solid-background pollution on the remote tab nav bar; fixed black screen when returning from background on any tab via standby TextureView isolation and cached SPS/PPS/IDR keyframe replay. 2) Virtual display fixes: skipped no-op cmd=12 encoder rebuilds that permanently stalled static apps like Settings at 0 frames, queued cmd=11/cmd=13 commands arriving before LMVD readiness, forced IDR injection on static VD activation, and prevented LinkMirror self-nesting on VD switch-back. 3) Background floating window & Calm Microcrystal polish: enabled auto-floating from all tabs with stricter true-background guards against notification shade triggers, instant video restore via cached keyframe replay, fixed second-tap close on the overflow menu, translucent frosted capsule fallback, cohesive translucent glass primary/danger buttons, switches, picker button, audio/unlock strips, cleaner standby empty state, symmetric 4-button ADB bar, single-line ellipsized Relay URL placeholder, and explicit manual Save/Discard for Relay settings."
 }

@@ -4,6 +4,24 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 
 ---
 
+## v2.7.7 (2026-12-29)
+
+- **Default `SurfaceView` with On-Demand `TextureView` Hot-Swap & Multi-Tab Black-Screen Fix**:
+  - Restored zero-copy `SurfaceView` as the default render engine while transparently hot-swapping in place to a pre-warmed `TextureView` (`DualMainCanvasHost` + `swapRenderSurfaceInPlace`) whenever dialogs, sheets, menus, or the layout inspector open—keeping full in-process `GraphicsLayer` liquid glass blur.
+  - Removed stale solid-background gating on the remote tab's bottom nav bar and side rail so navigation bars stay translucent across all tabs.
+  - Fixed black screens returning from background on any tab (`STATUS`, `TERMINAL`, `MCP`, `SETTINGS`, `MIRROR`) by isolating the standby `TextureView`, preserving `SurfaceView` visibility during tab transitions, replaying cached `SPS/PPS/IDR` in `setSurface()`, and adding a `650ms` keyframe retry.
+- **Virtual Display Reliability Fixes (`ScreenServer` + `ScrcpyManager`)**:
+  - Skipped no-op `cmd=12` encoder rebuilds (emitting `LMRB#<gen>`, repaint, and forced IDR), fixing permanent 0-frame stalls on static apps such as Settings.
+  - Queued `cmd=11` / `cmd=13` commands arriving before `LMVD` readiness and drained them post-handshake; added `injectSyncFrameForce()` for static VD activation; logged `isSecondaryDisplaySupported()` and EGL retarget errors explicitly.
+  - Cleared residual VD fields on source switch, prevented `com.linkmirror.app` self-nesting on VD switch-back, and bumped `fetchVirtualDisplayApps()` timeout to `12s` with retry.
+- **Background Floating Window & Calm Microcrystal UI Polish**:
+  - Enabled auto-floating from **all 5 tabs** (removed the mirror-only gate) while adding `!hasWindowFocus()` and `isDeviceLocked` guards so notification shades do not false-trigger; added cached keyframe replay and repaint inside `bindFloatingMirrorSurface()` for instant video from non-mirror tabs.
+  - Fixed second-tap closing on the floating window `...` overflow menu (and other anchored popups) caused by `ACTION_OUTSIDE` clearing `activePopupTag` before `onClick`; switched the non-blur top capsule pill fallback to translucent frosted tint (`0.76→0.68` light / `0.72→0.80` dark).
+  - Unified `PRIMARY`, `DANGER`, `ModernMiniSwitch`, and active `CrystalMiniActionButton` tokens to cohesive translucent microcrystal glass, plus `cardGlassFillBrush` strips for audio-file and unlock bars (leaving the bottom nav bar pill original).
+  - Simplified the remote standby empty state to icon + Start Mirror button, removed the `"ADB Devices"` title/count bubble in favor of 4 symmetric pills, enforced single-line ellipsis on `CrystalTextField` placeholders with shorter Relay URL/Key hints, and converted Relay settings to explicit manual **Discard / Save** (`RelayConfigDraft`).
+
+---
+
 ## v2.7.6 (2026-12-28)
 
 - **Universal Multi-Mode Screen Unlock (Pre-Recorded Gestures, 4-Tier Speed, Calibration & PIN/Password)**:

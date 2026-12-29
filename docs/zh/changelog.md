@@ -4,6 +4,25 @@
 
 ---
 
+## v2.7.7（2026-12-29）
+
+- **远程渲染默认 `SurfaceView` + 弹层热切 `TextureView` 与多场景返前台黑屏根治**：
+  - 默认渲染引擎回归零拷贝 `SurfaceView`；打开弹窗、底部弹层、下拉菜单或布局检查器期间原地热切预热 `TextureView`（`DualMainCanvasHost` + `swapRenderSurfaceInPlace`），兼顾闲置高性能与全站纯进程内 `GraphicsLayer` 液态玻璃模糊效果。
+  - 移除远程页面底部导航栏与侧轨不必要的实底拦截，切至远程页仍保持通透液态玻璃。
+  - 修复任意页面（连接/终端/MCP/设置/远程）切后台返前台黑屏问题：隔离备用 `TextureView` 防止污染 `MainTextureHolder`，切换/滑屏期间保活 `SurfaceView`，并在 `setSurface()` 中回放缓存 `SPS/PPS/IDR` 秒填首帧及补发 `650ms` 兜底重试。
+- **独立虚拟屏关键缺陷修复（`ScreenServer` + `ScrcpyManager`）**：
+  - 跳过无参数变化的 `cmd=12` 空热重建（回发 `LMRB#<gen>` + 触发重绘与强制 IDR），彻底根治静态低帧率应用（如「系统设置」）在独立虚拟屏上永久 `累计帧=0` 黑屏问题。
+  - 新增 `cmd=11` / `cmd=13` 未就绪暂存队列并在 `LMVD` 握手后自动补发；新增 `injectSyncFrameForce()` 保障静态应用激活必出首帧 IDR；补齐 `isSecondaryDisplaySupported()` 与 `VirtualDisplayScaler.retargetOnGlThread()` 错误日志。
+  - 切出虚拟屏同步清理残留状态并防止自身包（`com.linkmirror.app`）在回切虚拟屏时误接管自套娃；`fetchVirtualDisplayApps()` 超时提至 `12s` 并支持失败重试。
+- **后台系统小窗体验修复与静谧微晶 UI 全站打磨**：
+  - 支持从**全部五个页面**切后台自动触发小窗（取消仅限远程页限制），同时补强 `!hasWindowFocus()` 与 `isDeviceLocked` 判定避免下拉通知栏或系统弹窗误触；`bindFloatingMirrorSurface()` 回放缓存关键帧并补发重绘，消除非远程页切后台小窗「无图像/等待」。
+  - 修复后台小窗顶部「`...`」及各锚点弹出菜单二次点击因 `ACTION_OUTSIDE` 抢先清态导致立即重开的问题；顶部药丸栏无跨窗模糊源时改为轻透磨砂玻璃底色（日 `0.76→0.68` / 夜 `0.72→0.80`）。
+  - 统一 `PRIMARY` 主按钮（轻透微晶天蓝玻璃）、`DANGER` 危险按钮（轻透淡红/绯红玻璃）、`ModernMiniSwitch` 开启态轨道（半透柔蓝）、`CrystalMiniActionButton` 激活态（「拾取 / 添加 / 循环」），以及「发音频 / 解锁」控制条玻璃质感；保留原始底部导航栏透镜样式。
+  - 精简远程待机空状态（仅保留矢量图标 + 「开启画面」按钮）；连接页移除 `"ADB 设备"` 标题与数量气泡，保留对称等距四按钮（`无线配对 / 快速直连 / 扫码直连 / 添加`）。
+  - 中继服务参数改为显式手动保存（`RelayConfigDraft` 隔离草稿，改动后底栏显示「放弃更改 / 保存」）；单行 `CrystalTextField` 占位提示强制单行省略并缩短中继 URL/Key 占位文案。
+
+---
+
 ## v2.7.6（2026-12-28）
 
 - **多方案通用屏幕解锁（手势预录制 / 四档调速 / 九宫格自动校准 / PIN 与密码）**：

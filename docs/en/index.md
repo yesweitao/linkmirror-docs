@@ -11,14 +11,14 @@ hide:
 <div class="lm-hero-copy">
 <a class="lm-version-pill" href="changelog/" data-lm-changelog="1">
 <span class="lm-pulse-dot" aria-hidden="true"></span>
-<span>v2.7.6 · Android 9+ (arm64-v8a) · 2026-12-28</span>
+<span>v2.7.7 · Android 9+ (arm64-v8a) · 2026-12-29</span>
 </a>
 <h1 class="lm-hero-title">All-in-One Android <span class="lm-gradient-text">ADB Mirroring</span>, SSH Terminal &amp; <span class="lm-gradient-text">AI MCP</span> Hub</h1>
 <p class="lm-hero-subtitle">Low-latency multi-touch control without root, built-in VPN-free Tailscale mesh, WebRTC cross-network relay, and an embedded MCP server—unifying phones, Linux hosts, routers, and Fastboot hardware in one mobile cockpit.</p>
 <div class="lm-cta-row">
-<a class="lm-btn lm-btn-primary" href="../downloads/lm-2.7.6-arm64-v8a.apk?rev=e6e5a16">
+<a class="lm-btn lm-btn-primary" href="../downloads/lm-2.7.7-arm64-v8a.apk?rev=b3e3385">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
-<span>Download lm-2.7.6-arm64-v8a.apk</span>
+<span>Download lm-2.7.7-arm64-v8a.apk</span>
 </a>
 <a class="lm-btn lm-btn-secondary" href="../relay-server/">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><circle cx="7" cy="7" r="1"/><circle cx="7" cy="17" r="1"/></svg>
@@ -189,7 +189,7 @@ hide:
 
 ## Quick Links
 
-- **Latest Android APK (`v2.7.6`, `arm64-v8a`, updated `2026-12-28`)**: <a href="../downloads/lm-2.7.6-arm64-v8a.apk?rev=e6e5a16">Download lm-2.7.6-arm64-v8a.apk</a> · <a href="../downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">ViewHook LSPosed Module v1.2.1</a> · <a href="changelog/" data-lm-changelog="1">Changelog</a>
+- **Latest Android APK (`v2.7.7`, `arm64-v8a`, updated `2026-12-29`)**: <a href="../downloads/lm-2.7.7-arm64-v8a.apk?rev=b3e3385">Download lm-2.7.7-arm64-v8a.apk</a> · <a href="../downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">ViewHook LSPosed Module v1.2.1</a> · <a href="changelog/" data-lm-changelog="1">Changelog</a>
 - **Companion Bundle · Trime Gboard Pro (`v2.2.0`, OnePlus 13T / `arm64-v8a`)**: <a href="../downloads/Trime-Gboard-Pro-v2.2.0-OP13T-User.zip?rev=45c3f83">User ZIP (43.7 MiB)</a> · <a href="../features/trime-gboard-pro/">User Guide (ZH)</a>
 - **Highlights**: Universal multi-mode screen unlock (pre-recorded gestures with 4-tier speed & corner-preserving simplification, per-device pattern calibration & lockout guard, encrypted PIN/password unlock, ColorOS A14/A17 & relay batch replay fixes), plus clickable terminal URLs/paths (browser & file-bridge jump) and alt-screen copy/link fixes.
 - **Contact & Feedback**: `weitaosall@gmail.com`
