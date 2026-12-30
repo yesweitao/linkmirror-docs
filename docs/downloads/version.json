@@ -1,11 +1,11 @@
 {
-  "version": "2.7.9",
-  "versionCode": 282,
+  "version": "2.7.10",
+  "versionCode": 283,
   "releaseDate": "2026-12-30",
-  "apkFile": "lm-2.7.9-arm64-v8a.apk",
-  "apkUrl": "https://020892.xyz/downloads/lm-2.7.9-arm64-v8a.apk?rev=ed652a3",
-  "sizeBytes": 18079543,
-  "sha256": "ed652a3905e21ea184c15e155ac009e06769eca06db4af68f9a0c32435385966",
-  "changelog": "1）远程文件桥新增独立远程存储协议：支持添加、编辑、删除、测试连接与浏览 SMB（SMB2/SMB3）、SFTP（复用 JSch 与 SSH 配置库）、FTP、FTPS（显式/隐式 TLS）及 WebDAV（HTTP/HTTPS，Basic+Digest 认证与自签名证书开关），接入双栏文件桥跨端内存中继、上传/下载、新建/重命名/删除与在线文本编辑；密码经 SecretStore（AES-256-GCM）加密存储并完整纳入软件全局备份（加密备份导出为可移植载荷、导入时重新加密落盘）。2）应用管理新增全量备份恢复、保留数据卸载与批量清除数据：卸载支持勾选保留数据（-k）；新增 Root 权限应用全量备份与跨设备恢复（.lmab 格式，支持本机/远程单选与批量备份恢复，修复隔离挂载命名空间与恢复后 SELinux MLS 上下文/cache 权限导致闪退）；多选模式为本机与远程应用补齐带二次确认的批量清除数据按钮。",
-  "changelogEn": "1) Standalone remote file storage protocols in File Bridge: added SMB (SMB2/SMB3), SFTP (reusing JSch & SSH profiles), FTP, FTPS (explicit/implicit TLS), and WebDAV (HTTP/HTTPS with Basic/Digest auth and self-signed cert toggle), supporting add/edit/delete/test connection, browse, upload/download, mkdir/rename/delete, text editing, and zero-disk cross-pane relay. Credentials are encrypted at rest with SecretStore (AES-256-GCM) and covered by Global Backup (portable inside encrypted LMENC3 backups, freshly re-encrypted on import). 2) App Manager upgrades: added optional keep-data uninstall (-k), Root full app backup & cross-device restore (.lmab format, single and batch for local/remote, fixing isolated mount namespaces and post-restore SELinux MLS/cache permissions), and double-confirmed batch clear data for both local and remote panes."
+  "apkFile": "lm-2.7.10-arm64-v8a.apk",
+  "apkUrl": "https://020892.xyz/downloads/lm-2.7.10-arm64-v8a.apk?rev=6573574",
+  "sizeBytes": 11554097,
+  "sha256": "6573574e67bf913d39f3b02fab010971e11e4f2caba4e73ac280eadcb92d4ffd",
+  "changelog": "1）APK 与被控端显著瘦身（18.08MB → 11.55MB，-36.1%）：剔除 smbj 携带的无用 BouncyCastle PQC/x509 属性表（-1.23MB），启用 classes.dex 压缩打包并保持原生库 16KB 页对齐（-5.28MB）；StrCodec 三端同步升级为种子派生 16B XOR + 64 字符洗牌 Base64 over UTF-8，主 classes.dex 字符串区下降 559KB（-30.5%），lm_server.jar 原始体积下降 43KB（279KB → 236KB）。2）被控端 lm_server.jar 去重与日志默认静默开关：抽离 ServerUtils 合并 Hidden API 豁免、SystemContext 与本地 IME 策略等重复反射工具并移除冗余参数；设置页「诊断快照」新增「被控端调试日志」开关（默认关闭），未开启时不生成 lm_*.log，开启后重连生效便于排障。",
+  "changelogEn": "1) Major APK & server jar size reduction (18.08MB → 11.55MB, -36.1%): excluded unused BouncyCastle PQC/x509 property tables bundled by smbj (-1.23MB) and enabled legacy compressed classes.dex packaging while keeping .so libraries 16KB page-aligned (-5.28MB); upgraded StrCodec across build/app/server to seed-derived 16B XOR + shuffled 64-char Base64 over UTF-8, cutting main classes.dex string data by 559KB (-30.5%) and raw lm_server.jar by 43KB (279KB → 236KB). 2) Server cleanup & default-off debug log toggle: deduplicated Hidden API exemption, SystemContext, and local IME policy into ServerUtils and removed unused --all-displays handling; added a \"Server Debug Logs\" toggle (off by default) inside Settings → Diagnostics Snapshot so lm_*.log files are not created unless explicitly enabled."
 }

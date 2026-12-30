@@ -4,6 +4,16 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 
 ---
 
+## v2.7.10 (2026-12-30)
+
+- **Major APK & Server Jar Size Reduction (`18.08 MB → 11.55 MB`, `-36.1%`)**:
+  - Excluded unused BouncyCastle PQC/x509 property tables (`org/bouncycastle/**`, `-1.23 MB`) pulled in by `smbj`, while keeping `META-INF/services/**` and `org/conscrypt/conscrypt.properties`.
+  - Enabled `packaging.dex.useLegacyPackaging = true` to deflate `classes.dex` (`-5.28 MB`) while keeping native `.so` libraries 16KB page-aligned and verified by `LMSEAL2`.
+  - Upgraded `StrCodec` across build, app, and server jar to seed-derived 16B XOR + shuffled 64-char Base64 over UTF-8, reducing main `classes.dex` string data by `559,522 B` (`-30.5%`) and raw `assets/lm_server.jar` from `279,108 B` to `235,972 B` (`-43,136 B` / `-15.5%`).
+- **Server Deduplication & Default-Off Debug Log Toggle**:
+  - Added `ServerUtils` to deduplicate `bypassHiddenApiRestrictions`, `getSystemContext`, and `applyLocalImePolicy`, removed unused `--all-displays` handling from `UiServer`, and excluded `ServerUtils.java` / `UiServer.java` from the main APK source set.
+  - Added a **Server Debug Logs** toggle (off by default, takes effect on reconnect) inside Settings → Diagnostics Snapshot; when off, `/data/local/tmp/lm_*.log` files are not created, `System.err` is silenced without affecting protocol streams, and log trimming/tailing are skipped.
+
 ## v2.7.9 (2026-12-30)
 
 - **Standalone Remote File Storage Protocols (SMB / SFTP / FTP / FTPS / WebDAV)**:

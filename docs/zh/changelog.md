@@ -4,6 +4,16 @@
 
 ---
 
+## v2.7.10（2026-12-30）
+
+- **安装包与被控端显著瘦身（`18.08 MB → 11.55 MB`，`-36.1%`）**：
+  - 剔除 `smbj` 传递引入的无用 BouncyCastle PQC/x509 属性表资源（`org/bouncycastle/**`，`-1.23 MB`）；保留 `META-INF/services/**` 与 `org/conscrypt/conscrypt.properties`。
+  - 开启 `packaging.dex.useLegacyPackaging = true` 压缩 `classes.dex`（`-5.28 MB`），原生 `.so` 仍保持 16KB 页对齐与 `LMSEAL2` 全量封条校验。
+  - `StrCodec` 三端同步升级为种子派生 16B XOR + 64 字符洗牌 Base64 over UTF-8，主 `classes.dex` 字符串数据下降 `559,522 B`（`-30.5%`），`assets/lm_server.jar` 原始体积由 `279,108 B` 降至 `235,972 B`（`-43,136 B` / `-15.5%`）。
+- **被控端 `lm_server.jar` 去重与调试日志开关（默认关闭）**：
+  - 新增 `ServerUtils` 统一收口 `bypassHiddenApiRestrictions`、`getSystemContext` 与 `applyLocalImePolicy` 等重复工具方法，并移除 `UiServer` 未使用的 `--all-displays` 分支；`ServerUtils.java` / `UiServer.java` 排除出主 APK 源码集。
+  - 设置页「诊断快照」新增 **「被控端调试日志」** 开关（默认关闭，重连生效）；关闭时不创建 `/data/local/tmp/lm_*.log` 并静默 `System.err`（不影响协议通道），跳过定期日志裁剪与错误尾读；开启后按原有 `lm_*.log` 落盘排障。
+
 ## v2.7.9（2026-12-30）
 
 - **双栏文件桥新增独立远程存储协议（SMB / SFTP / FTP / FTPS / WebDAV）**：

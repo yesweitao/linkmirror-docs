@@ -11,14 +11,14 @@ hide:
 <div class="lm-hero-copy">
 <a class="lm-version-pill" href="changelog/" data-lm-changelog="1">
 <span class="lm-pulse-dot" aria-hidden="true"></span>
-<span>v2.7.9 · Android 9+ (arm64-v8a) · 2026-12-30</span>
+<span>v2.7.10 · Android 9+ (arm64-v8a) · 2026-12-30</span>
 </a>
 <h1 class="lm-hero-title">手机端全能 <span class="lm-gradient-text">ADB 投屏</span>、SSH 终端与 <span class="lm-gradient-text">AI 自动化</span>控制中心</h1>
 <p class="lm-hero-subtitle">无需 Root 即可低延迟多指触控，内置 Tailscale 免 VPN 专网、WebRTC 跨公网中继与原生 MCP 服务器。将多台手机、Linux 主机、路由器与 Fastboot 硬件统一收口进同一个掌上控制台。</p>
 <div class="lm-cta-row">
-<a class="lm-btn lm-btn-primary" href="downloads/lm-2.7.9-arm64-v8a.apk?rev=ed652a3">
+<a class="lm-btn lm-btn-primary" href="downloads/lm-2.7.10-arm64-v8a.apk?rev=6573574">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
-<span>下载 lm-2.7.9-arm64-v8a.apk</span>
+<span>下载 lm-2.7.10-arm64-v8a.apk</span>
 </a>
 <a class="lm-btn lm-btn-secondary" href="relay-server/">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><circle cx="7" cy="7" r="1"/><circle cx="7" cy="17" r="1"/></svg>
@@ -190,7 +190,7 @@ hide:
 
     ---
 
-    下载最新安装包 `v2.7.9`（2026-12-30），了解主控端与被控端角色分工、权限配置与五页导航。
+    下载最新安装包 `v2.7.10`（2026-12-30），了解主控端与被控端角色分工、权限配置与五页导航。
 
     [:octicons-arrow-right-24: 前往快速开始](getting-started/index.md)
 

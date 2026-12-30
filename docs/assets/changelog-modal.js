@@ -3,15 +3,24 @@
   var DATA = {
     zh: {
       title: "版本更新记录",
-      latest: "最新 v2.7.9",
+      latest: "最新 v2.7.10",
       fullLabel: "查看完整更新日志 →",
       hint: "按 Esc 或点击遮罩关闭",
       closeLabel: "关闭",
       entries: [
         {
-          version: "v2.7.9",
+          version: "v2.7.10",
           date: "2026-12-30",
           latest: true,
+          items: [
+            "APK 体积由 18.08MB 降至 11.55MB（-36.1%）：剔除无用 BouncyCastle 属性表并启用 classes.dex 压缩打包（原生库仍保持 16KB 页对齐）。",
+            "StrCodec 三端同步升级为种子派生 16B XOR + 64 字符 Base64 over UTF-8，主 DEX 字符串区下降 559KB，lm_server.jar 原始体积下降 43KB。",
+            "被控端抽离 ServerUtils 合并重复工具并移除冗余参数；设置页「诊断快照」新增「被控端调试日志」开关（默认关闭，不生成 lm_*.log）。",
+          ],
+        },
+        {
+          version: "v2.7.9",
+          date: "2026-12-30",
           items: [
             "双栏文件桥新增独立远程存储协议：支持 SMB（SMB2/SMB3）、SFTP、FTP、FTPS（显/隐式 TLS）与 WebDAV（HTTP/HTTPS，Basic+Digest），支持测试连接、增删改查、文本编辑与跨端内存中继。",
             "远程存储密码经 SecretStore（AES-256-GCM）加密存储，并完整纳入全局备份（LMENC3 加密导出可移植载荷，导入时重新加密并热重载）。",
@@ -214,15 +223,24 @@
     },
     en: {
       title: "Release Changelog",
-      latest: "Latest v2.7.9",
+      latest: "Latest v2.7.10",
       fullLabel: "View full changelog →",
       hint: "Press Esc or click backdrop to close",
       closeLabel: "Close",
       entries: [
         {
-          version: "v2.7.9",
+          version: "v2.7.10",
           date: "2026-12-30",
           latest: true,
+          items: [
+            "Shrank APK from 18.08MB to 11.55MB (-36.1%) by excluding unused BouncyCastle property tables and enabling compressed classes.dex packaging (16KB .so alignment preserved).",
+            "Upgraded StrCodec across build/app/server to seed-derived 16B XOR + 64-char Base64 over UTF-8, cutting main DEX strings by 559KB and raw lm_server.jar by 43KB.",
+            "Deduplicated server helpers into ServerUtils and added a default-off \"Server Debug Logs\" toggle inside Settings → Diagnostics Snapshot.",
+          ],
+        },
+        {
+          version: "v2.7.9",
+          date: "2026-12-30",
           items: [
             "Added standalone remote file storage protocols in File Bridge: SMB (SMB2/SMB3), SFTP, FTP, FTPS (explicit/implicit TLS), and WebDAV (HTTP/HTTPS, Basic+Digest), with test connection, CRUD, text editing, and zero-disk relay.",
             "Encrypted remote storage passwords via SecretStore (AES-256-GCM) and integrated them into Global Backup (portable inside encrypted LMENC3 backups, freshly re-encrypted on import).",
