@@ -30,7 +30,7 @@ hide:
 <a href="downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">ViewHook 模块 v1.2.1</a>
 <a href="downloads/linkmirror-relay-linux-amd64">中继 v2.3.0 · amd64</a>
 <a href="downloads/linkmirror-relay-linux-arm64">中继 v2.3.0 · arm64</a>
-<a href="downloads/Trime-Gboard-Pro-v2.3.0-OP13T-User.zip?rev=4c20222">Trime Gboard Pro v2.3.0</a>
+<a href="downloads/Trime-Gboard-Pro-v2.4.0-OP13T-User.zip?rev=012f5df">Trime Gboard Pro v2.4.0</a>
 <a href="changelog/" data-lm-changelog="1">版本更新记录</a>
 </div>
 <div class="lm-metrics-strip">
