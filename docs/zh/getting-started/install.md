@@ -38,8 +38,8 @@
 
 ---
 
-## 配套工具下载：Trime Gboard Pro 定制包（v2.4.0）
+## 配套工具下载：Trime Gboard Pro 定制包（v2.5.0）
 
-针对一加 13T 定制的同文输入法（雾凇拼音 + `Noto Sans SC Bold` 1:1 Gboard 粗体与几何 + **彻底去除无障碍与冗余假键盘/远端拼音，打字 100% 回归 Trime** + **Gboard 一键选区自动译为相对语言并替换** + **未选区直接在 Trime 真键盘上方弹轻量翻译条并免无障碍自动回写** + 双阶段极速预览 `13~64ms` + 模型管理（零联网权限）+ 双语字幕保存与自动换行）：
+针对一加 13T 定制的同文输入法（雾凇拼音 + `Noto Sans SC Bold` 1:1 Gboard 粗体与几何 + **彻底去除无障碍与冗余假键盘/远端拼音，打字 100% 回归 Trime** + **选中文字点 `文A` 后台全静默转换替换（零提示/零 Toast/零输入法闪烁）** + **未选区直接在 Trime 真键盘上方丝滑弹出翻译条并静默写回** + 双阶段极速预览 `13~64ms` + 模型管理（零联网权限）+ 双语字幕保存与自动换行）：
 
-- <a href="../../downloads/Trime-Gboard-Pro-v2.4.0-OP13T-User.zip?rev=012f5df">下载用户安装版（43.7 MiB）</a> · [查看完整使用文档与校验值](../features/trime-gboard-pro.md)
+- <a href="../../downloads/Trime-Gboard-Pro-v2.5.0-OP13T-User.zip?rev=c5d8308">下载用户安装版（43.7 MiB）</a> · [查看完整使用文档与校验值](../features/trime-gboard-pro.md)
