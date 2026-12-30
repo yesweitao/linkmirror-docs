@@ -1,11 +1,11 @@
 {
-  "version": "2.7.8",
-  "versionCode": 281,
+  "version": "2.7.9",
+  "versionCode": 282,
   "releaseDate": "2026-12-30",
-  "apkFile": "lm-2.7.8-arm64-v8a.apk",
-  "apkUrl": "https://020892.xyz/downloads/lm-2.7.8-arm64-v8a.apk?rev=b8b270d",
-  "sizeBytes": 16403764,
-  "sha256": "b8b270d53ab5a189346b7721810c4b71d43744dfd1220ac4e46a2fb66db99ecf",
-  "changelog": "1）远程画面展开稳定性与顶部工具条玻璃态修复：展开/还原改为单帧原子切换顶栏并保留 120Hz SurfaceView 直通（顶部悬浮药丸直接启用 GraphicsLayer 模糊），根除 Android 16 Skia Vulkan 下 TextureView 复用旧尺寸 TextureLayer 导致画面挂在左上角以及关闭剪贴板后工具条变实底；放大与弹窗场景继续按需热切 TextureView。2）终端控制台稳定性、排版与渲染升级：合入 DEC Mode 2026 同步输出、CSI 2J/3J 与 ?1048 修正及主屏仅高度变化跳过 SIGWINCH，解决全屏展开/收起及弹出输入法导致 CLI 会话整页重载滚动；对齐分栏外卡与底部文件卡片宽度，内框满宽带圆角且与全屏保持同列宽；新增终端字号持久化（key_terminal_font_size_sp），修复展开文件卡片后字号重置；按精确 1-cell 槽位绘制 Unicode 块与制表框线（消除回退字体偏宽及灰块 0.5px 叠色竖纹）；快捷键管理弹窗改为自适应高度去除多余留白。",
-  "changelogEn": "1) Mirror expand stability & toolbar glass fix: switched header/expanded toolbar atomically in a single frame while keeping 120Hz SurfaceView active (expanded pill enables GraphicsLayer blur directly over background), eliminating the Android 16 Skia Vulkan stale TextureLayer top-left offset bug and solid-background flash after closing clipboard; zoom pill and overlays continue hot-swapping TextureView on demand. 2) Terminal stability, layout & glyph rendering: added DEC Mode 2026 synchronized output, fixed CSI 2J/3J and ?1048, and skipped main-screen height-only SIGWINCH to prevent CLI full-session reloads on expand/restore and IME toggle; aligned the split terminal outer card with the bottom file drawer card while keeping a full-width rounded inner canvas matched to fullscreen column width; persisted terminal font size across drawer expand/restore and restarts; rendered Unicode block/box glyphs in exact 1-cell slots with pixel-snapped shade blocks (fixing progress bar overflow and 0.5px overlap seams); removed excess bottom blank space in the shortcut dialog."
+  "apkFile": "lm-2.7.9-arm64-v8a.apk",
+  "apkUrl": "https://020892.xyz/downloads/lm-2.7.9-arm64-v8a.apk?rev=ed652a3",
+  "sizeBytes": 18079543,
+  "sha256": "ed652a3905e21ea184c15e155ac009e06769eca06db4af68f9a0c32435385966",
+  "changelog": "1）远程文件桥新增独立远程存储协议：支持添加、编辑、删除、测试连接与浏览 SMB（SMB2/SMB3）、SFTP（复用 JSch 与 SSH 配置库）、FTP、FTPS（显式/隐式 TLS）及 WebDAV（HTTP/HTTPS，Basic+Digest 认证与自签名证书开关），接入双栏文件桥跨端内存中继、上传/下载、新建/重命名/删除与在线文本编辑；密码经 SecretStore（AES-256-GCM）加密存储并完整纳入软件全局备份（加密备份导出为可移植载荷、导入时重新加密落盘）。2）应用管理新增全量备份恢复、保留数据卸载与批量清除数据：卸载支持勾选保留数据（-k）；新增 Root 权限应用全量备份与跨设备恢复（.lmab 格式，支持本机/远程单选与批量备份恢复，修复隔离挂载命名空间与恢复后 SELinux MLS 上下文/cache 权限导致闪退）；多选模式为本机与远程应用补齐带二次确认的批量清除数据按钮。",
+  "changelogEn": "1) Standalone remote file storage protocols in File Bridge: added SMB (SMB2/SMB3), SFTP (reusing JSch & SSH profiles), FTP, FTPS (explicit/implicit TLS), and WebDAV (HTTP/HTTPS with Basic/Digest auth and self-signed cert toggle), supporting add/edit/delete/test connection, browse, upload/download, mkdir/rename/delete, text editing, and zero-disk cross-pane relay. Credentials are encrypted at rest with SecretStore (AES-256-GCM) and covered by Global Backup (portable inside encrypted LMENC3 backups, freshly re-encrypted on import). 2) App Manager upgrades: added optional keep-data uninstall (-k), Root full app backup & cross-device restore (.lmab format, single and batch for local/remote, fixing isolated mount namespaces and post-restore SELinux MLS/cache permissions), and double-confirmed batch clear data for both local and remote panes."
 }

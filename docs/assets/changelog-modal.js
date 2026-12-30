@@ -3,15 +3,24 @@
   var DATA = {
     zh: {
       title: "版本更新记录",
-      latest: "最新 v2.7.8",
+      latest: "最新 v2.7.9",
       fullLabel: "查看完整更新日志 →",
       hint: "按 Esc 或点击遮罩关闭",
       closeLabel: "关闭",
       entries: [
         {
-          version: "v2.7.8",
+          version: "v2.7.9",
           date: "2026-12-30",
           latest: true,
+          items: [
+            "双栏文件桥新增独立远程存储协议：支持 SMB（SMB2/SMB3）、SFTP、FTP、FTPS（显/隐式 TLS）与 WebDAV（HTTP/HTTPS，Basic+Digest），支持测试连接、增删改查、文本编辑与跨端内存中继。",
+            "远程存储密码经 SecretStore（AES-256-GCM）加密存储，并完整纳入全局备份（LMENC3 加密导出可移植载荷，导入时重新加密并热重载）。",
+            "应用管理新增保留数据卸载（-k）、双端批量清除数据二次确认及 Root 应用全量备份/跨设备恢复（.lmab，单选/批量，修复挂载命名空间与 SELinux MLS/cache 权限）。",
+          ],
+        },
+        {
+          version: "v2.7.8",
+          date: "2026-12-30",
           items: [
             "展开/还原改为单帧原子切换顶栏并保持 120Hz SurfaceView 直通（顶部药丸直接启用 GraphicsLayer 模糊），根除 Android 16 Skia Vulkan 下画面挂左上角及关剪贴板变实底；放大/弹窗按需热切 TextureView。",
             "补齐 DEC Mode 2026 同步输出、CSI 2J/3J 与 ?1048 修正及主屏仅高度变化跳过 SIGWINCH，彻底解决展开/收起和弹键盘导致 CLI 会话整页重载。",
@@ -205,15 +214,24 @@
     },
     en: {
       title: "Release Changelog",
-      latest: "Latest v2.7.8",
+      latest: "Latest v2.7.9",
       fullLabel: "View full changelog →",
       hint: "Press Esc or click backdrop to close",
       closeLabel: "Close",
       entries: [
         {
-          version: "v2.7.8",
+          version: "v2.7.9",
           date: "2026-12-30",
           latest: true,
+          items: [
+            "Added standalone remote file storage protocols in File Bridge: SMB (SMB2/SMB3), SFTP, FTP, FTPS (explicit/implicit TLS), and WebDAV (HTTP/HTTPS, Basic+Digest), with test connection, CRUD, text editing, and zero-disk relay.",
+            "Encrypted remote storage passwords via SecretStore (AES-256-GCM) and integrated them into Global Backup (portable inside encrypted LMENC3 backups, freshly re-encrypted on import).",
+            "Added keep-data uninstall (-k), double-confirmed batch clear data for local/remote panes, and Root full app backup/cross-device restore (.lmab, single & batch, fixing mount namespaces and SELinux MLS/cache permissions).",
+          ],
+        },
+        {
+          version: "v2.7.8",
+          date: "2026-12-30",
           items: [
             "Switched mirror header/toolbar atomically while keeping 120Hz SurfaceView active (direct GraphicsLayer blur on expanded pill), fixing Android 16 Skia Vulkan top-left offset and solid-bar flash after closing clipboard; overlays/zoom keep on-demand TextureView hot-swap.",
             "Added DEC Mode 2026 sync output, CSI 2J/3J and ?1048 fixes, and main-screen height-only SIGWINCH skipping to eliminate CLI full-session reloads on expand/restore and IME toggle.",

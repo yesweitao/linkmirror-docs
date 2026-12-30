@@ -4,6 +4,17 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 
 ---
 
+## v2.7.9 (2026-12-30)
+
+- **Standalone Remote File Storage Protocols (SMB / SFTP / FTP / FTPS / WebDAV)**:
+  - Added **Add** and a **Standalone Remote Storage** section in the dual-pane File Bridge source sheet covering **SMB (SMB2/SMB3)**, **SFTP** (reusing JSch and SSH profiles), **FTP**, **FTPS (explicit/implicit TLS)**, and **WebDAV (HTTP/HTTPS with Basic/Digest auth and self-signed cert toggle)**.
+  - Added a pinned **Test Connection** bar with inline feedback; unified routing under `PaneSourceKind.REMOTE_FS` with browsing, upload/download, mkdir/rename/delete, text editing, and zero-disk cross-pane relay. WebDAV uses a pure-Kotlin HTTP/1.1 `Socket`/`SSLSocket` client for `PROPFIND`/`MKCOL`/`MOVE`/`COPY`; FTPS performs data-channel TLS handshake after `125`/`150` replies.
+  - Encrypted credentials at rest with `SecretStore` (`AES-256-GCM`) and integrated `remote_storage_profiles_prefs` into `GlobalBackupManager` (decrypted to portable payloads inside encrypted `LMENC3` backups and freshly re-encrypted on import with live pool reload).
+- **App Manager Full Backup/Restore, Keep-Data Uninstall & Batch Clear Data**:
+  - Added optional **keep-data** uninstall (`-k`) for single and batch actions, plus double-confirmed **batch clear data** on both local and remote app panes.
+  - Added Root **full app backup & restore** (`.lmab` format, single and batch, cross-device source/target selection), escaping isolated mount namespaces via `su -mm -c`, preserving data root inodes, setting `2771` on `cache`/`code_cache`, and restoring SELinux MLS contexts recursively with `chcon -hR`.
+  - Aligned the Full Restore refresh button vertically with the `44.dp` directory field and fixed transparent disabled state rendering in `SoftCircleIconButton`.
+
 ## v2.7.8 (2026-12-30)
 
 - **Mirror Expand Stability & Expanded Toolbar Glass Fix**:
