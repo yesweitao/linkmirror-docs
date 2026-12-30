@@ -1,20 +1,21 @@
 ---
 seo_title: Trime Gboard Pro 定制包下载与使用文档 - LinkMirror 文档站
-description: 同文输入法（Trime）Gboard M3 全能定制包 v2.2.0：模型一键下载/更新/本地导入/校验（零联网权限）+ 双语字幕保存原文译文到本地与自动换行不截断 + 顶栏 7 键等距与 1:1 Gboard 几何配色。
+description: 同文输入法（Trime）Gboard M3 全能定制包 v2.3.0：彻底去除无障碍 + Gboard 一键选区自动译为相对语言并替换 + 双阶段极速打字翻译（离线 13~64ms + 云端精修）+ 模型管理（零联网权限）+ 双语字幕保存与自动换行。
 ---
 
-# Trime Gboard Pro 定制包（v2.2.0）
+# Trime Gboard Pro 定制包（v2.3.0）
 
 为 **一加 13T（`1216×2640` / `442dpi` ≈ `440dp` 宽，`SM8750`）** 与 **同文输入法（Trime v3.3.13+）** 打造的配套效率套件，包含：
 
 - **1:1 Gboard M3 日/夜间外观 + `noto_sc_bold.otf`（1:1 Gboard 粗体统一字重）**：自动跟随系统深浅色，内置官方 SIL OFL 1.1 **`Noto Sans SC Bold`**（`8.2 MiB` 完整简中+拉丁+常用符号静态 OTF，Weight `700`，字母 `25.0` / 角标 `10.5` / 标签 `16.5` / 主色 `#14161F`，与真机 Gboard `18.8.4` 笔画体量 1:1 对齐且中英文粗细一致零缺字）；紧凑 5 行编程/交叉方向板（中心 **`选择`** 键锁定 `Shift` 逐字/逐行/逐词选择；`Ctrl`/`Alt`/`Shift` 自动回弹），以及 **`空格·语音` / `空格·切换`** 一键开关（跨 `?123` / `ABC` 记忆）。
 - **中文全拼**：完整雾凇拼音（`rime-ice`）词库 + 英文混输 + 部件拆字 + Emoji + Lua 扩展。
-- **离线语音 + 模型下载/更新/导入 + 顶栏 `文A` 1:1 内嵌直译 + 系统双语字幕（`TrimeVoiceIme v1.8.3`）**：基于 `sherpa-onnx v2.0.4` + `SenseVoice-Small INT8`，**严格零联网权限（不含 `INTERNET`）**。
+- **离线语音 + Gboard 一键选区替换 + 模型下载/导入 + 系统双语字幕（`TrimeVoiceIme v1.8.4`）**：基于 `sherpa-onnx v2.0.4` + `SenseVoice-Small INT8`，**严格零联网权限（不含 `INTERNET`）**。
+  - **Gboard 1-tap 选区自动译为相对语言并替换（免无障碍）**：选中文本框文字后点 Trime 顶栏 **`文A`** → 经原生 **`InputConnection.getSelectedText(0)`** 读取选区 → 自动翻转相对语言（`zh ↔ en`，`ja/ko/fr/... → zh-CN`）→ 翻译完成立即 **`commitText()` 原位替换并自动切回 Trime 键盘**（无需二次点击确认）。
+  - **双阶段极速打字翻译（离线 `13~64ms` 秒出预览 + 云端精修）**：未选区点 **`文A`** 进入 1:1 复刻 Gboard `t.png` 的 `TranslatePanelView`，拆分离线/云端双执行器，防抖缩至 `55ms`；`智能` 模式下先由本地 ML Kit 秒出预览，Google 云端后台完成后无感升级润色。
   - **模型下载 / 更新 / 本地导入**：设置页新增 **「更新 / 下载模型」**（经 `Trime 翻译` 白名单翻译桥直连 HuggingFace / 国内 HF-Mirror 并校验 SHA-256，也支持浏览器下载 GitHub `.tar.bz2`）、**「本地导入模型」**（直接导入 `.onnx` / `tokens.txt` / `.zip` / `.tar.gz` / `.tar.bz2` 并热重载）与 **「校验当前模型完整性（SHA-256）」**。
-  - **微信/QQ 顶栏 `文A` 一键直译（免无障碍，251ms）**：点击 Trime 顶栏 **`文A`** 无缝切换至 1:1 复刻 Gboard `t.png` 的 `TranslatePanelView`（`[←]` 圆钮、`[检测语言] ⇄ [英语]` 柔蓝胶囊、`[语音]` 白胶囊、`#2D55B5` 蓝边全圆角输入框、4 行粗体带角标键盘、全圆角 `?123`/`✓`）；空态折叠提示行，支持 **`⌫` 长按连删**（`320ms` / `42ms`）、`ACTION_DOWN` 零抬手延迟与候选词 View 池化；点 `✓` 或 `←` 提交并持久化恢复同文输入法；选区切入 **`🎤`** 或 **`译草稿:`** 一键 **`替换`**。
   - **实时边说边译**：点击语音面板 **`译`**（`译·开`）直写微信/QQ/Chrome。
   - **系统音频双语字幕**：在设置页、Trime `⊞` **`系统字幕`** 或下拉磁贴启停（YouTube / B站 / 播客，双槽延迟一行并平滑渐隐，`4/6/9秒` 可调）；**默认「自动换行」不截断尾部（消除 `"..."`，可切 `最多 2/3/4 行`）**；支持 **自动保存原文和译文到本地**（`Download/TrimeSubtitles/`，悬浮控制栏新增 **`存` / `存·开`** 开关）。
-- **Google 拼音候选 IPC 桥 + 白名单模型下载桥 + 悬浮翻译条（`TrimeTranslate v1.7.5`）**：免费云端 + 本地 ML Kit 离线，512 条 RAM LRU `"pinyin"` 缓存与 HTTP/1.1 Keep-Alive 复用（热连接 `286~323ms`、缓存 `0ms`），注册标准 **`ACTION_PROCESS_TEXT`** 选区菜单。
+- **零无障碍翻译桥 + ML Kit 会话预热 + Google 拼音 IPC 桥（`TrimeTranslate v1.7.6`）**：**已彻底移除无障碍服务**，仅保留免费云端（超时 `1100/1800ms`）+ 本地 ML Kit 离线（60s 模型缓存 + 预热会话，热态 **`13~64ms`**）、512 条 RAM LRU `"pinyin"` 缓存与标准 **`ACTION_PROCESS_TEXT`** 选区菜单。
 
 ---
 
@@ -22,14 +23,14 @@ description: 同文输入法（Trime）Gboard M3 全能定制包 v2.2.0：模型
 
 | 版本 | 适用人群 | 大小 | SHA-256（前 12 位 / 全文） | 下载 |
 |---|---|---|---|---|
-| **用户安装版 v2.2.0** | 普通用户（开箱即用，不含源码/脚本） | `43.7 MiB`（`45,805,053` B） | `45c3f8322f4f…` | <a class="md-button md-button--primary" href="../../downloads/Trime-Gboard-Pro-v2.2.0-OP13T-User.zip?rev=45c3f83">下载用户版</a> |
+| **用户安装版 v2.3.0** | 普通用户（开箱即用，不含源码/脚本） | `43.7 MiB`（`45,805,119` B） | `4c202223ad10…` | <a class="md-button md-button--primary" href="../../downloads/Trime-Gboard-Pro-v2.3.0-OP13T-User.zip?rev=4c20222">下载用户版</a> |
 
 === "用户安装版校验值"
 
-    - 文件名：`Trime-Gboard-Pro-v2.2.0-OP13T-User.zip`
-    - SHA-256：`45c3f8322f4fac6b0d101e73939fca0dddb023e39fb0c457cc975d84174244eb`
-    - MD5：`fffbac24f09788fed1868b120b655a63`
-    - 内含组件：`TrimeVoiceIme-v1.8.3-arm64-v8a.apk`（零联网权限）、`TrimeTranslate-v1.7.5-arm64-v8a.apk`、`rime/`（含 `fonts/noto_sc_bold.otf`）、`recommended_settings.md`、`README.md`
+    - 文件名：`Trime-Gboard-Pro-v2.3.0-OP13T-User.zip`
+    - SHA-256：`4c202223ad10b79b0ac31dab21825b09f29aaaeae0ecbcf00d3a2a31a3019d0d`
+    - MD5：`93f72fe32a45ad1fe2391b44a08ea612`
+    - 内含组件：`TrimeVoiceIme-v1.8.4-arm64-v8a.apk`（零联网权限）、`TrimeTranslate-v1.7.6-arm64-v8a.apk`（零无障碍服务）、`rime/`（含 `fonts/noto_sc_bold.otf`）、`recommended_settings.md`、`README.md`
 
 !!! note "未内置大型第三方模型文件"
     为控制下载包体积，压缩包未内置 `SenseVoice-Small INT8` 语音模型（约 `228 MB`，见下方第 3 步）。
@@ -46,18 +47,17 @@ description: 同文输入法（Trime）Gboard M3 全能定制包 v2.2.0：模型
 4. 进入 **虚拟键盘**，关闭 **`hook_shift_arrow`**（否则 `Ctrl` / `Alt` 按方向键后不自动回弹）；进入 **高级**，关闭 **「忽略系统手势边衬区」**（否则底部导航栏快捷按钮会重叠）。
 5. 点击 Trime 主界面右上角 **部署（↻）**，等待约 10~20 秒完成编译。
 
-### 第 2 步：安装并配置「Trime 翻译」（`v1.7.5`）
-1. 安装包内 `apk/TrimeTranslate-v1.7.5-arm64-v8a.apk`。
+### 第 2 步：安装并配置「Trime 翻译」（`v1.7.6`，零无障碍）
+1. 安装包内 `apk/TrimeTranslate-v1.7.6-arm64-v8a.apk`（已彻底移除无障碍服务，升级后自动清理旧无障碍条目）。
 2. 打开桌面图标 **「Trime 翻译」**：
-   - 保持翻译模式为 **`智能`**（Google 云端优先，断网/超时自动回落本地 ML Kit）。
-   - 按需点击 **「一键下载常用包（中 / 英 / 日 / 韩）」**（每语种约 `30 MB`）。
-   - 点击 **「一键自动上屏服务」**，在系统 **无障碍（辅助功能）** 中开启 **「Trime 翻译一键上屏」**（用于获取输入框位置实现自动避让、免复制抓取选区以及自动追加/替换译文）。
+   - 保持翻译模式为 **`智能`**（先由本地 ML Kit 离线 **`13~64ms`** 秒出预览，再由 Google 云端后台无感升级润色）。
+   - **强烈建议点击「一键下载常用包（中 / 英 / 日 / 韩）」**（每语种约 `30 MB`），开启打字秒出译文体验。
 
-!!! tip "离线与权限说明"
-    即使不开启无障碍服务，语音面板的 **`译·开`** 实时边说边译模式仍可通过原生 `InputConnection` 在微信、QQ、Chrome 中正常直写译文。
+!!! tip "零无障碍说明"
+    无需任何无障碍权限：选中文本点 **`文A`** 由原生 `InputConnection` 自动译为相对语言并替换，实时边说边译同样走原生 `InputConnection`。
 
-### 第 3 步：安装并配置「Trime 本地语音」（`v1.8.3`）
-1. 安装包内 `apk/TrimeVoiceIme-v1.8.3-arm64-v8a.apk`（仅 `arm64-v8a`，**无联网权限**）。
+### 第 3 步：安装并配置「Trime 本地语音」（`v1.8.4`）
+1. 安装包内 `apk/TrimeVoiceIme-v1.8.4-arm64-v8a.apk`（仅 `arm64-v8a`，**无联网权限**）。
 2. 通过 ADB 授予一次 `WRITE_SECURE_SETTINGS`（启用微信/QQ 顶栏 **`文A`** 一键直达内嵌拼音直译并自动恢复同文输入法，免无障碍；未授时自动回退悬浮翻译条）：
    ```bash
    adb shell pm grant com.gboard.voiceime android.permission.WRITE_SECURE_SETTINGS
@@ -93,7 +93,7 @@ description: 同文输入法（Trime）Gboard M3 全能定制包 v2.2.0：模型
 - **悬浮翻译条（`文A`）**：打字或切入 `🎤` 说话均实时出译；靠近键盘下沿的输入框会自动抬升避让并切换为四角圆角悬浮卡片。若聊天软件（如微信/QQ）版本不同导致高度偏差，**上下拖动顶部小横条** 即可按应用永久记忆高度，**双击小横条** 恢复自动避让。
 - **翻译条内语音联用**：在悬浮翻译条内直接点 `✓` 或 `←` 关闭后，语音面板会自动退回 Trime 键盘，不会误开麦克风。
 - **语音一键转悬浮条**：长按语音面板 **`译`** 胶囊，自动收尾尾音并携带文本进入悬浮翻译条。
-- **免复制选区精确替换**：在输入框选中一段文字 → 点 `文A` → 自动抓取并自动交换语种 → 点 `✓` 精确替换原选中片段。
+- **免复制选区精确替换（零无障碍）**：在输入框选中一段文字 → 点 `文A` → 原生 `InputConnection` 自动抓取、翻转至相对语言并立即替换切回 Trime。
 
 ### 3. 交叉方向键「选择」键与空格语音开关
 
@@ -122,8 +122,8 @@ description: 同文输入法（Trime）Gboard M3 全能定制包 v2.2.0：模型
 
 ## 四、常见问题
 
-1. **升级或强行停止「Trime 翻译」后悬浮条不再自动避让/粘贴？**
-   Android 会在覆盖升级或强行停止后自动关闭无障碍服务。请重新在系统 **无障碍（辅助功能）** 中确认 **「Trime 翻译一键上屏」** 为开启状态。
+1. **从旧版升级后还需要在系统无障碍中开启「Trime 翻译一键上屏」吗？**
+   不需要。`v2.3.0`（`TrimeTranslate v1.7.6`）已彻底移除无障碍服务；所有选区翻译替换均通过原生 `InputConnection` 或系统 `ACTION_PROCESS_TEXT` 完成，升级后系统会自动清除旧无障碍条目。
 2. **开启 `译·开` 后断网或未下载离线包怎么办？**
    会自动回落本地 **ML Kit 离线包**（需提前下载对应语种）；若对应语言包缺失，会自动回退上屏原文，不会丢字。
 3. **按 `Ctrl`/`Alt` 后方向键不回弹？**

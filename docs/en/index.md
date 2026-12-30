@@ -30,7 +30,7 @@ hide:
 <a href="../downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">ViewHook Module v1.2.1</a>
 <a href="../downloads/linkmirror-relay-linux-amd64">Relay v2.3.0 · amd64</a>
 <a href="../downloads/linkmirror-relay-linux-arm64">Relay v2.3.0 · arm64</a>
-<a href="../downloads/Trime-Gboard-Pro-v2.2.0-OP13T-User.zip?rev=45c3f83">Trime Gboard Pro v2.2.0</a>
+<a href="../downloads/Trime-Gboard-Pro-v2.3.0-OP13T-User.zip?rev=4c20222">Trime Gboard Pro v2.3.0</a>
 <a href="changelog/" data-lm-changelog="1">Changelog</a>
 </div>
 <div class="lm-metrics-strip">
@@ -190,6 +190,6 @@ hide:
 ## Quick Links
 
 - **Latest Android APK (`v2.7.7`, `arm64-v8a`, updated `2026-12-29`)**: <a href="../downloads/lm-2.7.7-arm64-v8a.apk?rev=b3e3385">Download lm-2.7.7-arm64-v8a.apk</a> · <a href="../downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">ViewHook LSPosed Module v1.2.1</a> · <a href="changelog/" data-lm-changelog="1">Changelog</a>
-- **Companion Bundle · Trime Gboard Pro (`v2.2.0`, OnePlus 13T / `arm64-v8a`)**: <a href="../downloads/Trime-Gboard-Pro-v2.2.0-OP13T-User.zip?rev=45c3f83">User ZIP (43.7 MiB)</a> · <a href="../features/trime-gboard-pro/">User Guide (ZH)</a>
+- **Companion Bundle · Trime Gboard Pro (`v2.3.0`, OnePlus 13T / `arm64-v8a`)**: <a href="../downloads/Trime-Gboard-Pro-v2.3.0-OP13T-User.zip?rev=4c20222">User ZIP (43.7 MiB)</a> · <a href="../features/trime-gboard-pro/">User Guide (ZH)</a>
 - **Highlights**: Universal multi-mode screen unlock (pre-recorded gestures with 4-tier speed & corner-preserving simplification, per-device pattern calibration & lockout guard, encrypted PIN/password unlock, ColorOS A14/A17 & relay batch replay fixes), plus clickable terminal URLs/paths (browser & file-bridge jump) and alt-screen copy/link fixes.
 - **Contact & Feedback**: `weitaosall@gmail.com`
