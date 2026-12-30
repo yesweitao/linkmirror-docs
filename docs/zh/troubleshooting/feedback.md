@@ -2,9 +2,9 @@
 
 ## 当前发布版本
 
-- **客户端版本**：`v2.7.10`（Android 9+ / `arm64-v8a`，更新日期：`2026-12-30`，`11,554,097` B）
+- **客户端版本**：`v2.7.10`（Android 9+ / `arm64-v8a`，更新日期：`2026-12-30`，`11,554,153` B）
 - **中继服务端版本**：`v2.3.0`（Docker 镜像 `weitaosall/linkmirror-relay:latest`，支持 `linux/amd64` 与 `linux/arm64`）
-- **直接下载安装包**：<a href="../../downloads/lm-2.7.10-arm64-v8a.apk?rev=6573574">lm-2.7.10-arm64-v8a.apk</a> · <a href="../../downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">ViewHook v1.2.1</a> · <a href="../../changelog/" data-lm-changelog="1">版本更新记录</a>
+- **直接下载安装包**：<a href="../../downloads/lm-2.7.10-arm64-v8a.apk?rev=be5f2de">lm-2.7.10-arm64-v8a.apk</a> · <a href="../../downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">ViewHook v1.2.1</a> · <a href="../../changelog/" data-lm-changelog="1">版本更新记录</a>
 - **中继二进制下载**：
   - <a href="../../downloads/linkmirror-relay-linux-amd64">linkmirror-relay-linux-amd64</a>
   - <a href="../../downloads/linkmirror-relay-linux-arm64">linkmirror-relay-linux-arm64</a>
@@ -13,8 +13,9 @@
 
 ## 问题反馈与联系作者
 
-如果你在使用 LinkMirror 的过程中遇到 Bug、兼容性问题、功能建议或商业授权咨询，欢迎通过邮件反馈：
+如果你在使用 LinkMirror 的过程中遇到 Bug、兼容性问题、功能建议或商业授权咨询，欢迎通过以下方式联系：
 
+- **Telegram 群组**：<a href="https://t.me/+4YnBeslh_7NiYTY1" target="_blank" rel="noopener noreferrer">https://t.me/+4YnBeslh_7NiYTY1</a>
 - **联系邮箱**：[weitaosall@gmail.com](mailto:weitaosall@gmail.com)
 
 !!! tip "反馈问题时建议附带的信息"

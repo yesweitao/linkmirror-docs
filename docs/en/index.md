@@ -16,7 +16,7 @@ hide:
 <h1 class="lm-hero-title">All-in-One Android <span class="lm-gradient-text">ADB Mirroring</span>, SSH Terminal &amp; <span class="lm-gradient-text">AI MCP</span> Hub</h1>
 <p class="lm-hero-subtitle">Low-latency multi-touch control without root, built-in VPN-free Tailscale mesh, WebRTC cross-network relay, and an embedded MCP server—unifying phones, Linux hosts, routers, and Fastboot hardware in one mobile cockpit.</p>
 <div class="lm-cta-row">
-<a class="lm-btn lm-btn-primary" href="../downloads/lm-2.7.10-arm64-v8a.apk?rev=6573574">
+<a class="lm-btn lm-btn-primary" href="../downloads/lm-2.7.10-arm64-v8a.apk?rev=be5f2de">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
 <span>Download lm-2.7.10-arm64-v8a.apk</span>
 </a>
@@ -31,6 +31,7 @@ hide:
 <a href="../downloads/linkmirror-relay-linux-amd64">Relay v2.3.0 · amd64</a>
 <a href="../downloads/linkmirror-relay-linux-arm64">Relay v2.3.0 · arm64</a>
 <a href="../downloads/Trime-Gboard-Pro-v2.5.0-OP13T-User.zip?rev=c5d8308">Trime Gboard Pro v2.5.0</a>
+<a href="https://t.me/+4YnBeslh_7NiYTY1" target="_blank" rel="noopener noreferrer">Telegram Group</a>
 <a href="changelog/" data-lm-changelog="1">Changelog</a>
 </div>
 <div class="lm-metrics-strip">
@@ -189,7 +190,7 @@ hide:
 
 ## Quick Links
 
-- **Latest Android APK (`v2.7.10`, `arm64-v8a`, updated `2026-12-30`)**: <a href="../downloads/lm-2.7.10-arm64-v8a.apk?rev=6573574">Download lm-2.7.10-arm64-v8a.apk</a> · <a href="../downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">ViewHook LSPosed Module v1.2.1</a> · <a href="changelog/" data-lm-changelog="1">Changelog</a>
+- **Latest Android APK (`v2.7.10`, `arm64-v8a`, updated `2026-12-30`)**: <a href="../downloads/lm-2.7.10-arm64-v8a.apk?rev=be5f2de">Download lm-2.7.10-arm64-v8a.apk</a> · <a href="../downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">ViewHook LSPosed Module v1.2.1</a> · <a href="changelog/" data-lm-changelog="1">Changelog</a>
 - **Companion Bundle · Trime Gboard Pro (`v2.5.0`, OnePlus 13T / `arm64-v8a`)**: <a href="../downloads/Trime-Gboard-Pro-v2.5.0-OP13T-User.zip?rev=c5d8308">User ZIP (43.7 MiB)</a> · <a href="../features/trime-gboard-pro/">User Guide (ZH)</a>
 - **Highlights**: 36.1% smaller APK (`11.02 MiB`), upgraded UTF-8 Base64 `StrCodec` (`-559 KB` main DEX strings / `-43 KB` `lm_server.jar`), deduplicated server utilities (`ServerUtils`), and default-off **Server Debug Logs** toggle in Settings → Diagnostics Snapshot.
-- **Contact & Feedback**: `weitaosall@gmail.com`
+- **Community**: <a href="https://t.me/+4YnBeslh_7NiYTY1" target="_blank" rel="noopener noreferrer">Join Telegram Group</a> · `weitaosall@gmail.com`

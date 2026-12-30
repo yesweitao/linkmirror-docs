@@ -139,6 +139,10 @@ extra:
   lm_version: "2.7.10"
   lm_apk_file: "lm-2.7.10-arm64-v8a.apk"
   lm_release_date: "2026-12-30"
+  social:
+    - icon: fontawesome/brands/telegram
+      link: https://t.me/+4YnBeslh_7NiYTY1
+      name: LinkMirror Telegram 群组
 
 extra_css:
   - assets/changelog-modal.css

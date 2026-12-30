@@ -13,6 +13,8 @@
 - **被控端 `lm_server.jar` 去重与调试日志开关（默认关闭）**：
   - 新增 `ServerUtils` 统一收口 `bypassHiddenApiRestrictions`、`getSystemContext` 与 `applyLocalImePolicy` 等重复工具方法，并移除 `UiServer` 未使用的 `--all-displays` 分支；`ServerUtils.java` / `UiServer.java` 排除出主 APK 源码集。
   - 设置页「诊断快照」新增 **「被控端调试日志」** 开关（默认关闭，重连生效）；关闭时不创建 `/data/local/tmp/lm_*.log` 并静默 `System.err`（不影响协议通道），跳过定期日志裁剪与错误尾读；开启后按原有 `lm_*.log` 落盘排障。
+- **社区与文档体验**：
+  - 客户端「关于 LinkMirror」弹窗与文档站（中英文首页、反馈页及全局页脚）新增 **Telegram 群组** 入口；优化文档站移动端首页（`≤600px`）下载按钮与部署中继按钮样式与对称排版。
 
 ## v2.7.9（2026-12-30）
 

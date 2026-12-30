@@ -16,7 +16,7 @@ hide:
 <h1 class="lm-hero-title">手机端全能 <span class="lm-gradient-text">ADB 投屏</span>、SSH 终端与 <span class="lm-gradient-text">AI 自动化</span>控制中心</h1>
 <p class="lm-hero-subtitle">无需 Root 即可低延迟多指触控，内置 Tailscale 免 VPN 专网、WebRTC 跨公网中继与原生 MCP 服务器。将多台手机、Linux 主机、路由器与 Fastboot 硬件统一收口进同一个掌上控制台。</p>
 <div class="lm-cta-row">
-<a class="lm-btn lm-btn-primary" href="downloads/lm-2.7.10-arm64-v8a.apk?rev=6573574">
+<a class="lm-btn lm-btn-primary" href="downloads/lm-2.7.10-arm64-v8a.apk?rev=be5f2de">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
 <span>下载 lm-2.7.10-arm64-v8a.apk</span>
 </a>
@@ -31,6 +31,7 @@ hide:
 <a href="downloads/linkmirror-relay-linux-amd64">中继 v2.3.0 · amd64</a>
 <a href="downloads/linkmirror-relay-linux-arm64">中继 v2.3.0 · arm64</a>
 <a href="downloads/Trime-Gboard-Pro-v2.5.0-OP13T-User.zip?rev=c5d8308">Trime Gboard Pro v2.5.0</a>
+<a href="https://t.me/+4YnBeslh_7NiYTY1" target="_blank" rel="noopener noreferrer">Telegram 群组</a>
 <a href="changelog/" data-lm-changelog="1">版本更新记录</a>
 </div>
 <div class="lm-metrics-strip">
@@ -270,4 +271,4 @@ flowchart LR
 ```
 
 !!! tip "最新版本下载"
-    当前最新生产版本为 **LinkMirror v2.7.6（`arm64-v8a`，更新于 `2026-12-28`）**，可直接从文档站下载 APK：[前往下载与安装](getting-started/install.md) · [查看版本更新记录](changelog.md){ data-lm-changelog="1" }。本次更新上线全机型通用屏幕解锁（预录制手势 + 四档速度调速、九宫格设备级校准与加密 PIN/密码解锁，兼容 ColorOS A14 / Android 17 与中继批处理回放），并增强终端链接/路径点击跳转与备用屏选区复制。
+    当前最新生产版本为 **LinkMirror v2.7.10（`arm64-v8a`，更新于 `2026-12-30`，`11.02 MiB`）**，可直接从文档站下载 APK：[前往下载与安装](getting-started/install.md) · [查看版本更新记录](changelog.md){ data-lm-changelog="1" } · [加入 Telegram 群组](https://t.me/+4YnBeslh_7NiYTY1)。本次更新通过资源裁剪、DEX 压缩与 `StrCodec` UTF-8 Base64 升级将主包瘦身 `36.1%`，合并被控端重复工具并新增默认关闭的「被控端调试日志」开关。

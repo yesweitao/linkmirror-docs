@@ -13,6 +13,8 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 - **Server Deduplication & Default-Off Debug Log Toggle**:
   - Added `ServerUtils` to deduplicate `bypassHiddenApiRestrictions`, `getSystemContext`, and `applyLocalImePolicy`, removed unused `--all-displays` handling from `UiServer`, and excluded `ServerUtils.java` / `UiServer.java` from the main APK source set.
   - Added a **Server Debug Logs** toggle (off by default, takes effect on reconnect) inside Settings → Diagnostics Snapshot; when off, `/data/local/tmp/lm_*.log` files are not created, `System.err` is silenced without affecting protocol streams, and log trimming/tailing are skipped.
+- **Community & Mobile Homepage Polish**:
+  - Added **Telegram Group** links in the Android About dialog and documentation site (ZH/EN home, feedback page, and global footer), and refined the mobile (`≤600px`) hero Download / Deploy Relay button layout and styling.
 
 ## v2.7.9 (2026-12-30)
 
