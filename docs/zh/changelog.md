@@ -4,6 +4,17 @@
 
 ---
 
+## v2.7.8（2026-12-30）
+
+- **远程画面展开稳定性与顶部药丸玻璃态根治**：
+  - 展开/还原改为单帧原子切换顶栏与 `ScrcpyExpandedToolbar`，并让顶部悬浮药丸在纯背景区直接启用 `GraphicsLayer` 模糊、不再在展开瞬间强切 `TextureView`——展开/还原全程走 120Hz `SurfaceView(BLAST)` 直通，彻底根治 Android 16 `Pipeline=Skia (Vulkan)` 下复用旧尺寸 `TextureLayer` 导致画面挂在左上角以及关闭剪贴板后工具条变实底。
+  - `MirrorResetZoomPill` 与弹窗/菜单/布局检查器仍按需原地热切 `TextureView`，兼顾流畅与全站液态玻璃模糊；补齐 `syncChildBounds` 与 `invalidateOutline()`。
+- **终端控制台稳定性、卡片对齐、字号记忆与块/框线精确渲染**：
+  - 补齐 `DEC Mode 2026` 同步输出、`CSI 2J/3J` 与 `?1048` 修正、`SIGWINCH` 重绘冻结窗口，并在主屏仅高度变化时跳过 `SIGWINCH`；修复 `SSH`/`ADB`/`LocalPTY` 去重与 `32KB` SSH 读缓冲，彻底解决全屏展开/收起及弹出输入法导致 CLI 会话整页重载滚动。
+  - 分栏终端外卡与底部文件卡片严格对齐（`metrics.pageHorizontalPadding`），内框全宽贴合外卡并保留圆角，文字留 `4.dp` 安全边距；全屏保持同字符列宽（`pageHorizontalPadding + 4.dp`），维持零重载。
+  - 新增终端字号持久化（`key_terminal_font_size_sp`，`7f..20f`），在 `AndroidView.factory` 挂载前恢复，修复展开文件卡片后字号重置。
+  - Unicode 块元素与制表框线（`0x2500..0x259F`）改为精确 1-cell 槽位绘制，并对 `░/▒/▓` 灰块像素边界取整，消除回退字体偏宽导致额度进度条右偏及 `0.5px` 叠色竖纹；快捷键管理弹窗改为自适应高度去除多余底部留白。
+
 ## v2.7.7（2026-12-29）
 
 - **远程渲染默认 `SurfaceView` + 弹层热切 `TextureView` 与多场景返前台黑屏根治**：

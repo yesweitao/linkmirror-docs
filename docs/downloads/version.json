@@ -1,11 +1,11 @@
 {
-  "version": "2.7.7",
-  "versionCode": 280,
-  "releaseDate": "2026-12-29",
-  "apkFile": "lm-2.7.7-arm64-v8a.apk",
-  "apkUrl": "https://020892.xyz/downloads/lm-2.7.7-arm64-v8a.apk?rev=b3e3385",
-  "sizeBytes": 16399668,
-  "sha256": "b3e3385bda9078370435c54df4f184c2b5854a57178ac8bd07b594e395c7a887",
-  "changelog": "1）远程渲染与多场景稳定性修复：默认使用零拷贝 SurfaceView 并在弹窗/底部弹层/菜单/布局检查器打开期间原地热切预热 TextureView，兼顾极致流畅与纯进程内 GraphicsLayer 液态玻璃模糊；移除远程页底部导航栏实底污染；修复跨页面切后台返前台黑屏（防备用 TextureView 污染槽位 + 回放缓存 SPS/PPS/IDR 秒填首帧）。2）虚拟屏关键缺陷修复：跳过无变化的 cmd=12 空热重建（根治静态应用如「系统设置」永久零帧黑屏），补齐 cmd=11/cmd=13 未就绪暂存队列与关键帧强制注入，防止回切虚拟屏自套娃本机应用。3）后台小窗与静谧微晶 UI 打磨：支持全页面切后台触发小窗（防通知栏与上层遮挡误触）并在非远程页秒出画面；修复顶部「...」菜单二次点击不收起；顶部药丸改为轻透磨砂质感；统一主/危险按钮、开关轨道、布局拾取按钮及音频/解锁控制条玻璃底色；精简远程待机空状态与连接页四按钮栏；中继服务参数改为显式手动保存并限制占位提示单行省略。",
-  "changelogEn": "1) Remote rendering & multi-tab stability: defaulted to zero-copy SurfaceView with in-place hot-swap to a pre-warmed TextureView while overlays/sheets/menus/inspector are open, preserving crisp GraphicsLayer liquid glass blur; removed solid-background pollution on the remote tab nav bar; fixed black screen when returning from background on any tab via standby TextureView isolation and cached SPS/PPS/IDR keyframe replay. 2) Virtual display fixes: skipped no-op cmd=12 encoder rebuilds that permanently stalled static apps like Settings at 0 frames, queued cmd=11/cmd=13 commands arriving before LMVD readiness, forced IDR injection on static VD activation, and prevented LinkMirror self-nesting on VD switch-back. 3) Background floating window & Calm Microcrystal polish: enabled auto-floating from all tabs with stricter true-background guards against notification shade triggers, instant video restore via cached keyframe replay, fixed second-tap close on the overflow menu, translucent frosted capsule fallback, cohesive translucent glass primary/danger buttons, switches, picker button, audio/unlock strips, cleaner standby empty state, symmetric 4-button ADB bar, single-line ellipsized Relay URL placeholder, and explicit manual Save/Discard for Relay settings."
+  "version": "2.7.8",
+  "versionCode": 281,
+  "releaseDate": "2026-12-30",
+  "apkFile": "lm-2.7.8-arm64-v8a.apk",
+  "apkUrl": "https://020892.xyz/downloads/lm-2.7.8-arm64-v8a.apk?rev=b8b270d",
+  "sizeBytes": 16403764,
+  "sha256": "b8b270d53ab5a189346b7721810c4b71d43744dfd1220ac4e46a2fb66db99ecf",
+  "changelog": "1）远程画面展开稳定性与顶部工具条玻璃态修复：展开/还原改为单帧原子切换顶栏并保留 120Hz SurfaceView 直通（顶部悬浮药丸直接启用 GraphicsLayer 模糊），根除 Android 16 Skia Vulkan 下 TextureView 复用旧尺寸 TextureLayer 导致画面挂在左上角以及关闭剪贴板后工具条变实底；放大与弹窗场景继续按需热切 TextureView。2）终端控制台稳定性、排版与渲染升级：合入 DEC Mode 2026 同步输出、CSI 2J/3J 与 ?1048 修正及主屏仅高度变化跳过 SIGWINCH，解决全屏展开/收起及弹出输入法导致 CLI 会话整页重载滚动；对齐分栏外卡与底部文件卡片宽度，内框满宽带圆角且与全屏保持同列宽；新增终端字号持久化（key_terminal_font_size_sp），修复展开文件卡片后字号重置；按精确 1-cell 槽位绘制 Unicode 块与制表框线（消除回退字体偏宽及灰块 0.5px 叠色竖纹）；快捷键管理弹窗改为自适应高度去除多余留白。",
+  "changelogEn": "1) Mirror expand stability & toolbar glass fix: switched header/expanded toolbar atomically in a single frame while keeping 120Hz SurfaceView active (expanded pill enables GraphicsLayer blur directly over background), eliminating the Android 16 Skia Vulkan stale TextureLayer top-left offset bug and solid-background flash after closing clipboard; zoom pill and overlays continue hot-swapping TextureView on demand. 2) Terminal stability, layout & glyph rendering: added DEC Mode 2026 synchronized output, fixed CSI 2J/3J and ?1048, and skipped main-screen height-only SIGWINCH to prevent CLI full-session reloads on expand/restore and IME toggle; aligned the split terminal outer card with the bottom file drawer card while keeping a full-width rounded inner canvas matched to fullscreen column width; persisted terminal font size across drawer expand/restore and restarts; rendered Unicode block/box glyphs in exact 1-cell slots with pixel-snapped shade blocks (fixing progress bar overflow and 0.5px overlap seams); removed excess bottom blank space in the shortcut dialog."
 }

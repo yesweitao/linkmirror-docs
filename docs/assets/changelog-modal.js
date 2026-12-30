@@ -3,15 +3,24 @@
   var DATA = {
     zh: {
       title: "版本更新记录",
-      latest: "最新 v2.7.7",
+      latest: "最新 v2.7.8",
       fullLabel: "查看完整更新日志 →",
       hint: "按 Esc 或点击遮罩关闭",
       closeLabel: "关闭",
       entries: [
         {
+          version: "v2.7.8",
+          date: "2026-12-30",
+          latest: true,
+          items: [
+            "展开/还原改为单帧原子切换顶栏并保持 120Hz SurfaceView 直通（顶部药丸直接启用 GraphicsLayer 模糊），根除 Android 16 Skia Vulkan 下画面挂左上角及关剪贴板变实底；放大/弹窗按需热切 TextureView。",
+            "补齐 DEC Mode 2026 同步输出、CSI 2J/3J 与 ?1048 修正及主屏仅高度变化跳过 SIGWINCH，彻底解决展开/收起和弹键盘导致 CLI 会话整页重载。",
+            "分栏终端外卡对齐底部文件卡片（内框满宽带圆角、全屏同列宽）；持久化终端字号修复展开文件卡片后重置；1-cell 精确绘制块/框线修复额度进度条右偏与灰块竖纹；快捷键弹窗高度自适应。",
+          ],
+        },
+        {
           version: "v2.7.7",
           date: "2026-12-29",
-          latest: true,
           items: [
             "默认回归零拷贝 SurfaceView，弹层/菜单/检查器打开期间原地热切预热 TextureView 保留 GraphicsLayer 液态玻璃模糊；移除远程页底栏实底污染；修复全页面切后台返前台黑屏。",
             "虚拟屏跳过空 cmd=12 热重建根治静态应用（如「系统设置」）零帧黑屏，补齐 cmd=11/13 暂存队列、静态应用强制 IDR 与防自身包套娃。",
@@ -196,15 +205,24 @@
     },
     en: {
       title: "Release Changelog",
-      latest: "Latest v2.7.7",
+      latest: "Latest v2.7.8",
       fullLabel: "View full changelog →",
       hint: "Press Esc or click backdrop to close",
       closeLabel: "Close",
       entries: [
         {
+          version: "v2.7.8",
+          date: "2026-12-30",
+          latest: true,
+          items: [
+            "Switched mirror header/toolbar atomically while keeping 120Hz SurfaceView active (direct GraphicsLayer blur on expanded pill), fixing Android 16 Skia Vulkan top-left offset and solid-bar flash after closing clipboard; overlays/zoom keep on-demand TextureView hot-swap.",
+            "Added DEC Mode 2026 sync output, CSI 2J/3J and ?1048 fixes, and main-screen height-only SIGWINCH skipping to eliminate CLI full-session reloads on expand/restore and IME toggle.",
+            "Aligned split terminal outer card with file drawer card (full-width rounded inner canvas, matching fullscreen column width); persisted terminal font size across drawer toggles; fixed block/box glyph progress bar overflow and 0.5px shade seams; tightened shortcut dialog height.",
+          ],
+        },
+        {
           version: "v2.7.7",
           date: "2026-12-29",
-          latest: true,
           items: [
             "Defaulted to zero-copy SurfaceView with in-place hot-swap to pre-warmed TextureView while overlays open to keep GraphicsLayer liquid glass blur; fixed remote nav bar transparency and multi-tab background return black screens.",
             "Skipped no-op cmd=12 rebuilds causing permanent 0-frame stalls on static virtual display apps like Settings, queued pre-LMVD cmd=11/13 ops, forced IDR on static VD launch, and blocked self-nesting.",

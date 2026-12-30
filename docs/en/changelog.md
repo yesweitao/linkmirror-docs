@@ -4,6 +4,17 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 
 ---
 
+## v2.7.8 (2026-12-30)
+
+- **Mirror Expand Stability & Expanded Toolbar Glass Fix**:
+  - Replaced mismatched `AnimatedVisibility` vertical shrink/expand animations with a single-frame atomic swap between header card and `ScrcpyExpandedToolbar`; enabled `GraphicsLayer` blur directly on the toolbar over the background strip without forcing a `SurfaceView → TextureView` swap on expand, keeping 120Hz `SurfaceView(BLAST)` active and eliminating the Android 16 `Skia (Vulkan)` stale `TextureLayer` top-left offset bug and solid-background flicker after closing clipboard.
+  - Kept on-demand `TextureView` hot-swap for `MirrorResetZoomPill` (when zoomed in) and overlays/sheets/inspector, plus `syncChildBounds` and `invalidateOutline()`.
+- **Terminal Stability, Card Alignment, Font Persistence & Block/Box Glyphs**:
+  - Added `DEC Mode 2026` synchronized output, fixed `CSI 2J/3J` and `?1048`, added `SIGWINCH` redraw freeze, skipped height-only `SIGWINCH` on main screen, deduplicated `resizePty` across `SSH`/`ADB`/`LocalPTY`, and raised the SSH read buffer to `32KB`, preventing CLI full-session reloads on expand/restore and IME toggle.
+  - Aligned the split terminal outer card with the bottom file drawer card (`metrics.pageHorizontalPadding`) while keeping a full-width rounded inner canvas (`4.dp` safe text margin) and matching fullscreen column width (`pageHorizontalPadding + 4.dp`).
+  - Persisted terminal font size (`key_terminal_font_size_sp`, `7f..20f`) and restored it before first layout in `AndroidView.factory`, preventing resets when expanding the file drawer.
+  - Rendered Unicode block/box-drawing glyphs (`0x2500..0x259F`) in exact 1-cell slots with rounded pixel boundaries for shade blocks (`░/▒/▓`), fixing quota progress bar overflow and `0.5px` overlap seams; changed the shortcut dialog to wrap height cleanly.
+
 ## v2.7.7 (2026-12-29)
 
 - **Default `SurfaceView` with On-Demand `TextureView` Hot-Swap & Multi-Tab Black-Screen Fix**:
