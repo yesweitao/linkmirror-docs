@@ -6,6 +6,9 @@
 
 ## v2.7.11（2026-12-31）
 
+- **修复 USB 有线投屏卡顿与吞吐锁死（优先走本地 `TCP:27600` 绕开 PTY）**：
+  - 部分 Android 14 机型 `adbd`（`CMD_CNXN` 未声明 `features=` 时）仍为 `exec:` 分配 `/dev/pts/N`，`n_tty_write` 会将 `22KB` 视频写入切碎成 `~1.87KB/包` 的 `A_WRTE`，叠加 USB 逐包 `A_OKAY` 异步往返将吞吐压死在 `~5 Mbps`，引发 `612~1,836ms` 发送阻塞与 `q_cleared=7~56` 大量丢帧。
+  - `ScrcpyManager` 现令 USB 链路优先直连 `ScreenServer` 本地 `127.0.0.1:27600`（`openTcpStream(27600)`，`exec:` 仅作回落）并补齐取消/世代守卫；实测 `1088×2432@60fps / 16Mbps + 音频` 建连 `7ms`、`峰值flush` 由 `1,836ms` 降至 `7~10ms`、10s 吞吐最高 `35.2MB`、`q_cleared` 与 `discardFps` 均归零（同时保留 USB 零 `future-timestamp` 红线）。
 - **修复 USB OTG 拔线后 CPU 100% 空转与 USB FD 泄漏**：
   - `UsbAdbTransport` 的 `UsbBulkInReader` 在拔线 `usbdevfs` 返回 `POLLERR/POLLHUP` 时，`requestWait(500ms)` 会 0ms 返回 `null`；现新增连续快速 `null`（3 次 `<50ms`）与快速超时（5 次 `<20ms`）熔断退出并自动调用 `close()` 释放句柄，fallback `bulkTransfer` 同步补齐连续 5 次快速失败熔断；`close()` 改用 `AtomicBoolean` 幂等保护。
   - `AdbConnection` 接收线程退场 `finally` 与 `AdbSessionManager.handleDeviceDisconnected()` 补齐 `transport/connection/fastbootDriver.close()`，`connectToUsbDevice()` 补齐挂起句柄跟踪与建链中途拔线中断检查，根除 `/dev/bus/usb` FD 残留。

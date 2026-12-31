@@ -16,7 +16,7 @@ hide:
 <h1 class="lm-hero-title">手机端全能 <span class="lm-gradient-text">ADB 投屏</span>、SSH 终端与 <span class="lm-gradient-text">AI 自动化</span>控制中心</h1>
 <p class="lm-hero-subtitle">无需 Root 即可低延迟多指触控，内置 Tailscale 免 VPN 专网、WebRTC 跨公网中继与原生 MCP 服务器。将多台手机、Linux 主机、路由器与 Fastboot 硬件统一收口进同一个掌上控制台。</p>
 <div class="lm-cta-row">
-<a class="lm-btn lm-btn-primary" href="downloads/lm-2.7.11-arm64-v8a.apk?rev=c98ec89">
+<a class="lm-btn lm-btn-primary" href="downloads/lm-2.7.11-arm64-v8a.apk?rev=ecd29fe">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
 <span>下载 lm-2.7.11-arm64-v8a.apk</span>
 </a>
@@ -271,4 +271,4 @@ flowchart LR
 ```
 
 !!! tip "最新版本下载"
-    当前最新生产版本为 **LinkMirror v2.7.11（`arm64-v8a`，更新于 `2026-12-31`，`11.02 MiB`）**，可直接从文档站下载 APK：[前往下载与安装](getting-started/install.md) · [查看版本更新记录](changelog.md){ data-lm-changelog="1" } · [加入 Telegram 群组](https://t.me/+4YnBeslh_7NiYTY1)。本次更新修复 USB OTG 拔线 100% CPU 空转与 FD 泄漏、加固 Fastboot 原生驱动与 MCP `executeLine` 路由，并新增 `lm_server.jar` gzip 原子推送与 `250ms` USB 追帧水箱。
+    当前最新生产版本为 **LinkMirror v2.7.11（`arm64-v8a`，更新于 `2026-12-31`，`11.02 MiB`）**，可直接从文档站下载 APK：[前往下载与安装](getting-started/install.md) · [查看版本更新记录](changelog.md){ data-lm-changelog="1" } · [加入 Telegram 群组](https://t.me/+4YnBeslh_7NiYTY1)。本次更新修复 USB 有线投屏卡顿（优先 `TCP:27600` 绕开 PTY）、USB OTG 拔线 100% CPU 空转与 FD 泄漏、加固 Fastboot 原生驱动与 MCP `executeLine` 路由，并新增 `lm_server.jar` gzip 原子推送与 `250ms` USB 追帧水箱。

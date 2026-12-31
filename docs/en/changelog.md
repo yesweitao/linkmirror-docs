@@ -6,6 +6,9 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 
 ## v2.7.11 (2026-12-31)
 
+- **Fixed USB Wired Streaming Stutter (Prefer Local `TCP:27600` Over `exec:` PTY)**:
+  - On some Android 14 `adbd` builds (when `CMD_CNXN` advertises no `features=`), `exec:` still allocates `/dev/pts/N`, where `n_tty_write` slices `22KB` video writes into `~1.87KB` `A_WRTE` chunks; combined with per-packet async USB `A_OKAY` round-trips, throughput collapsed to `~5 Mbps` with `612–1,836ms` sender stalls and `q_cleared=7–56` frame drops.
+  - `ScrcpyManager` now connects USB streams directly to `ScreenServer` on `127.0.0.1:27600` (`openTcpStream(27600)`, keeping `exec:` as fallback) with lifecycle/generation guards. At `1088×2432@60fps / 16Mbps + audio`, connection takes `7ms`, peak flush drops from `1,836ms` to `7–10ms`, 10s throughput reaches `35.2MB`, and both `q_cleared` and `discardFps` drop to `0` (preserving the USB zero future-timestamp redline).
 - **Fixed USB OTG Unplug 100% CPU Spin & USB FD Leaks**:
   - After unplugging, `usbdevfs` returns `POLLERR/POLLHUP` causing `requestWait(500ms)` to return `null` in 0ms; added consecutive fast-null (3× `<50ms`) and fast-timeout (5× `<20ms`) circuit breakers with automatic `close()` in `UsbBulkInReader`, plus matching 5× fast-error protection in fallback `bulkTransfer` and `AtomicBoolean` idempotency for `UsbAdbTransport.close()`.
   - Ensured `transport/connection/fastbootDriver.close()` runs in `AdbConnection`'s receiver `finally` block and `AdbSessionManager.handleDeviceDisconnected()`, and tracked pending USB transports across mid-handshake detach in `connectToUsbDevice()`.

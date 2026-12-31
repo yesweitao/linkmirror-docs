@@ -13,6 +13,7 @@
           date: "2026-12-31",
           latest: true,
           items: [
+            "修复 USB 有线投屏卡顿（优先走本地 TCP:27600 绕开 adbd PTY 分片），实测 1080p@16M+音频 峰值 flush 从 1,836ms 降至 7~10ms、吞吐最高 35.2MB/10s、q_cleared 与 discardFps 均归零。",
             "修复 USB OTG 拔线后 UsbBulkInReader 100% CPU 空转与 USB FD 泄漏，补齐接收线程退场/断连句柄回收及建链中途拔线中断检查。",
             "修复 Fastboot 驱动 16KB 分片完整写出、DATA 前容忍 INFO/TEXT、TEXT 前缀与 close() 顺序；USB 授权超时放宽至 30s，MCP fastboot 切换 executeLine 支持 devices 与断电容错。",
             "lm_server.jar 改为 gzip 压缩推送与原子解包校验（~120KB，-48.1%），USB 追帧水箱从 800ms 收紧至 250ms；保留 Conscrypt 2.7.0 保障 Android 9–11 无线配对可用。",
@@ -242,6 +243,7 @@
           date: "2026-12-31",
           latest: true,
           items: [
+            "Fixed USB wired streaming stutter by preferring local TCP:27600 over exec: PTY; at 1080p@16M+audio, peak flush fell from 1,836ms to 7-10ms, 10s throughput hit 35.2MB, and q_cleared/discardFps dropped to 0.",
             "Fixed USB OTG unplug 100% CPU spin in UsbBulkInReader and USB FD leaks by adding fast-null/error circuit breakers, closing handles on receiver exit/disconnect, and guarding mid-handshake detach.",
             "Hardened Fastboot driver (16KB full-write loop, INFO/TEXT before DATA, TEXT prefix, close() ordering), widened USB permission timeout to 30s, and routed MCP fastboot through executeLine.",
             "Added gzip lm_server.jar push with atomic unpack (~120KB, -48.1%), tightened USB lag fuse from 800ms to 250ms, and retained Conscrypt 2.7.0 for reliable Android 9–11 wireless pairing.",
