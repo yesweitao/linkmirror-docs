@@ -4,6 +4,21 @@
 
 ---
 
+## v2.7.11（2026-12-31）
+
+- **修复 USB OTG 拔线后 CPU 100% 空转与 USB FD 泄漏**：
+  - `UsbAdbTransport` 的 `UsbBulkInReader` 在拔线 `usbdevfs` 返回 `POLLERR/POLLHUP` 时，`requestWait(500ms)` 会 0ms 返回 `null`；现新增连续快速 `null`（3 次 `<50ms`）与快速超时（5 次 `<20ms`）熔断退出并自动调用 `close()` 释放句柄，fallback `bulkTransfer` 同步补齐连续 5 次快速失败熔断；`close()` 改用 `AtomicBoolean` 幂等保护。
+  - `AdbConnection` 接收线程退场 `finally` 与 `AdbSessionManager.handleDeviceDisconnected()` 补齐 `transport/connection/fastbootDriver.close()`，`connectToUsbDevice()` 补齐挂起句柄跟踪与建链中途拔线中断检查，根除 `/dev/bus/usb` FD 残留。
+- **修复 Fastboot 原生驱动与授权体验（首次真机全只读与重启闭环验收）**：
+  - `FastbootDriver.downloadStream()` 改为 Linux `usbfs` `16KB` 分片循环写完（修复短写丢字节与 `bulkSent == 0` 死循环隐患），等待 `DATA` 握手期间容忍 `INFO/TEXT` 帧；全局补齐 `TEXT` 4 字节前缀；`close()` 修正为先 `releaseInterface` 再 `connection.close()` 并加幂等保护。
+  - `UsbDeviceManager.requestPermission()` 超时放宽至 `30s` 并在超时前复查 `hasPermission()`，兼容系统双弹窗确认避免误报授权被拒绝。
+  - `McpAdbGateway.fastboot()` 切换至 `driver.executeLine(command)`，完整支持 `devices`、`reboot` 断电容错与高危分区守卫。
+- **被控端 `lm_server.jar` 推送加速与 USB 低延迟收紧**：
+  - `RemoteTouchEngine.pushServerJar()` 与 `RemoteUiEngine` 复用 gzip 压缩推送 + 单次原子解包与 SHA-256 校验（失败自动回退直推），精简被控端纯诊断日志文本（`lm_server.jar` 原始体积降至 `230,128 B`，实际推送约 `119.5 KB`，`-48.1%`）。
+  - `ScrcpyManager` USB 追帧水箱阈值由 `800ms` 收紧至 `250ms`（保底 `384KB * burstScale`）。
+- **Android 9–11 无线配对兼容性确认**：
+  - 经 Android 11（API 30）真机应用进程实测，系统 `com.android.org.conscrypt.Conscrypt.exportKeyingMaterial` 处于 `hiddenapi blacklist` 无法通过常规反射调用，故继续保留内置 `Conscrypt 2.7.0`（`11.02 MiB`）以确保 Android 9–11 客户端发起无线配对 100% 可用。
+
 ## v2.7.10（2026-12-30）
 
 - **安装包与被控端显著瘦身（`18.08 MB → 11.55 MB`，`-36.1%`）**：

@@ -4,6 +4,21 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 
 ---
 
+## v2.7.11 (2026-12-31)
+
+- **Fixed USB OTG Unplug 100% CPU Spin & USB FD Leaks**:
+  - After unplugging, `usbdevfs` returns `POLLERR/POLLHUP` causing `requestWait(500ms)` to return `null` in 0ms; added consecutive fast-null (3× `<50ms`) and fast-timeout (5× `<20ms`) circuit breakers with automatic `close()` in `UsbBulkInReader`, plus matching 5× fast-error protection in fallback `bulkTransfer` and `AtomicBoolean` idempotency for `UsbAdbTransport.close()`.
+  - Ensured `transport/connection/fastbootDriver.close()` runs in `AdbConnection`'s receiver `finally` block and `AdbSessionManager.handleDeviceDisconnected()`, and tracked pending USB transports across mid-handshake detach in `connectToUsbDevice()`.
+- **Hardened Fastboot Driver & USB Authorization (Verified on Real Hardware)**:
+  - Updated `FastbootDriver.downloadStream()` to write in `16KB` `usbfs`-safe chunks with a full-write offset loop (preventing silent short-write corruption and 0-byte infinite loops), tolerate `INFO/TEXT` frames before `DATA`, added `TEXT` 4-byte prefix handling globally, and fixed `close()` to call `releaseInterface()` before `connection.close()`.
+  - Widened `UsbDeviceManager.requestPermission()` timeout to `30s` with a `hasPermission()` check before reporting timeout, accommodating two-step system USB prompts.
+  - Switched `McpAdbGateway.fastboot()` to `driver.executeLine(command)` so `devices`, `reboot` power-cut tolerance, and critical-partition guards work consistently via MCP.
+- **Faster `lm_server.jar` Push & Tighter USB Latency Cap**:
+  - Added gzip-compressed server jar push with atomic POSIX unpack, SHA-256 verification, and direct-push fallback (shared by `RemoteTouchEngine` and `RemoteUiEngine`), and compacted pure diagnostic log strings (`lm_server.jar`: `230,128 B` raw / `~119.5 KB` gzip wire push, `-48.1%`).
+  - Tightened `ScrcpyManager` USB lag fuse from `800ms` to `250ms` (`384KB * burstScale` floor).
+- **Android 9–11 Wireless Pairing Compatibility**:
+  - Verified on Android 11 (API 30) that `com.android.org.conscrypt.Conscrypt.exportKeyingMaterial` is blocked by ART `hiddenapi` blacklist for normal app reflection, so bundled `Conscrypt 2.7.0` (`11.02 MiB` APK) is retained to keep Android 9–11 client-side wireless pairing reliable.
+
 ## v2.7.10 (2026-12-30)
 
 - **Major APK & Server Jar Size Reduction (`18.08 MB → 11.55 MB`, `-36.1%`)**:

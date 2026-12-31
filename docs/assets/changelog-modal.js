@@ -3,15 +3,24 @@
   var DATA = {
     zh: {
       title: "版本更新记录",
-      latest: "最新 v2.7.10",
+      latest: "最新 v2.7.11",
       fullLabel: "查看完整更新日志 →",
       hint: "按 Esc 或点击遮罩关闭",
       closeLabel: "关闭",
       entries: [
         {
+          version: "v2.7.11",
+          date: "2026-12-31",
+          latest: true,
+          items: [
+            "修复 USB OTG 拔线后 UsbBulkInReader 100% CPU 空转与 USB FD 泄漏，补齐接收线程退场/断连句柄回收及建链中途拔线中断检查。",
+            "修复 Fastboot 驱动 16KB 分片完整写出、DATA 前容忍 INFO/TEXT、TEXT 前缀与 close() 顺序；USB 授权超时放宽至 30s，MCP fastboot 切换 executeLine 支持 devices 与断电容错。",
+            "lm_server.jar 改为 gzip 压缩推送与原子解包校验（~120KB，-48.1%），USB 追帧水箱从 800ms 收紧至 250ms；保留 Conscrypt 2.7.0 保障 Android 9–11 无线配对可用。",
+          ],
+        },
+        {
           version: "v2.7.10",
           date: "2026-12-30",
-          latest: true,
           items: [
             "APK 体积由 18.08MB 降至 11.55MB（-36.1%）：剔除无用 BouncyCastle 属性表并启用 classes.dex 压缩打包（原生库仍保持 16KB 页对齐）。",
             "StrCodec 三端同步升级为种子派生 16B XOR + 64 字符 Base64 over UTF-8，主 DEX 字符串区下降 559KB，lm_server.jar 原始体积下降 43KB。",
@@ -223,15 +232,24 @@
     },
     en: {
       title: "Release Changelog",
-      latest: "Latest v2.7.10",
+      latest: "Latest v2.7.11",
       fullLabel: "View full changelog →",
       hint: "Press Esc or click backdrop to close",
       closeLabel: "Close",
       entries: [
         {
+          version: "v2.7.11",
+          date: "2026-12-31",
+          latest: true,
+          items: [
+            "Fixed USB OTG unplug 100% CPU spin in UsbBulkInReader and USB FD leaks by adding fast-null/error circuit breakers, closing handles on receiver exit/disconnect, and guarding mid-handshake detach.",
+            "Hardened Fastboot driver (16KB full-write loop, INFO/TEXT before DATA, TEXT prefix, close() ordering), widened USB permission timeout to 30s, and routed MCP fastboot through executeLine.",
+            "Added gzip lm_server.jar push with atomic unpack (~120KB, -48.1%), tightened USB lag fuse from 800ms to 250ms, and retained Conscrypt 2.7.0 for reliable Android 9–11 wireless pairing.",
+          ],
+        },
+        {
           version: "v2.7.10",
           date: "2026-12-30",
-          latest: true,
           items: [
             "Shrank APK from 18.08MB to 11.55MB (-36.1%) by excluding unused BouncyCastle property tables and enabling compressed classes.dex packaging (16KB .so alignment preserved).",
             "Upgraded StrCodec across build/app/server to seed-derived 16B XOR + 64-char Base64 over UTF-8, cutting main DEX strings by 559KB and raw lm_server.jar by 43KB.",

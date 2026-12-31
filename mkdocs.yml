@@ -136,9 +136,9 @@ hooks:
 
 extra:
   generator: false
-  lm_version: "2.7.10"
-  lm_apk_file: "lm-2.7.10-arm64-v8a.apk"
-  lm_release_date: "2026-12-30"
+  lm_version: "2.7.11"
+  lm_apk_file: "lm-2.7.11-arm64-v8a.apk"
+  lm_release_date: "2026-12-31"
   social:
     - icon: fontawesome/brands/telegram
       link: https://t.me/+4YnBeslh_7NiYTY1

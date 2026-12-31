@@ -1,11 +1,11 @@
 {
-  "version": "2.7.10",
-  "versionCode": 283,
-  "releaseDate": "2026-12-30",
-  "apkFile": "lm-2.7.10-arm64-v8a.apk",
-  "apkUrl": "https://020892.xyz/downloads/lm-2.7.10-arm64-v8a.apk?rev=be5f2de",
+  "version": "2.7.11",
+  "versionCode": 284,
+  "releaseDate": "2026-12-31",
+  "apkFile": "lm-2.7.11-arm64-v8a.apk",
+  "apkUrl": "https://020892.xyz/downloads/lm-2.7.11-arm64-v8a.apk?rev=c98ec89",
   "sizeBytes": 11554153,
-  "sha256": "be5f2deebc627b21498731295d22e3eada7ef4553eeb9b1aa60ed745e795fcea",
-  "changelog": "1）APK 与被控端显著瘦身（18.08MB → 11.55MB，-36.1%）：剔除 smbj 携带的无用 BouncyCastle PQC/x509 属性表（-1.23MB），启用 classes.dex 压缩打包并保持原生库 16KB 页对齐（-5.28MB）；StrCodec 三端同步升级为种子派生 16B XOR + 64 字符洗牌 Base64 over UTF-8，主 classes.dex 字符串区下降 559KB（-30.5%），lm_server.jar 原始体积下降 43KB（279KB → 236KB）。2）被控端 lm_server.jar 去重与日志默认静默开关：抽离 ServerUtils 合并 Hidden API 豁免、SystemContext 与本地 IME 策略等重复反射工具并移除冗余参数；设置页「诊断快照」新增「被控端调试日志」开关（默认关闭），未开启时不生成 lm_*.log，开启后重连生效便于排障。3）「关于」弹窗新增 Telegram 群组入口。",
-  "changelogEn": "1) Major APK & server jar size reduction (18.08MB → 11.55MB, -36.1%): excluded unused BouncyCastle PQC/x509 property tables bundled by smbj (-1.23MB) and enabled legacy compressed classes.dex packaging while keeping .so libraries 16KB page-aligned (-5.28MB); upgraded StrCodec across build/app/server to seed-derived 16B XOR + shuffled 64-char Base64 over UTF-8, cutting main classes.dex string data by 559KB (-30.5%) and raw lm_server.jar by 43KB (279KB → 236KB). 2) Server cleanup & default-off debug log toggle: deduplicated Hidden API exemption, SystemContext, and local IME policy into ServerUtils and removed unused --all-displays handling; added a \"Server Debug Logs\" toggle (off by default) inside Settings → Diagnostics Snapshot so lm_*.log files are not created unless explicitly enabled. 3) Added a Telegram Group link in the About dialog."
+  "sha256": "c98ec895da777d1af165e1b537f231e157c88576b78c915e4d56fa6c9f2ef56a",
+  "changelog": "1）修复 USB OTG 拔线后 UsbBulkInReader 100% CPU 空转与 USB FD 泄漏：针对拔线 POLLERR/POLLHUP 下 requestWait/bulkTransfer 0ms 异常返回增加连续熔断退出与自动关闭释放；在 AdbConnection 接收线程退场与 handleDeviceDisconnected 中补齐底层句柄回收，并拦截建链中途拔线竞态。2）修复 Fastboot 原生驱动与授权链路：downloadStream 改为 Linux usbfs 16KB 分片完整写出循环（修复短写丢字节与 0 字节死循环隐患），等待 DATA 握手允许跳过 INFO/TEXT 行，补齐 TEXT 响应前缀并修正 close() 先释放接口再关句柄顺序；USB 授权超时放宽至 30s 并在超时前复查 hasPermission 适配系统双弹窗；MCP fastboot 接口统一走 executeLine 支持 devices 与断电容错。3）优化被控端 lm_server.jar 推送与体积，收紧 USB 低延迟追帧阈值（800ms → 250ms）：远端推送改为 gzip 压缩传输与原子解包校验（失败自动回退直推），精简被控端诊断日志字面量（lm_server.jar 降至 230KB / 推送流量约 120KB）。4）保留完整 Conscrypt 2.7.0 以确保 Android 9–11 客户端发起无线配对的 TLS 1.3 密钥导出兼容性。",
+  "changelogEn": "1) Fixed 100% CPU spin & USB FD leaks after USB OTG unplug: added consecutive fast-null/error circuit breakers and automatic close() in UsbBulkInReader/fallback bulkTransfer, ensured transport/connection/fastbootDriver closure on receiver exit and handleDeviceDisconnected, and guarded connectToUsbDevice against mid-handshake detach. 2) Hardened Fastboot driver & USB authorization: split downloadStream writes into 16KB usbfs chunks with full-write looping (preventing silent short-write corruption and 0-byte loops), allowed INFO/TEXT packets before DATA, added TEXT prefix support, fixed close() ordering (releaseInterface before close()), widened USB permission timeout to 30s with hasPermission re-check for two-step system prompts, and routed MCP fastboot through executeLine for devices/reboot handling. 3) Faster lm_server.jar deployment & tighter USB latency cap: added gzip push with atomic unpack and SHA-256 check (direct-push fallback), compacted diagnostic log literals (230KB raw / ~120KB gzip push), and tightened USB lag fuse from 800ms to 250ms. 4) Retained bundled Conscrypt 2.7.0 to preserve reliable Android 9–11 client-side wireless pairing TLS 1.3 key export."
 }
