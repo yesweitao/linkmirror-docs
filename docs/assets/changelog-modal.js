@@ -15,7 +15,7 @@
           items: [
             "集成 Shizuku / Sui Binder IPC 本机特权执行层（三期全闭环）：独立 UserService 接管文件/应用/日志/MCP(LOCAL)/布局检查器，支持双向管道 UiServer、流式截屏与零残留流式安装，并直调系统 Binder 加速包列表、强停与权限补授。",
             "新增纯 Kotlin 压缩包查看器（ZIP/TAR/TAR.GZ 分段浏览与包内编辑回写）、通用缩放图片预览、解压创建子文件夹选项及高速删除。",
-            "展开双栏文件管理器新增焦点感知手势返回（系统返回键与栏内右滑仅作用于当前焦点栏，退至根目录自动收起）。",
+            "展开双栏文件管理器新增焦点感知手势返回，并修复右栏空提示重叠与 Shizuku/Root 下系统目录无法进入（统一走 LocalPrivilegedExecutor）。",
           ],
         },
         {
@@ -254,7 +254,7 @@
           items: [
             "Full Shizuku / Sui Binder IPC local privileged backend (Phases 1–3): isolated UserService powering files, apps, Logcat, MCP(LOCAL), and layout inspector with execDuplex UiServer, streaming screencap/install, and direct system Binder calls.",
             "Added pure-Kotlin ZIP/TAR/TAR.GZ archive viewer with atomic in-place editing, shared zoomable image preview, extract-to-subfolder toggle, and faster multi-protocol deletion.",
-            "Added focused gesture-back navigation for expanded dual-pane file bridge (system Back and right-swipe affect only the focused pane and collapse at root).",
+            "Added focused gesture-back navigation for expanded dual-pane file bridge, fixed overlapping empty-state text, and routed system dir browsing/search/reads through LocalPrivilegedExecutor.",
           ],
         },
         {

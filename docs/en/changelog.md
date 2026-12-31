@@ -13,8 +13,9 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 - **Pure-Kotlin Archive Viewer, Image Preview & Extraction/Delete Speedups**:
   - Added zero-dependency ranged `ZIP`/`TAR`/`TAR.GZ` browsing (`SeekableByteSource` + LRU cache), atomic in-place editing via `CodeEditorModal`, and a shared zoomable `ImagePreviewDialog` for both the file manager and archives.
   - Added an **extract-to-subfolder** toggle, 128KB reused buffers, `LOCAL` native `ZipFile` fast path, lexical Zip Slip guards, and batched/concurrent multi-protocol deletion (`Files.walkFileTree`, chunked `rm -rf --`, 4-worker WebDAV).
-- **Focused Gesture-Back in Expanded Dual-Pane File Bridge**:
+- **Focused Gesture-Back & Local Pane Empty-State/System-Dir Fixes**:
   - System Back and in-pane right-swipe (`>=64.dp`) apply strictly to the focused pane when expanded, collapsing the card at root with a `1.dp` Calm Microcrystal focus ring.
+  - Unified file-pane loading, disconnected, and empty states into mutually exclusive branches to eliminate overlapping text, and routed system directory listing, deep search, and restricted file reads through `LocalPrivilegedExecutor` (working across Shizuku/Sui/ADB/Root with streaming reads to avoid the 512KB Binder cap).
 
 ## v2.7.11 (2026-12-31)
 
