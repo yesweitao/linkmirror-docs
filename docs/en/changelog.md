@@ -6,6 +6,15 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 
 ## v2.7.11 (2026-12-31)
 
+- **Full Shizuku / Sui Binder IPC Local Privileged Backend (Phases 1–3)**:
+  - Integrated `dev.rikka.shizuku:api/provider:13.1.5` with an isolated AIDL `UserService` (`ShizukuProvider` bound only in the main process, never duplicated in `:mcp`; skips unnecessary `5555/5556` loopback promotion when `SHIZUKU`/`SUI` is active and never silently invokes `su`).
+  - Routed local file ops, app management, Logcat (`execStream`), archive rewrite, code editor, image preview, MCP (`LOCAL`), and local layout inspector through `LocalPrivilegedExecutor`.
+  - Added `execDuplex` bidirectional pipes for persistent `q.UiServer` (`4ms` warm reads), `openArgvStream` streaming `screencap` (bypassing the 1MB Binder cap), zero-temp `installPackageStream`, and direct `IPackageManager` / `IActivityManager` / `IPermissionManager` Binder calls for fast package listing, force-stop, and automatic `WRITE_SECURE_SETTINGS` grant.
+- **Pure-Kotlin Archive Viewer, Image Preview & Extraction/Delete Speedups**:
+  - Added zero-dependency ranged `ZIP`/`TAR`/`TAR.GZ` browsing (`SeekableByteSource` + LRU cache), atomic in-place editing via `CodeEditorModal`, and a shared zoomable `ImagePreviewDialog` for both the file manager and archives.
+  - Added an **extract-to-subfolder** toggle, 128KB reused buffers, `LOCAL` native `ZipFile` fast path, lexical Zip Slip guards, and batched/concurrent multi-protocol deletion (`Files.walkFileTree`, chunked `rm -rf --`, 4-worker WebDAV).
+- **Focused Gesture-Back in Expanded Dual-Pane File Bridge**:
+  - System Back and in-pane right-swipe (`>=64.dp`) apply strictly to the focused pane when expanded, collapsing the card at root with a `1.dp` Calm Microcrystal focus ring.
 - **Fixed USB Wired Streaming Stutter (Prefer Local `TCP:27600` Over `exec:` PTY)**:
   - On some Android 14 `adbd` builds (when `CMD_CNXN` advertises no `features=`), `exec:` still allocates `/dev/pts/N`, where `n_tty_write` slices `22KB` video writes into `~1.87KB` `A_WRTE` chunks; combined with per-packet async USB `A_OKAY` round-trips, throughput collapsed to `~5 Mbps` with `612–1,836ms` sender stalls and `q_cleared=7–56` frame drops.
   - `ScrcpyManager` now connects USB streams directly to `ScreenServer` on `127.0.0.1:27600` (`openTcpStream(27600)`, keeping `exec:` as fallback) with lifecycle/generation guards. At `1088×2432@60fps / 16Mbps + audio`, connection takes `7ms`, peak flush drops from `1,836ms` to `7–10ms`, 10s throughput reaches `35.2MB`, and both `q_cleared` and `discardFps` drop to `0` (preserving the USB zero future-timestamp redline).

@@ -17,10 +17,10 @@
 - **安装包名称**：`lm-2.7.11-arm64-v8a.apk`
 - **适用版本**：LinkMirror `v2.7.11`（`arm64-v8a` 生产包）
 - **更新日期**：`2026-12-31`
-- **安装包体积**：约 `11.0 MiB`（`11,554,153` 字节；eCapture 引擎与 OCR 模型均按需托管下载，保持主包轻盈）
-- **SHA-256 校验值**：`ecd29fe00ba484d577d1fa49bf3dd879615abc261615c81e3503d898d3fb64fb`
+- **安装包体积**：约 `11.1 MiB`（`11,660,650` 字节；eCapture 引擎与 OCR 模型均按需托管下载，保持主包轻盈）
+- **SHA-256 校验值**：`cc3d4861dbe04178410579064a4dea650f60658c05ab1124ec51ccfc582edf0e`
 
-<a class="md-button md-button--primary" href="../../downloads/lm-2.7.11-arm64-v8a.apk?rev=ecd29fe">下载 lm-2.7.11-arm64-v8a.apk</a> <a class="md-button" href="../../downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">下载 ViewHook LSPosed 模块 v1.2.1（76KB）</a> <a class="md-button" href="../../changelog/" data-lm-changelog="1">版本更新记录</a>
+<a class="md-button md-button--primary" href="../../downloads/lm-2.7.11-arm64-v8a.apk?rev=cc3d486">下载 lm-2.7.11-arm64-v8a.apk</a> <a class="md-button" href="../../downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">下载 ViewHook LSPosed 模块 v1.2.1（76KB）</a> <a class="md-button" href="../../changelog/" data-lm-changelog="1">版本更新记录</a>
 
 !!! note "安装提示"
     在浏览器下载完成后点击 APK 安装；若系统提示「未知来源应用」，请在系统设置中允许当前浏览器或文件管理器安装未知应用。

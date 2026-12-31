@@ -6,6 +6,15 @@
 
 ## v2.7.11（2026-12-31）
 
+- **集成 Shizuku / Sui Binder IPC 本机特权执行层（三期全闭环）**：
+  - 接入 `dev.rikka.shizuku:api/provider:13.1.5` 与独立 AIDL `UserService`（仅主进程绑定 `ShizukuProvider`，`:mcp` 守护不重复绑定；显式选择 `SHIZUKU`/`SUI` 且 Binder 在线时跳过不必要的 `5555/5556` 环回升阶，绝不静默弹 `su`）。
+  - 统一经 `LocalPrivilegedExecutor` 接管本机文件、应用管理、Logcat（零转义 `execStream`）、归档回写、代码编辑器、图片预览、MCP（`LOCAL`）与本机布局检查器。
+  - 支持双向管道 `execDuplex` 拉起常驻 `q.UiServer`（热态 `4ms`）、流式 `openArgvStream` 截屏（无 Binder 1MB 截断）与 `installPackageStream` 流式安装（零 `/data/local/tmp` 残留），并在特权进程内直调 `IPackageManager` / `IActivityManager` / `IPermissionManager` 加速包列表、强停与 `WRITE_SECURE_SETTINGS` 自动补授。
+- **新增纯 Kotlin 高性能压缩包查看器、图片预览与解压/删除提速**：
+  - 零新增依赖实现 `ZIP`/`TAR`/`TAR.GZ` 分段读取（`SeekableByteSource` + LRU 缓存）与包内预览；支持通过代码编辑器原地原子重写压缩包内文本文件；文件管理器与压缩包统一集成可缩放 `ImagePreviewDialog`。
+  - 解压与提取新增 **「创建同名子文件夹」** 选项，优化为 128KB 复用缓冲、`LOCAL` 原生 `ZipFile` 快路径与词法 Zip Slip 校验；删除优化为 `Files.walkFileTree` + 分批 `rm -rf --` + WebDAV 4 并发。
+- **增强展开双栏文件管理器焦点手势返回**：
+  - 展开双栏文件卡片时，系统返回键与栏内右滑手势（`>=64.dp`）仅作用于当前焦点栏，退至根目录时收起卡片，并补充 `1.dp` 微晶焦点框。
 - **修复 USB 有线投屏卡顿与吞吐锁死（优先走本地 `TCP:27600` 绕开 PTY）**：
   - 部分 Android 14 机型 `adbd`（`CMD_CNXN` 未声明 `features=` 时）仍为 `exec:` 分配 `/dev/pts/N`，`n_tty_write` 会将 `22KB` 视频写入切碎成 `~1.87KB/包` 的 `A_WRTE`，叠加 USB 逐包 `A_OKAY` 异步往返将吞吐压死在 `~5 Mbps`，引发 `612~1,836ms` 发送阻塞与 `q_cleared=7~56` 大量丢帧。
   - `ScrcpyManager` 现令 USB 链路优先直连 `ScreenServer` 本地 `127.0.0.1:27600`（`openTcpStream(27600)`，`exec:` 仅作回落）并补齐取消/世代守卫；实测 `1088×2432@60fps / 16Mbps + 音频` 建连 `7ms`、`峰值flush` 由 `1,836ms` 降至 `7~10ms`、10s 吞吐最高 `35.2MB`、`q_cleared` 与 `discardFps` 均归零（同时保留 USB 零 `future-timestamp` 红线）。

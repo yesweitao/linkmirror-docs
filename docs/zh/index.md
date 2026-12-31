@@ -16,7 +16,7 @@ hide:
 <h1 class="lm-hero-title">手机端全能 <span class="lm-gradient-text">ADB 投屏</span>、SSH 终端与 <span class="lm-gradient-text">AI 自动化</span>控制中心</h1>
 <p class="lm-hero-subtitle">无需 Root 即可低延迟多指触控，内置 Tailscale 免 VPN 专网、WebRTC 跨公网中继与原生 MCP 服务器。将多台手机、Linux 主机、路由器与 Fastboot 硬件统一收口进同一个掌上控制台。</p>
 <div class="lm-cta-row">
-<a class="lm-btn lm-btn-primary" href="downloads/lm-2.7.11-arm64-v8a.apk?rev=ecd29fe">
+<a class="lm-btn lm-btn-primary" href="downloads/lm-2.7.11-arm64-v8a.apk?rev=cc3d486">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
 <span>下载 lm-2.7.11-arm64-v8a.apk</span>
 </a>
