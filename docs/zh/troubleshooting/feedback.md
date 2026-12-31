@@ -2,9 +2,9 @@
 
 ## 当前发布版本
 
-- **客户端版本**：`v2.7.18`（Android 9+ / `arm64-v8a`，更新日期：`2026-12-31`，`11,660,650` B）
+- **客户端版本**：`v2.7.18`（Android 9+ / `arm64-v8a`，更新日期：`2026-12-31`，`11,664,746` B）
 - **中继服务端版本**：`v2.3.0`（Docker 镜像 `weitaosall/linkmirror-relay:latest`，支持 `linux/amd64` 与 `linux/arm64`）
-- **直接下载安装包**：<a href="../../downloads/lm-2.7.18-arm64-v8a.apk?rev=086c684">lm-2.7.18-arm64-v8a.apk</a> · <a href="../../downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">ViewHook v1.2.1</a> · <a href="../../changelog/" data-lm-changelog="1">版本更新记录</a>
+- **直接下载安装包**：<a href="../../downloads/lm-2.7.18-arm64-v8a.apk?rev=e6a43b7">lm-2.7.18-arm64-v8a.apk</a> · <a href="../../downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">ViewHook v1.2.1</a> · <a href="../../changelog/" data-lm-changelog="1">版本更新记录</a>
 - **中继二进制下载**：
   - <a href="../../downloads/linkmirror-relay-linux-amd64">linkmirror-relay-linux-amd64</a>
   - <a href="../../downloads/linkmirror-relay-linux-arm64">linkmirror-relay-linux-arm64</a>

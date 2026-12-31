@@ -16,6 +16,10 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 - **Focused Gesture-Back & Local Pane Empty-State/System-Dir Fixes**:
   - System Back and in-pane right-swipe (`>=64.dp`) apply strictly to the focused pane when expanded, collapsing the card at root with a `1.dp` Calm Microcrystal focus ring.
   - Unified file-pane loading, disconnected, and empty states into mutually exclusive branches to eliminate overlapping text, and routed system directory listing, deep search, and restricted file reads through `LocalPrivilegedExecutor` (working across Shizuku/Sui/ADB/Root with streaming reads to avoid the 512KB Binder cap).
+- **Local/Root `chmod`, Scoped Storage Browsing & Shizuku/Self-Install Fixes**:
+  - Enabled the `chmod` context action for `LOCAL` (system root & internal storage), `ADB`, and `SFTP` (no longer shown for unsupported `REMOTE_FS`), added current-mode detection/prefill (including `suid`/`sgid`/`sticky`) and strict octal validation, `Os.chmod` fast path with privileged fallback, and real stderr reporting on `LOCAL`/`ADB`.
+  - Updated `loadLocal` to route `Android/data`, `Android/obb`, and empty `listFiles()` results through `openArgvStream` streaming `ls` (bypassing the 512KB Binder cap), standardized single-quote shell escaping, and surfaced real load errors instead of generic empty-directory text.
+  - Eliminated `Shizuku/Sui` cold-start races against port `5555` across `App`, `PackageReplacedReceiver`, boot self-heal, `LogcatSessionManager`, `.apks` install, `pair_wifi`, and MCP scope picker; fixed remote self-replace disconnect false failures and `59%` progress freeze.
 
 ## v2.7.11 (2026-12-31)
 

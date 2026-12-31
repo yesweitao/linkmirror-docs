@@ -16,6 +16,10 @@
 - **增强展开双栏文件管理器焦点手势返回并修复右栏空态重叠与系统目录访问**：
   - 展开双栏文件卡片时，系统返回键与栏内右滑手势（`>=64.dp`）仅作用于当前焦点栏，退至根目录时收起卡片，并补充 `1.dp` 微晶焦点框。
   - 修复文件窗格加载态、未连接态与空目录提示在同一 `Box` 内双层叠绘导致的文字重叠，并将系统目录列举、深度搜索及受限文件读取统一迁至 `LocalPrivilegedExecutor`（Shizuku/Sui/ADB/Root 全模式可用，文件读取优先流式管道避免 512KB Binder 截断）。
+- **补齐本机/系统根目录「修改权限 (chmod)」、Scoped Storage 浏览与 Shizuku/覆盖安装修复**：
+  - 长按菜单「修改权限」调整为对 `LOCAL`（系统根目录/本机存储）、`ADB`、`SFTP` 生效（不再对不支持的 `REMOTE_FS` 误显）；弹窗支持读取并预填当前权限位（含 `suid`/`sgid`/`sticky`）及八进制格式校验，`LOCAL` 优先 `Os.chmod` 后回退特权通道，`LOCAL`/`ADB` 均透出真实失败原因。
+  - `loadLocal` 对 `Android/data`、`Android/obb` 与空返回目录自动走 `openArgvStream` 流式 `ls`（无 512KB 上限），统一单引号转义并展示真实读取错误（不再统一误显「当前目录为空」）。
+  - 收口 `Shizuku/Sui` 冷启动竞态避免误抢 `127.0.0.1:5555`（覆盖 `App`、`PackageReplacedReceiver`、开机自愈、`LogcatSessionManager`、`.apks` 安装、`pair_wifi` 与 MCP 作用域选择弹窗），并修复远程覆盖安装 LinkMirror 自身重启断连误报失败与 `59%` 进度停滞。
 
 ## v2.7.11（2026-12-31）
 
