@@ -11,14 +11,14 @@ hide:
 <div class="lm-hero-copy">
 <a class="lm-version-pill" href="changelog/" data-lm-changelog="1">
 <span class="lm-pulse-dot" aria-hidden="true"></span>
-<span>v2.7.11 · Android 9+ (arm64-v8a) · 2026-12-31</span>
+<span>v2.7.18 · Android 9+ (arm64-v8a) · 2026-12-31</span>
 </a>
 <h1 class="lm-hero-title">手机端全能 <span class="lm-gradient-text">ADB 投屏</span>、SSH 终端与 <span class="lm-gradient-text">AI 自动化</span>控制中心</h1>
 <p class="lm-hero-subtitle">无需 Root 即可低延迟多指触控，内置 Tailscale 免 VPN 专网、WebRTC 跨公网中继与原生 MCP 服务器。将多台手机、Linux 主机、路由器与 Fastboot 硬件统一收口进同一个掌上控制台。</p>
 <div class="lm-cta-row">
-<a class="lm-btn lm-btn-primary" href="downloads/lm-2.7.11-arm64-v8a.apk?rev=cc3d486">
+<a class="lm-btn lm-btn-primary" href="downloads/lm-2.7.18-arm64-v8a.apk?rev=3efd80a">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
-<span>下载 lm-2.7.11-arm64-v8a.apk</span>
+<span>下载 lm-2.7.18-arm64-v8a.apk</span>
 </a>
 <a class="lm-btn lm-btn-secondary" href="relay-server/">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><circle cx="7" cy="7" r="1"/><circle cx="7" cy="17" r="1"/></svg>
@@ -191,7 +191,7 @@ hide:
 
     ---
 
-    下载最新安装包 `v2.7.11`（2026-12-31），了解主控端与被控端角色分工、权限配置与五页导航。
+    下载最新安装包 `v2.7.18`（2026-12-31），了解主控端与被控端角色分工、权限配置与五页导航。
 
     [:octicons-arrow-right-24: 前往快速开始](getting-started/index.md)
 
@@ -271,4 +271,4 @@ flowchart LR
 ```
 
 !!! tip "最新版本下载"
-    当前最新生产版本为 **LinkMirror v2.7.11（`arm64-v8a`，更新于 `2026-12-31`，`11.02 MiB`）**，可直接从文档站下载 APK：[前往下载与安装](getting-started/install.md) · [查看版本更新记录](changelog.md){ data-lm-changelog="1" } · [加入 Telegram 群组](https://t.me/+4YnBeslh_7NiYTY1)。本次更新修复 USB 有线投屏卡顿（优先 `TCP:27600` 绕开 PTY）、USB OTG 拔线 100% CPU 空转与 FD 泄漏、加固 Fastboot 原生驱动与 MCP `executeLine` 路由，并新增 `lm_server.jar` gzip 原子推送与 `250ms` USB 追帧水箱。
+    当前最新生产版本为 **LinkMirror v2.7.18（`arm64-v8a`，更新于 `2026-12-31`，`11.12 MiB`）**，可直接从文档站下载 APK：[前往下载与安装](getting-started/install.md) · [查看版本更新记录](changelog.md){ data-lm-changelog="1" } · [加入 Telegram 群组](https://t.me/+4YnBeslh_7NiYTY1)。本次更新完整落地 Shizuku / Sui Binder IPC 本机特权执行层（三期闭环，免端口接管文件/日志/应用/MCP/布局检查器并支持双向管道与系统 Binder 直调），新增纯 Kotlin 压缩包查看器、包内编辑回写、通用图片预览与展开双栏焦点手势返回。

@@ -1,11 +1,11 @@
 {
-  "version": "2.7.11",
-  "versionCode": 284,
+  "version": "2.7.18",
+  "versionCode": 285,
   "releaseDate": "2026-12-31",
-  "apkFile": "lm-2.7.11-arm64-v8a.apk",
-  "apkUrl": "https://020892.xyz/downloads/lm-2.7.11-arm64-v8a.apk?rev=cc3d486",
+  "apkFile": "lm-2.7.18-arm64-v8a.apk",
+  "apkUrl": "https://020892.xyz/downloads/lm-2.7.18-arm64-v8a.apk?rev=3efd80a",
   "sizeBytes": 11660650,
-  "sha256": "cc3d4861dbe04178410579064a4dea650f60658c05ab1124ec51ccfc582edf0e",
+  "sha256": "3efd80aaa6b7758a214016ec14e4af3803e7f893b65879be1c7131da8cf9c24e",
   "changelog": "1）集成 Shizuku / Sui Binder IPC 本机特权执行层（三期全闭环）：接入 dev.rikka.shizuku API/Provider 13.1.5 与独立 UserService（仅主进程绑定，不静默弹 su），打通文件/归档/编辑器/图片预览/Logcat/应用管理/MCP(LOCAL) 与布局检查器免端口运行；支持双向管道 execDuplex 拉起常驻 UiServer、流式 openArgvStream 截屏与流式安装（零 /data/local/tmp 残留），并在特权进程内直调 IPackageManager/IActivityManager/IPermissionManager 加速包列表、强停与权限补授，自动跳过不必要的 5555/5556 环回升阶。2）新增纯 Kotlin 高性能压缩包查看器与增强：支持 ZIP/TAR/TAR.GZ 分段读取与浏览、包内文本经代码编辑器原地原子回写、文件管理器与压缩包通用缩放图片预览、解压创建同名子文件夹选项（128KB 复用缓冲与 Zip Slip 校验）及多协议高速删除。3）增强展开双栏文件管理器手势返回：系统返回键与栏内右滑手势仅作用于当前焦点栏，退至根目录时收起卡片并显示焦点边框。4）包含同版本 USB 有线投屏优先 TCP:27600（峰值 flush 降至 7~10ms）、USB OTG 拔线防空转/FD 回收、Fastboot 16KB 分片写出与 30s 授权优化、lm_server.jar gzip 推送与 Conscrypt 2.7.0 Android 9–11 无线配对兼容。",
   "changelogEn": "1) Full Shizuku / Sui Binder IPC local privileged backend (Phases 1–3): integrated dev.rikka.shizuku API/Provider 13.1.5 with an isolated UserService (main-process only, never silently invokes su), powering port-free file/archive/editor/image-preview/Logcat/app-manager/MCP(LOCAL)/layout-inspector operations; added execDuplex bidirectional pipes for persistent UiServer, openArgvStream streaming screencap (no 1MB Binder cap), zero-copy streaming APK install, and direct IPackageManager/IActivityManager/IPermissionManager Binder calls while skipping unnecessary 5555/5556 loopback promotion. 2) Pure-Kotlin archive viewer & enhancements: ranged ZIP/TAR/TAR.GZ browsing, atomic in-place code editing inside archives, zoomable image preview for both file manager and archives, extract-to-subfolder toggle (128KB reused buffers & Zip Slip guard), and faster multi-protocol deletion. 3) Focused gesture-back in expanded dual-pane file bridge: system Back and in-pane right-swipe target only the focused pane, collapsing at root with an accent focus ring. 4) Includes all v2.7.11 USB TCP:27600 streaming, unplug spin/FD leak fixes, Fastboot 16KB chunking & 30s permission timeout, gzip lm_server.jar push, and Conscrypt 2.7.0 Android 9–11 pairing fixes."
 }

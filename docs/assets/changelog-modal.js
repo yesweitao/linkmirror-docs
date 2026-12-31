@@ -3,19 +3,25 @@
   var DATA = {
     zh: {
       title: "版本更新记录",
-      latest: "最新 v2.7.11",
+      latest: "最新 v2.7.18",
       fullLabel: "查看完整更新日志 →",
       hint: "按 Esc 或点击遮罩关闭",
       closeLabel: "关闭",
       entries: [
         {
-          version: "v2.7.11",
+          version: "v2.7.18",
           date: "2026-12-31",
           latest: true,
           items: [
             "集成 Shizuku / Sui Binder IPC 本机特权执行层（三期全闭环）：独立 UserService 接管文件/应用/日志/MCP(LOCAL)/布局检查器，支持双向管道 UiServer、流式截屏与零残留流式安装，并直调系统 Binder 加速包列表、强停与权限补授。",
             "新增纯 Kotlin 压缩包查看器（ZIP/TAR/TAR.GZ 分段浏览与包内编辑回写）、通用缩放图片预览、解压创建子文件夹选项及高速删除。",
             "展开双栏文件管理器新增焦点感知手势返回（系统返回键与栏内右滑仅作用于当前焦点栏，退至根目录自动收起）。",
+          ],
+        },
+        {
+          version: "v2.7.11",
+          date: "2026-12-31",
+          items: [
             "修复 USB 有线投屏卡顿（优先走本地 TCP:27600 绕开 adbd PTY 分片），实测 1080p@16M+音频 峰值 flush 从 1,836ms 降至 7~10ms、吞吐最高 35.2MB/10s、q_cleared 与 discardFps 均归零。",
             "修复 USB OTG 拔线后 UsbBulkInReader 100% CPU 空转与 USB FD 泄漏，补齐接收线程退场/断连句柄回收及建链中途拔线中断检查。",
             "修复 Fastboot 驱动 16KB 分片完整写出、DATA 前容忍 INFO/TEXT、TEXT 前缀与 close() 顺序；USB 授权超时放宽至 30s，MCP fastboot 切换 executeLine 支持 devices 与断电容错。",
@@ -236,19 +242,25 @@
     },
     en: {
       title: "Release Changelog",
-      latest: "Latest v2.7.11",
+      latest: "Latest v2.7.18",
       fullLabel: "View full changelog →",
       hint: "Press Esc or click backdrop to close",
       closeLabel: "Close",
       entries: [
         {
-          version: "v2.7.11",
+          version: "v2.7.18",
           date: "2026-12-31",
           latest: true,
           items: [
             "Full Shizuku / Sui Binder IPC local privileged backend (Phases 1–3): isolated UserService powering files, apps, Logcat, MCP(LOCAL), and layout inspector with execDuplex UiServer, streaming screencap/install, and direct system Binder calls.",
             "Added pure-Kotlin ZIP/TAR/TAR.GZ archive viewer with atomic in-place editing, shared zoomable image preview, extract-to-subfolder toggle, and faster multi-protocol deletion.",
             "Added focused gesture-back navigation for expanded dual-pane file bridge (system Back and right-swipe affect only the focused pane and collapse at root).",
+          ],
+        },
+        {
+          version: "v2.7.11",
+          date: "2026-12-31",
+          items: [
             "Fixed USB wired streaming stutter by preferring local TCP:27600 over exec: PTY; at 1080p@16M+audio, peak flush fell from 1,836ms to 7-10ms, 10s throughput hit 35.2MB, and q_cleared/discardFps dropped to 0.",
             "Fixed USB OTG unplug 100% CPU spin in UsbBulkInReader and USB FD leaks by adding fast-null/error circuit breakers, closing handles on receiver exit/disconnect, and guarding mid-handshake detach.",
             "Hardened Fastboot driver (16KB full-write loop, INFO/TEXT before DATA, TEXT prefix, close() ordering), widened USB permission timeout to 30s, and routed MCP fastboot through executeLine.",
