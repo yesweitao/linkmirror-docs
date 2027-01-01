@@ -4,7 +4,16 @@
 
 ---
 
-## v2.7.18（2026-12-31）
+## v2.7.18（2027-01-01）
+
+- **「常驻端口」归口与纯 Root 档补强（主推免端口）**：
+  - 将「常驻端口」从设置页移入「ADB / 无线配对」弹窗内分组，并调整特权通道推荐优先级为 `Sui > Shizuku > ADB > Root`（`McpGovernanceCard` 动态展示推荐角标）。
+  - 新增 `LocalRootBackend` 与 `ProcessDuplexSession`，统一纯 Root 档的文件流式读写、应用管理、Logcat、双向管道 `UiServer` 与 `ViewHook` 探测（不静默跨档弹 `su`）。
+- **增强「SKILL.md 约束与脚本」与内置 Python 原生化**：
+  - 复用自研 `CrystalCodeEditor` / `CodeSyntaxEngine` 新增 Markdown 渲染预览、YAML Frontmatter 与围栏代码块高亮、脚本只读预览（`readOnly`）、双指自由缩放、软换行自适应行数、可选自动换行（同步编辑器偏好）及全屏展开；修复「运行技能脚本」弹窗底部空白。
+  - 新增 `McpSkillNativeHandlers`，将 3 个内置 `.py` 脚本（`precheck_text.py` / `log_digest.py` / `filter_summary.py`）原生化进 `:mcp` 进程（`runtime="native"`，RikkaHub 等客户端零 `python3` 依赖开箱即用）；修复 `McpSkillRunner` 中 `SSH` 临时目录硬编码（改用 `${TMPDIR:-/tmp}`），外部 `.py`/`.js` 探测 Termux 并在缺失时返回明确 `runtime_unavailable`。
+- **大文件分发迁至 GitHub Release + Cloudflare 边缘缓存**：
+  - 文档站大文件统一发布至公开仓 `yesweitao/linkmirror-docs` GitHub Releases，新增 `assets-manifest.json` 与 `tools/docs_release_assets.sh`，配合 Cloudflare Worker（`s-maxage=86400`、`Range` 透传、D1 下载计数）提供双源加速。
 
 - **集成 Shizuku / Sui Binder IPC 本机特权执行层（三期全闭环）**：
   - 接入 `dev.rikka.shizuku:api/provider:13.1.5` 与独立 AIDL `UserService`（仅主进程绑定 `ShizukuProvider`，`:mcp` 守护不重复绑定；显式选择 `SHIZUKU`/`SUI` 且 Binder 在线时跳过不必要的 `5555/5556` 环回升阶，绝不静默弹 `su`）。

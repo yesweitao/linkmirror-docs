@@ -16,7 +16,7 @@ hide:
 <h1 class="lm-hero-title">All-in-One Android <span class="lm-gradient-text">ADB Mirroring</span>, SSH Terminal &amp; <span class="lm-gradient-text">AI MCP</span> Hub</h1>
 <p class="lm-hero-subtitle">Low-latency multi-touch control without root, built-in VPN-free Tailscale mesh, WebRTC cross-network relay, and an embedded MCP server—unifying phones, Linux hosts, routers, and Fastboot hardware in one mobile cockpit.</p>
 <div class="lm-cta-row">
-<a class="lm-btn lm-btn-primary" href="../downloads/lm-2.7.18-arm64-v8a.apk?rev=e6a43b7">
+<a class="lm-btn lm-btn-primary" href="../downloads/lm-2.7.18-arm64-v8a.apk?rev=f515653">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
 <span>Download lm-2.7.18-arm64-v8a.apk</span>
 </a>
@@ -190,7 +190,7 @@ hide:
 
 ## Quick Links
 
-- **Latest Android APK (`v2.7.18`, `arm64-v8a`, updated `2026-12-31`)**: <a href="../downloads/lm-2.7.18-arm64-v8a.apk?rev=e6a43b7">Download lm-2.7.18-arm64-v8a.apk</a> · <a href="../downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">ViewHook LSPosed Module v1.2.1</a> · <a href="changelog/" data-lm-changelog="1">Changelog</a>
+- **Latest Android APK (`v2.7.18`, `arm64-v8a`, updated `2027-01-01`)**: <a href="../downloads/lm-2.7.18-arm64-v8a.apk?rev=f515653">Download lm-2.7.18-arm64-v8a.apk</a> · <a href="../downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">ViewHook LSPosed Module v1.2.1</a> · <a href="changelog/" data-lm-changelog="1">Changelog</a>
 - **Companion Bundle · Trime Gboard Pro (`v2.5.0`, OnePlus 13T / `arm64-v8a`)**: <a href="../downloads/Trime-Gboard-Pro-v2.5.0-OP13T-User.zip?rev=c5d8308">User ZIP (43.7 MiB)</a> · <a href="../features/trime-gboard-pro/">User Guide (ZH)</a>
 - **Highlights**: Fixed USB OTG unplug 100% CPU spin & FD leaks, hardened Fastboot driver (`16KB` full-write loop, `TEXT` prefix, `close()` ordering) & MCP `executeLine` routing, added gzip `lm_server.jar` atomic push (`~120 KB`), and tightened USB lag fuse to `250ms`.
 - **Community**: <a href="https://t.me/+4YnBeslh_7NiYTY1" target="_blank" rel="noopener noreferrer">Join Telegram Group</a> · `weitaosall@gmail.com`

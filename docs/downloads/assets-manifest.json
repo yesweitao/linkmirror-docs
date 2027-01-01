@@ -1,14 +1,14 @@
 {
   "repo": "yesweitao/linkmirror-docs",
   "cdnBase": "https://020892.xyz/downloads",
-  "updatedAt": "2027-01-01T07:24:20Z",
+  "updatedAt": "2027-01-01T07:52:39Z",
   "assets": {
     "lm-2.7.18-arm64-v8a.apk": {
       "tag": "v2.7.18",
       "url": "https://github.com/yesweitao/linkmirror-docs/releases/download/v2.7.18/lm-2.7.18-arm64-v8a.apk",
-      "cdnUrl": "https://020892.xyz/downloads/lm-2.7.18-arm64-v8a.apk?rev=e6a43b7",
-      "sizeBytes": 11664746,
-      "sha256": "e6a43b7870555ae1ff993e7db78aeb210e6d71bebc6b927936c54d1979fb7b31"
+      "cdnUrl": "https://020892.xyz/downloads/lm-2.7.18-arm64-v8a.apk?rev=f515653",
+      "sizeBytes": 11709802,
+      "sha256": "f5156539920339443da474bd3335fc222cd3633039a712a691a444f77337adf5"
     },
     "lm-view-hook-1.2.1.apk": {
       "tag": "viewhook-v1.2.1",

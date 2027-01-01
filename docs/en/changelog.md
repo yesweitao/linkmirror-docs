@@ -4,7 +4,16 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 
 ---
 
-## v2.7.18 (2026-12-31)
+## v2.7.18 (2027-01-01)
+
+- **Grouped Persistent Port & Strengthened Pure Root Mode (Port-Free First)**:
+  - Moved **Persistent Port** from Settings into the **ADB / Wireless Pairing** dialog and updated privileged-channel recommendation priority to `Sui > Shizuku > ADB > Root` (with a live recommendation badge in `McpGovernanceCard`).
+  - Added `LocalRootBackend` and `ProcessDuplexSession` so pure `Root` mode supports streaming file I/O, app ops, Logcat, duplex `UiServer`, and `ViewHook` probes without silently crossing modes.
+- **Enhanced `SKILL.md` & Scripts UI + Native Built-in Python Handlers**:
+  - Reused `CrystalCodeEditor` / `CodeSyntaxEngine` to deliver rendered Markdown preview, YAML frontmatter & code-fence highlighting, read-only script preview (`readOnly`), pinch-to-zoom, adaptive wrapped line counts, optional word-wrap (synced with `editorWordWrap`), and fullscreen toggle; removed the empty bottom gap in `Run Skill Script`.
+  - Added `McpSkillNativeHandlers` to execute the 3 built-in `.py` scripts (`precheck_text.py` / `log_digest.py` / `filter_summary.py`) natively in `:mcp` (`runtime="native"`, zero `python3` / Root / Termux required for clients such as RikkaHub); fixed hardcoded `SSH` temp dir to `${TMPDIR:-/tmp}`, added Termux interpreter probe, and explicit `runtime_unavailable` errors for external `.py`/`.js`.
+- **Release Assets on GitHub Releases + Cloudflare Edge Cache**:
+  - Migrated large downloads to public `yesweitao/linkmirror-docs` GitHub Releases with `assets-manifest.json` and `tools/docs_release_assets.sh`, paired with Cloudflare Worker edge caching (`s-maxage=86400`, `Range` passthrough, D1 download counts) and direct GitHub fallback URLs.
 
 - **Full Shizuku / Sui Binder IPC Local Privileged Backend (Phases 1–3)**:
   - Integrated `dev.rikka.shizuku:api/provider:13.1.5` with an isolated AIDL `UserService` (`ShizukuProvider` bound only in the main process, never duplicated in `:mcp`; skips unnecessary `5555/5556` loopback promotion when `SHIZUKU`/`SUI` is active and never silently invokes `su`).
