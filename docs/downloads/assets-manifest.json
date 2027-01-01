@@ -1,7 +1,7 @@
 {
   "repo": "yesweitao/linkmirror-docs",
   "cdnBase": "https://020892.xyz/downloads",
-  "updatedAt": "2027-01-01T07:52:39Z",
+  "updatedAt": "2027-01-01T16:21:43Z",
   "assets": {
     "lm-2.7.18-arm64-v8a.apk": {
       "tag": "v2.7.18",
@@ -44,6 +44,13 @@
       "cdnUrl": "https://020892.xyz/downloads/Trime-Gboard-Pro-v2.5.0-OP13T-User.zip?rev=c5d8308",
       "sizeBytes": 45778782,
       "sha256": "c5d8308012b69c516ba9577ddc123b972f108e333d6e640b6b0fd821d6d43d7c"
+    },
+    "lm-2.7.19-arm64-v8a.apk": {
+      "tag": "v2.7.19",
+      "url": "https://github.com/yesweitao/linkmirror-docs/releases/download/v2.7.19/lm-2.7.19-arm64-v8a.apk",
+      "cdnUrl": "https://020892.xyz/downloads/lm-2.7.19-arm64-v8a.apk?rev=72fbd6a",
+      "sizeBytes": 11714179,
+      "sha256": "72fbd6a6734750e363766c88abe7e6320843c10f23e75f2d0b726134ea8d4f84"
     }
   }
 }

@@ -1,12 +1,12 @@
 {
-  "version": "2.7.18",
-  "versionCode": 285,
+  "version": "2.7.19",
+  "versionCode": 286,
   "releaseDate": "2027-01-01",
-  "apkFile": "lm-2.7.18-arm64-v8a.apk",
-  "apkUrl": "https://020892.xyz/downloads/lm-2.7.18-arm64-v8a.apk?rev=f515653",
-  "fallbackUrl": "https://github.com/yesweitao/linkmirror-docs/releases/download/v2.7.18/lm-2.7.18-arm64-v8a.apk",
-  "sizeBytes": 11709802,
-  "sha256": "f5156539920339443da474bd3335fc222cd3633039a712a691a444f77337adf5",
-  "changelog": "1）集成 Shizuku / Sui Binder IPC 本机特权执行层（三期全闭环）并调整推荐优先级（Sui > Shizuku > ADB > Root）：补强纯 Root 后端（LocalRootBackend + ProcessDuplexSession，免环回直调文件/应用/Logcat/UI），将「常驻端口」归入「ADB/无线配对」弹窗内分组。2）全面增强「SKILL.md 约束与脚本」：复用自研 CrystalCodeEditor 与 CodeSyntaxEngine 新增 Markdown 渲染预览、YAML Frontmatter/围栏代码块高亮、脚本只读预览、双指自由缩放、软换行自适应行数、可选自动换行与全屏展开，并修复脚本运行弹窗底部空白。3）内置 3 个 .py 技能脚本逻辑原生化（McpSkillNativeHandlers）：precheck_text / log_digest / filter_summary 在 :mcp 进程内零依赖直跑（RikkaHub 等客户端开箱即用），修复 SSH 临时目录硬编码（改为 TMPDIR），外部 .py/.js 探测 Termux 并在缺失时返回明确 runtime_unavailable。4）包含同版本压缩包查看器、图片预览、双栏手势返回、chmod 与 USB/Fastboot 修复，以及公开仓 GitHub Release + Cloudflare 边缘缓存分发清单。",
-  "changelogEn": "1) Full Shizuku / Sui Binder IPC local privileged backend (Phases 1–3) with updated recommendation priority (Sui > Shizuku > ADB > Root): strengthened pure Root backend (LocalRootBackend + ProcessDuplexSession) and grouped Persistent Port inside the ADB / Wireless Pairing dialog. 2) Enhanced SKILL.md & scripts UI: reused CrystalCodeEditor and CodeSyntaxEngine for rendered Markdown preview, YAML frontmatter & code-fence highlighting, read-only script preview, pinch-to-zoom, adaptive wrapped line counts, optional word-wrap, and fullscreen toggle, plus fixed empty bottom gap in Run Skill Script dialog. 3) Native Kotlin handlers for all 3 built-in .py skill scripts (McpSkillNativeHandlers): precheck_text / log_digest / filter_summary run zero-dependency inside :mcp for clients like RikkaHub; fixed hardcoded SSH temp dir to TMPDIR, added Termux interpreter probe, and explicit runtime_unavailable error for external .py/.js scripts. 4) Includes all v2.7.18 archive viewer, image preview, dual-pane gesture-back, chmod, USB/Fastboot fixes, and GitHub Release + Cloudflare CDN asset manifest."
+  "apkFile": "lm-2.7.19-arm64-v8a.apk",
+  "apkUrl": "https://020892.xyz/downloads/lm-2.7.19-arm64-v8a.apk?rev=72fbd6a",
+  "fallbackUrl": "https://github.com/yesweitao/linkmirror-docs/releases/download/v2.7.19/lm-2.7.19-arm64-v8a.apk",
+  "sizeBytes": 11714179,
+  "sha256": "72fbd6a6734750e363766c88abe7e6320843c10f23e75f2d0b726134ea8d4f84",
+  "changelog": "1）静谧微晶 4.0（Calm Microcrystal 4.0）无棱线雾面玻璃全面落地：去除亮白/随机高光棱线，输入框选中态完全去描边仅以冰蓝柔底提亮；去除中继入口按钮、测试连接成功提示条及多余控件描边；竖屏设置拆分为 3 张独立浮岛卡片并收简 MCP 状态徽章、协作通道与 SKILL.md 卡片排版。2）双栏文件管理配套矢量图标全面换新：新增文件夹、返回上级、APK 立方体、压缩包拉链盒、图片、视频、音频、代码/配置、文本 8 类矢量图标与分色着色，并同步更新 MCP 三环矢量图标与「关于 LinkMirror」核心功能说明、简化开源许可页。3）彻底修复远程双向对讲、虚拟麦与发音频自动断开问题：MicServer 复用 FakeContext 解决 Android 12+ uid=2000 AudioFlinger EX_SECURITY 拒接；修复 su -c 内 trap HUP 单引号截断及 PCM 回退误发 v1 帧；替换 toybox 0.8.15 pkill -9 -f 自杀断链（137）与 Android 11 tr 空转，改用 grep -al 精准清理并支持确定性拒接快速失败；同步修复远程音频来源重连重置为仅系统的问题。",
+  "changelogEn": "1) Rolled out Calm Microcrystal 4.0 rimless frosted glass across the app: removed bright/random specular rim streaks, borderless ice-blue focused inputs, borderless Relay service pill and test-connection notice banners; split portrait Settings into 3 floating cards and streamlined MCP status badges, governance, and SKILL.md cards. 2) Refreshed the dual-pane file bridge vector icon suite with distinct icons and semantic tints for folders, parent folder, APKs, archives, images, video, audio, code/config, and documents, plus updated 3-node MCP icons, simplified Open Source Licenses, and refreshed About LinkMirror core capabilities. 3) Fixed automatic disconnects across full-duplex intercom, virtual mic, and audio file injection: reused FakeContext in MicServer to resolve Android 12+ uid=2000 EX_SECURITY rejections; fixed trap HUP quoting and PCM fallback v2 framing; replaced toybox 0.8.15 pkill -9 -f self-kill (137) and Android 11 tr spin with grep -al safe cleanup and fast-fail deterministic handshake errors; preserved saved remote audio capture source on fresh connect."
 }

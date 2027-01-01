@@ -4,6 +4,19 @@
 
 ---
 
+## v2.7.19（2027-01-01）
+
+- **静谧微晶 4.0（Calm Microcrystal 4.0）无棱线雾面玻璃**：
+  - 全面移除亮白/随机高光棱线、多余嵌套边框与分隔线；输入框选中态与 6 位配对码框完全去描边、仅靠冰蓝柔和底色提亮。
+  - 去除连接页 `Relay` 服务入口按钮、中继「测试连接与 Key」结果提示条（`CrystalNoticeBanner`）、悬浮反馈条与「关于」外链行残留描边；竖屏设置拆分为 3 张独立浮岛卡片，顶栏收简为无框状态点与短词，并去重 MCP 卡片状态徽章、精简 `Agent 协作` 与 `SKILL.md` 卡片。
+- **双栏文件分类矢量图标、开源许可与「关于」更新**：
+  - 新增并替换文件夹、返回上级、APK 立方体、压缩包琥珀拉链盒、图片、视频、音频、代码/配置、文本 8 类 `24×24` 矢量图标与双栏视图/MCP 三环图标。
+  - 简化 `THIRD_PARTY_LICENSES.txt` 仅保留「许可全文」与「补充组件」；更新「关于 LinkMirror」核心功能文案（移除已下线的 `Tailscale 专网` 描述，补齐 `Sui/Shizuku`、纯 `Root`、双向 `Opus` 对讲、独立 `SMB/SFTP/FTP/FTPS/WebDAV`、压缩包编辑、`.lmab`、eBPF 与原生 `SKILL.md` 脚本）。
+- **彻底修复远程对讲 / 虚拟麦 / 发音频自动断开与音频来源重置**：
+  - `MicServer` 复用 `FakeContext`（补齐 `getAttributionSource()`），修复 Android 12+ `uid=2000` `AudioFlinger EX_SECURITY` 拒接并在初始化失败时透传真实异常。
+  - `MicUplinkEngine` 对讲改为随 `rootUsable` 复用 `uid=0` 守护进程，修复 `su -c` 内 `trap '' HUP` 截断与 PCM 回退误走 v1 分帧；将 `pkill -9 -f`（`toybox 0.8.15` 自杀返回 `137` 切断 `adbd` 会话）与 Android 11 `tr` 空转统一替换为 `grep -al` 精准清理（同步覆盖 `RemoteAudioEngine` 与 `ScrcpyManager.destroy()`），并支持确定性 `'E'` 拒接快速失败。
+  - `ScrcpyManager` 初始化改为加载持久化的远程音频来源偏好，修复新连设备重置为「仅系统」，并将音频来源改为单行三等宽胶囊。
+
 ## v2.7.18（2027-01-01）
 
 - **「常驻端口」归口与纯 Root 档补强（主推免端口）**：

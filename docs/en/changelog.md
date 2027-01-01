@@ -4,6 +4,19 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 
 ---
 
+## v2.7.19 (2027-01-01)
+
+- **Calm Microcrystal 4.0 Rimless Frosted Glass**:
+  - Removed bright/random specular rim streaks, nested borders, and redundant dividers across the app; focused inputs and 6-digit pairing boxes now use borderless soft ice-blue washes.
+  - Removed remaining borders from the Connection `Relay` service pill, `CrystalNoticeBanner` (including Relay test-connection result banners), floating feedback snacks, and About link rows; split portrait Settings into 3 floating cards, streamlined header status pills, and de-duplicated MCP badges, governance, and `SKILL.md` cards.
+- **Dual-Pane File Type Vector Icons, Simplified Licenses & About Refresh**:
+  - Added and refreshed 24×24 vector icons with semantic tints for folders, parent folder, APKs (cube), archives (zipper box), images, video, audio, code/config, and documents, plus updated dual-pane view and 3-node MCP icons.
+  - Simplified `THIRD_PARTY_LICENSES.txt` to retain only license URLs and additional components, and updated About LinkMirror core capabilities (removed retired Tailscale mesh wording; added `Sui/Shizuku`, pure `Root`, Opus intercom, standalone `SMB/SFTP/FTP/FTPS/WebDAV`, archive editing, `.lmab`, eBPF, and native `SKILL.md` handlers).
+- **Fixed Intercom / Virtual Mic / Audio Injection Disconnects & Audio Source Reset**:
+  - Reused `FakeContext` (with `getAttributionSource()`) in `MicServer` to eliminate Android 12+ `uid=2000` `AudioFlinger EX_SECURITY` rejections and surfaced real initialization errors.
+  - Updated `MicUplinkEngine` to share the `uid=0` daemon for intercom when rooted, fixed `trap '' HUP` quoting inside `su -c` and v2 framing/keepalive on PCM fallback, replaced `toybox 0.8.15` `pkill -9 -f` self-kill (`137`) and Android 11 `tr` spin with `grep -al` safe cleanup (including `RemoteAudioEngine` and `ScrcpyManager.destroy()`), and added fast-fail handling for deterministic `'E'` handshake errors.
+  - Seeded `ScrcpyManager` audio capture mode from saved preferences on connect and rearranged the audio source selector into three equal-width pills.
+
 ## v2.7.18 (2027-01-01)
 
 - **Grouped Persistent Port & Strengthened Pure Root Mode (Port-Free First)**:

@@ -3,15 +3,24 @@
   var DATA = {
     zh: {
       title: "版本更新记录",
-      latest: "最新 v2.7.18",
+      latest: "最新 v2.7.19",
       fullLabel: "查看完整更新日志 →",
       hint: "按 Esc 或点击遮罩关闭",
       closeLabel: "关闭",
       entries: [
         {
+          version: "v2.7.19",
+          date: "2027-01-01",
+          latest: true,
+          items: [
+            "落地静谧微晶 4.0 无棱线雾面玻璃：去高亮棱线、输入框选中态去描边仅靠冰蓝柔底提亮；去除连接页 Relay 按钮与中继测试连接成功提示条描边；竖屏设置拆分 3 卡并收简 MCP 协作/技能卡。",
+            "双栏文件管理换新 8 类分类矢量图（文件夹/APK 立方体/压缩包拉链盒/图片/视频/音频/代码/文本）与 MCP 三环图标，简化开源许可页并更新「关于 LinkMirror」核心功能。",
+            "彻底修复远程对讲/虚拟麦/发音频断开：MicServer 复用 FakeContext 解决 uid=2000 EX_SECURITY；修复 trap HUP 与 PCM 回退 v2 分帧；以 grep -al 替代 toybox pkill -9 -f 自杀断链及 Android 11 tr 空转，并支持音频来源偏好恢复。",
+          ],
+        },
+        {
           version: "v2.7.18",
           date: "2026-12-31",
-          latest: true,
           items: [
             "集成 Shizuku / Sui Binder IPC 本机特权执行层（三期全闭环）：独立 UserService 接管文件/应用/日志/MCP(LOCAL)/布局检查器，支持双向管道 UiServer、流式截屏与零残留流式安装，并直调系统 Binder 加速包列表、强停与权限补授。",
             "新增纯 Kotlin 压缩包查看器（ZIP/TAR/TAR.GZ 分段浏览与包内编辑回写）、通用缩放图片预览、解压创建子文件夹选项及高速删除。",
@@ -243,15 +252,24 @@
     },
     en: {
       title: "Release Changelog",
-      latest: "Latest v2.7.18",
+      latest: "Latest v2.7.19",
       fullLabel: "View full changelog →",
       hint: "Press Esc or click backdrop to close",
       closeLabel: "Close",
       entries: [
         {
+          version: "v2.7.19",
+          date: "2027-01-01",
+          latest: true,
+          items: [
+            "Calm Microcrystal 4.0 rimless frosted glass: removed bright/random rim streaks, borderless ice-blue focused inputs, borderless Relay service pill and test-connection notice banners; split portrait Settings into 3 cards and streamlined MCP cards.",
+            "Added distinct dual-pane file vector icons (folder, APK cube, archive zipper box, image, video, audio, code, document) and 3-node MCP icons; simplified Open Source Licenses and updated About LinkMirror core capabilities.",
+            "Fixed intercom/virtual mic/audio file disconnects: FakeContext attribution fix in MicServer, trap HUP quoting and PCM v2 framing, grep -al replacing toybox pkill -9 -f self-kill (137) and Android 11 tr spin, plus saved audio capture source persistence.",
+          ],
+        },
+        {
           version: "v2.7.18",
           date: "2026-12-31",
-          latest: true,
           items: [
             "Full Shizuku / Sui Binder IPC local privileged backend (Phases 1–3): isolated UserService powering files, apps, Logcat, MCP(LOCAL), and layout inspector with execDuplex UiServer, streaming screencap/install, and direct system Binder calls.",
             "Added pure-Kotlin ZIP/TAR/TAR.GZ archive viewer with atomic in-place editing, shared zoomable image preview, extract-to-subfolder toggle, and faster multi-protocol deletion.",
