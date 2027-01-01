@@ -2,6 +2,7 @@
   "version": "ppocrv3-mobile-fp16",
   "file": "ocr-ppocrv3-mobile-fp16.zip",
   "url": "https://020892.xyz/downloads/ocr-ppocrv3-mobile-fp16.zip?rev=b322ae5",
+  "fallbackUrl": "https://github.com/yesweitao/linkmirror-docs/releases/download/ocr-ppocrv3-mobile-fp16/ocr-ppocrv3-mobile-fp16.zip",
   "sizeBytes": 4927263,
   "sha256": "b322ae5411726b8bfee077203b3334e5b70cb1d7e60aa25561d0e5e3cca11b8a",
   "files": [

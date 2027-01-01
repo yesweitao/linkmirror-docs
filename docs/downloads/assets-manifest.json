@@ -1,0 +1,49 @@
+{
+  "repo": "yesweitao/linkmirror-docs",
+  "cdnBase": "https://020892.xyz/downloads",
+  "updatedAt": "2027-01-01T07:24:20Z",
+  "assets": {
+    "lm-2.7.18-arm64-v8a.apk": {
+      "tag": "v2.7.18",
+      "url": "https://github.com/yesweitao/linkmirror-docs/releases/download/v2.7.18/lm-2.7.18-arm64-v8a.apk",
+      "cdnUrl": "https://020892.xyz/downloads/lm-2.7.18-arm64-v8a.apk?rev=e6a43b7",
+      "sizeBytes": 11664746,
+      "sha256": "e6a43b7870555ae1ff993e7db78aeb210e6d71bebc6b927936c54d1979fb7b31"
+    },
+    "lm-view-hook-1.2.1.apk": {
+      "tag": "viewhook-v1.2.1",
+      "url": "https://github.com/yesweitao/linkmirror-docs/releases/download/viewhook-v1.2.1/lm-view-hook-1.2.1.apk",
+      "cdnUrl": "https://020892.xyz/downloads/lm-view-hook-1.2.1.apk?rev=a3183a4",
+      "sizeBytes": 78291,
+      "sha256": "a3183a4e75bd6b4d43eb5c2d8c99dbac602a8eb9bd424c5c4da8aafa7e25cdf3"
+    },
+    "linkmirror-relay-linux-amd64": {
+      "tag": "relay-v2.3.0",
+      "url": "https://github.com/yesweitao/linkmirror-docs/releases/download/relay-v2.3.0/linkmirror-relay-linux-amd64",
+      "cdnUrl": "https://020892.xyz/downloads/linkmirror-relay-linux-amd64?rev=48c01e5",
+      "sizeBytes": 6750392,
+      "sha256": "48c01e599ec89d24a1d62f0a7a3b0de949e2f62453de42942370eb69a5dee1b5"
+    },
+    "linkmirror-relay-linux-arm64": {
+      "tag": "relay-v2.3.0",
+      "url": "https://github.com/yesweitao/linkmirror-docs/releases/download/relay-v2.3.0/linkmirror-relay-linux-arm64",
+      "cdnUrl": "https://020892.xyz/downloads/linkmirror-relay-linux-arm64?rev=48d7b19",
+      "sizeBytes": 6357176,
+      "sha256": "48d7b19596c92281f19045c2fab506156a4ec40f47d87aa41bbc157f06c85062"
+    },
+    "ocr-ppocrv3-mobile-fp16.zip": {
+      "tag": "ocr-ppocrv3-mobile-fp16",
+      "url": "https://github.com/yesweitao/linkmirror-docs/releases/download/ocr-ppocrv3-mobile-fp16/ocr-ppocrv3-mobile-fp16.zip",
+      "cdnUrl": "https://020892.xyz/downloads/ocr-ppocrv3-mobile-fp16.zip?rev=b322ae5",
+      "sizeBytes": 4927263,
+      "sha256": "b322ae5411726b8bfee077203b3334e5b70cb1d7e60aa25561d0e5e3cca11b8a"
+    },
+    "Trime-Gboard-Pro-v2.5.0-OP13T-User.zip": {
+      "tag": "trime-gboard-pro-v2.5.0",
+      "url": "https://github.com/yesweitao/linkmirror-docs/releases/download/trime-gboard-pro-v2.5.0/Trime-Gboard-Pro-v2.5.0-OP13T-User.zip",
+      "cdnUrl": "https://020892.xyz/downloads/Trime-Gboard-Pro-v2.5.0-OP13T-User.zip?rev=c5d8308",
+      "sizeBytes": 45778782,
+      "sha256": "c5d8308012b69c516ba9577ddc123b972f108e333d6e640b6b0fd821d6d43d7c"
+    }
+  }
+}

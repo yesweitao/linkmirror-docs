@@ -4,6 +4,7 @@
   "releaseDate": "2026-12-31",
   "apkFile": "lm-2.7.18-arm64-v8a.apk",
   "apkUrl": "https://020892.xyz/downloads/lm-2.7.18-arm64-v8a.apk?rev=e6a43b7",
+  "fallbackUrl": "https://github.com/yesweitao/linkmirror-docs/releases/download/v2.7.18/lm-2.7.18-arm64-v8a.apk",
   "sizeBytes": 11664746,
   "sha256": "e6a43b7870555ae1ff993e7db78aeb210e6d71bebc6b927936c54d1979fb7b31",
   "changelog": "1）集成 Shizuku / Sui Binder IPC 本机特权执行层（三期全闭环）：接入 dev.rikka.shizuku API/Provider 13.1.5 与独立 UserService（仅主进程绑定，不静默弹 su），打通文件/归档/编辑器/图片预览/Logcat/应用管理/MCP(LOCAL) 与布局检查器免端口运行；支持双向管道 execDuplex 拉起常驻 UiServer、流式 openArgvStream 截屏与流式安装（零 /data/local/tmp 残留），并在特权进程内直调 IPackageManager/IActivityManager/IPermissionManager 加速包列表、强停与权限补授，收口冷启竞态避免误抢 5555 环回端口（覆盖 App/升级重启/开机自愈/Logcat/.apks/MCP 作用域）。2）新增纯 Kotlin 高性能压缩包查看器与增强：支持 ZIP/TAR/TAR.GZ 分段读取与浏览、包内文本经代码编辑器原地原子回写、文件管理器与压缩包通用缩放图片预览、解压创建同名子文件夹选项（128KB 复用缓冲与 Zip Slip 校验）及多协议高速删除。3）增强双栏文件管理器与权限体验：展开态焦点感知手势返回、修复右栏空提示叠字与系统目录/Android/data/obb 访问（流式 ls 规避 512KB Binder 上限、单引号安全转义与真实错误提示），补齐本机/系统根目录「修改权限 (chmod)」（移除 REMOTE_FS 误显、支持八进制校验/预填当前权限与真实回执），并修复远程覆盖安装 LinkMirror 自身断连误报失败与 59% 进度停滞。4）包含同版本 USB 有线投屏优先 TCP:27600（峰值 flush 降至 7~10ms）、USB OTG 拔线防空转/FD 回收、Fastboot 16KB 分片写出与 30s 授权优化、lm_server.jar gzip 推送与 Conscrypt 2.7.0 Android 9–11 无线配对兼容。",
