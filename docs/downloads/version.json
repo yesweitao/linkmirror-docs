@@ -1,12 +1,12 @@
 {
-  "version": "2.7.19",
-  "versionCode": 286,
+  "version": "2.7.20",
+  "versionCode": 287,
   "releaseDate": "2027-01-01",
-  "apkFile": "lm-2.7.19-arm64-v8a.apk",
-  "apkUrl": "https://020892.xyz/downloads/lm-2.7.19-arm64-v8a.apk?rev=72fbd6a",
-  "fallbackUrl": "https://github.com/yesweitao/linkmirror-docs/releases/download/v2.7.19/lm-2.7.19-arm64-v8a.apk",
+  "apkFile": "lm-2.7.20-arm64-v8a.apk",
+  "apkUrl": "https://020892.xyz/downloads/lm-2.7.20-arm64-v8a.apk?rev=1e41e49",
+  "fallbackUrl": "https://github.com/yesweitao/linkmirror-docs/releases/download/v2.7.20/lm-2.7.20-arm64-v8a.apk",
   "sizeBytes": 11714179,
-  "sha256": "72fbd6a6734750e363766c88abe7e6320843c10f23e75f2d0b726134ea8d4f84",
-  "changelog": "1）静谧微晶 4.0（Calm Microcrystal 4.0）无棱线雾面玻璃全面落地：去除亮白/随机高光棱线，输入框选中态完全去描边仅以冰蓝柔底提亮；去除中继入口按钮、测试连接成功提示条及多余控件描边；竖屏设置拆分为 3 张独立浮岛卡片并收简 MCP 状态徽章、协作通道与 SKILL.md 卡片排版。2）双栏文件管理配套矢量图标全面换新：新增文件夹、返回上级、APK 立方体、压缩包拉链盒、图片、视频、音频、代码/配置、文本 8 类矢量图标与分色着色，并同步更新 MCP 三环矢量图标与「关于 LinkMirror」核心功能说明、简化开源许可页。3）彻底修复远程双向对讲、虚拟麦与发音频自动断开问题：MicServer 复用 FakeContext 解决 Android 12+ uid=2000 AudioFlinger EX_SECURITY 拒接；修复 su -c 内 trap HUP 单引号截断及 PCM 回退误发 v1 帧；替换 toybox 0.8.15 pkill -9 -f 自杀断链（137）与 Android 11 tr 空转，改用 grep -al 精准清理并支持确定性拒接快速失败；同步修复远程音频来源重连重置为仅系统的问题。",
-  "changelogEn": "1) Rolled out Calm Microcrystal 4.0 rimless frosted glass across the app: removed bright/random specular rim streaks, borderless ice-blue focused inputs, borderless Relay service pill and test-connection notice banners; split portrait Settings into 3 floating cards and streamlined MCP status badges, governance, and SKILL.md cards. 2) Refreshed the dual-pane file bridge vector icon suite with distinct icons and semantic tints for folders, parent folder, APKs, archives, images, video, audio, code/config, and documents, plus updated 3-node MCP icons, simplified Open Source Licenses, and refreshed About LinkMirror core capabilities. 3) Fixed automatic disconnects across full-duplex intercom, virtual mic, and audio file injection: reused FakeContext in MicServer to resolve Android 12+ uid=2000 EX_SECURITY rejections; fixed trap HUP quoting and PCM fallback v2 framing; replaced toybox 0.8.15 pkill -9 -f self-kill (137) and Android 11 tr spin with grep -al safe cleanup and fast-fail deterministic handshake errors; preserved saved remote audio capture source on fresh connect."
+  "sha256": "1e41e49ca0fadb1479c0a349be6e1c9e4887b5ab8f2a6fb6fea7939ec55fcf9e",
+  "changelog": "1）修复静谧微晶 4.0 下打开全局布局分析闪退问题：LocalWireframeView.glassTopBg() 改为按 LayerDrawable.numberOfLayers 动态设置 inset，消除 2 层液态玻璃底图硬编码 setLayerInset(2) 导致的 ArrayIndexOutOfBoundsException。2）修复本机无障碍模式报「当前窗口列表不可用」（windows_unavailable）：LinkMirrorPrivUserService 双向管道输入线程结束时强制回收子进程防 q.UiServer 僵尸独占 UiAutomation；UiServer.connectAutomation() 新增 isAutomationConnected() 校验与无 flag 回退，失效即断开让位；RemoteUiEngine 遇到 windows_unavailable 自动清理残留并重试，并同步将 RemoteUiEngine / AdbSessionManager 中的 toybox pkill -f 替换为 grep -al 精准清理。",
+  "changelogEn": "1) Fixed Layout Inspector crash on Calm Microcrystal 4.0: updated LocalWireframeView.glassTopBg() to apply LayerDrawable insets dynamically via numberOfLayers, resolving ArrayIndexOutOfBoundsException on 2-layer glass backgrounds. 2) Fixed local accessibility mode reporting windows_unavailable: ensured LinkMirrorPrivUserService duplex stdin teardown forcibly cleans up child q.UiServer processes to prevent UiAutomation slot leaks; added isAutomationConnected() verification and flagless fallback in UiServer.connectAutomation(); added automatic cleanup-and-retry on windows_unavailable in RemoteUiEngine; replaced toybox pkill -f with grep -al safe cleanup in RemoteUiEngine and AdbSessionManager."
 }

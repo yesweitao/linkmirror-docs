@@ -1,7 +1,7 @@
 {
   "repo": "yesweitao/linkmirror-docs",
   "cdnBase": "https://020892.xyz/downloads",
-  "updatedAt": "2027-01-01T16:21:43Z",
+  "updatedAt": "2027-01-01T18:40:50Z",
   "assets": {
     "lm-2.7.18-arm64-v8a.apk": {
       "tag": "v2.7.18",
@@ -51,6 +51,13 @@
       "cdnUrl": "https://020892.xyz/downloads/lm-2.7.19-arm64-v8a.apk?rev=72fbd6a",
       "sizeBytes": 11714179,
       "sha256": "72fbd6a6734750e363766c88abe7e6320843c10f23e75f2d0b726134ea8d4f84"
+    },
+    "lm-2.7.20-arm64-v8a.apk": {
+      "tag": "v2.7.20",
+      "url": "https://github.com/yesweitao/linkmirror-docs/releases/download/v2.7.20/lm-2.7.20-arm64-v8a.apk",
+      "cdnUrl": "https://020892.xyz/downloads/lm-2.7.20-arm64-v8a.apk?rev=1e41e49",
+      "sizeBytes": 11714179,
+      "sha256": "1e41e49ca0fadb1479c0a349be6e1c9e4887b5ab8f2a6fb6fea7939ec55fcf9e"
     }
   }
 }

@@ -11,14 +11,14 @@ hide:
 <div class="lm-hero-copy">
 <a class="lm-version-pill" href="changelog/" data-lm-changelog="1">
 <span class="lm-pulse-dot" aria-hidden="true"></span>
-<span>v2.7.19 · Android 9+ (arm64-v8a) · 2027-01-01</span>
+<span>v2.7.20 · Android 9+ (arm64-v8a) · 2027-01-01</span>
 </a>
 <h1 class="lm-hero-title">All-in-One Android <span class="lm-gradient-text">ADB Mirroring</span>, SSH Terminal &amp; <span class="lm-gradient-text">AI MCP</span> Hub</h1>
 <p class="lm-hero-subtitle">Low-latency multi-touch control without root, built-in VPN-free Tailscale mesh, WebRTC cross-network relay, and an embedded MCP server—unifying phones, Linux hosts, routers, and Fastboot hardware in one mobile cockpit.</p>
 <div class="lm-cta-row">
-<a class="lm-btn lm-btn-primary" href="../downloads/lm-2.7.19-arm64-v8a.apk?rev=72fbd6a">
+<a class="lm-btn lm-btn-primary" href="../downloads/lm-2.7.20-arm64-v8a.apk?rev=1e41e49">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
-<span>Download lm-2.7.19-arm64-v8a.apk</span>
+<span>Download lm-2.7.20-arm64-v8a.apk</span>
 </a>
 <a class="lm-btn lm-btn-secondary" href="../relay-server/">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><circle cx="7" cy="7" r="1"/><circle cx="7" cy="17" r="1"/></svg>
@@ -190,7 +190,7 @@ hide:
 
 ## Quick Links
 
-- **Latest Android APK (`v2.7.19`, `arm64-v8a`, updated `2027-01-01`)**: <a href="../downloads/lm-2.7.19-arm64-v8a.apk?rev=72fbd6a">Download lm-2.7.19-arm64-v8a.apk</a> · <a href="../downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">ViewHook LSPosed Module v1.2.1</a> · <a href="changelog/" data-lm-changelog="1">Changelog</a>
+- **Latest Android APK (`v2.7.20`, `arm64-v8a`, updated `2027-01-01`)**: <a href="../downloads/lm-2.7.20-arm64-v8a.apk?rev=1e41e49">Download lm-2.7.20-arm64-v8a.apk</a> · <a href="../downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">ViewHook LSPosed Module v1.2.1</a> · <a href="changelog/" data-lm-changelog="1">Changelog</a>
 - **Companion Bundle · Trime Gboard Pro (`v2.5.0`, OnePlus 13T / `arm64-v8a`)**: <a href="../downloads/Trime-Gboard-Pro-v2.5.0-OP13T-User.zip?rev=c5d8308">User ZIP (43.7 MiB)</a> · <a href="../features/trime-gboard-pro/">User Guide (ZH)</a>
-- **Highlights**: Calm Microcrystal 4.0 rimless frosted glass (borderless inputs, Relay pill & notice banners), distinct dual-pane file vector icons, full-duplex intercom/virtual mic/audio file disconnect fixes (`FakeContext`, `grep -al` safe cleanup, v2 PCM framing), simplified licenses, and updated About LinkMirror core capabilities.
+- **Highlights**: Fixed Layout Inspector crash on Calm Microcrystal 4.0 (`LayerDrawable` dynamic insets) and local accessibility mode `windows_unavailable` error (duplex `q.UiServer` zombie cleanup, `isAutomationConnected()` guard + flagless fallback, auto-retry, and `grep -al` safe cleanup).
 - **Community**: <a href="https://t.me/+4YnBeslh_7NiYTY1" target="_blank" rel="noopener noreferrer">Join Telegram Group</a> · `weitaosall@gmail.com`

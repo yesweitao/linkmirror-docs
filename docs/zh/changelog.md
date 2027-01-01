@@ -4,6 +4,15 @@
 
 ---
 
+## v2.7.20（2027-01-01）
+
+- **修复全局布局分析闪退**：
+  - `LocalWireframeView.glassTopBg()` 改为按 `numberOfLayers` 动态调用 `setLayerInset`，修复静谧微晶 4.0 将液态玻璃底图由 4 层收敛为 2 层后硬编码 `setLayerInset(2)` 触发 `ArrayIndexOutOfBoundsException` 的问题。
+- **修复本机无障碍模式报「当前窗口列表不可用」（`windows_unavailable`）**：
+  - `LinkMirrorPrivUserService.execDuplex()` 的输入转发线程增加 `finally { proc.destroyForcibly() }`，防止宿主退出或关闭管道后残留 `q.UiServer --stdio` 僵尸进程独占系统唯一 `UiAutomation` 槽位。
+  - `UiServer.connectAutomation()` 新增 `isAutomationConnected()` 探活（校验 `getWindows()` 未抛 `IllegalStateException`）；共存 flag 建连假就绪（`id=-1`）时自动断开并回退无 flag 建连，仍无效则主动断开让位。
+  - `RemoteUiEngine` 收到 `windows_unavailable` 时自动关闭会话、清理残留进程并重试一次；同步将 `RemoteUiEngine.killStale()` 与 `AdbSessionManager` 中的 `pkill -f`（`toybox 0.8.15` 自杀断链）替换为 `MicUplinkEngine.buildSafeServerKillCommand()`（`grep -al` 精准清理）。
+
 ## v2.7.19（2027-01-01）
 
 - **静谧微晶 4.0（Calm Microcrystal 4.0）无棱线雾面玻璃**：

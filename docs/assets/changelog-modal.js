@@ -3,15 +3,24 @@
   var DATA = {
     zh: {
       title: "版本更新记录",
-      latest: "最新 v2.7.19",
+      latest: "最新 v2.7.20",
       fullLabel: "查看完整更新日志 →",
       hint: "按 Esc 或点击遮罩关闭",
       closeLabel: "关闭",
       entries: [
         {
-          version: "v2.7.19",
+          version: "v2.7.20",
           date: "2027-01-01",
           latest: true,
+          items: [
+            "修复静谧微晶 4.0 下打开全局布局分析闪退：LocalWireframeView.glassTopBg() 动态适配 LayerDrawable 层数。",
+            "修复本机无障碍模式报「当前窗口列表不可用」：回收 execDuplex 僵尸 q.UiServer 子进程，UiServer 建连探活与无 flag 回退，RemoteUiEngine 遇 windows_unavailable 自动清理重试。",
+            "将 RemoteUiEngine 与 AdbSessionManager 中的 pkill -f 统一替换为 grep -al 安全清理，避免 toybox 0.8.15 自杀断链。",
+          ],
+        },
+        {
+          version: "v2.7.19",
+          date: "2027-01-01",
           items: [
             "落地静谧微晶 4.0 无棱线雾面玻璃：去高亮棱线、输入框选中态去描边仅靠冰蓝柔底提亮；去除连接页 Relay 按钮与中继测试连接成功提示条描边；竖屏设置拆分 3 卡并收简 MCP 协作/技能卡。",
             "双栏文件管理换新 8 类分类矢量图（文件夹/APK 立方体/压缩包拉链盒/图片/视频/音频/代码/文本）与 MCP 三环图标，简化开源许可页并更新「关于 LinkMirror」核心功能。",
@@ -252,15 +261,24 @@
     },
     en: {
       title: "Release Changelog",
-      latest: "Latest v2.7.19",
+      latest: "Latest v2.7.20",
       fullLabel: "View full changelog →",
       hint: "Press Esc or click backdrop to close",
       closeLabel: "Close",
       entries: [
         {
-          version: "v2.7.19",
+          version: "v2.7.20",
           date: "2027-01-01",
           latest: true,
+          items: [
+            "Fixed Layout Inspector crash on Calm Microcrystal 4.0 by setting LayerDrawable insets dynamically in LocalWireframeView.glassTopBg().",
+            "Fixed local accessibility mode windows_unavailable error: forced child q.UiServer cleanup on duplex teardown, added UiServer isAutomationConnected() check with flagless fallback, and auto-retried after cleanup.",
+            "Replaced toybox pkill -f with grep -al safe cleanup in RemoteUiEngine and AdbSessionManager.",
+          ],
+        },
+        {
+          version: "v2.7.19",
+          date: "2027-01-01",
           items: [
             "Calm Microcrystal 4.0 rimless frosted glass: removed bright/random rim streaks, borderless ice-blue focused inputs, borderless Relay service pill and test-connection notice banners; split portrait Settings into 3 cards and streamlined MCP cards.",
             "Added distinct dual-pane file vector icons (folder, APK cube, archive zipper box, image, video, audio, code, document) and 3-node MCP icons; simplified Open Source Licenses and updated About LinkMirror core capabilities.",

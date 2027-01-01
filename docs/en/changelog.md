@@ -4,6 +4,15 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 
 ---
 
+## v2.7.20 (2027-01-01)
+
+- **Fixed Layout Inspector Crash**:
+  - Updated `LocalWireframeView.glassTopBg()` to iterate `1 until numberOfLayers` when applying `LayerDrawable` insets, resolving `ArrayIndexOutOfBoundsException: length=2; index=2` introduced when Calm Microcrystal 4.0 reduced the glass drawable from 4 layers to 2.
+- **Fixed Local Accessibility Mode `windows_unavailable` Error**:
+  - Added `finally { proc.destroyForcibly() }` to `LinkMirrorPrivUserService.execDuplex()` stdin teardown so dead/closed duplex pipes never leak zombie `q.UiServer --stdio` processes holding Android's single `UiAutomation` slot.
+  - Added `isAutomationConnected()` verification in `UiServer.connectAutomation()` with automatic disconnect and flagless retry when `id=-1` fails to bind, disconnecting cleanly instead of lingering on failure.
+  - Updated `RemoteUiEngine` to close, clean stale servers, and retry once on `windows_unavailable`; replaced `toybox pkill -f` with `MicUplinkEngine.buildSafeServerKillCommand()` (`grep -al` safe cleanup) in both `RemoteUiEngine` and `AdbSessionManager`.
+
 ## v2.7.19 (2027-01-01)
 
 - **Calm Microcrystal 4.0 Rimless Frosted Glass**:
