@@ -11,14 +11,14 @@ hide:
 <div class="lm-hero-copy">
 <a class="lm-version-pill" href="changelog/" data-lm-changelog="1">
 <span class="lm-pulse-dot" aria-hidden="true"></span>
-<span>v2.7.20 · Android 9+ (arm64-v8a) · 2027-01-01</span>
+<span>v2.7.21 · Android 9+ (arm64-v8a) · 2027-01-02</span>
 </a>
 <h1 class="lm-hero-title">手机端全能 <span class="lm-gradient-text">ADB 投屏</span>、SSH 终端与 <span class="lm-gradient-text">AI 自动化</span>控制中心</h1>
 <p class="lm-hero-subtitle">无需 Root 即可低延迟多指触控，支持自建 Relay 中继与 WebRTC P2P 跨公网直连、兼容系统 Tailscale 专网，并内置原生 MCP 服务器。将多台手机、Linux 主机、路由器与 Fastboot 硬件统一收口进同一个掌上控制台。</p>
 <div class="lm-cta-row">
-<a class="lm-btn lm-btn-primary" href="downloads/lm-2.7.20-arm64-v8a.apk?rev=1e41e49">
+<a class="lm-btn lm-btn-primary" href="downloads/lm-2.7.21-arm64-v8a.apk?rev=0fd7a2f">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
-<span>下载 lm-2.7.20-arm64-v8a.apk</span>
+<span>下载 lm-2.7.21-arm64-v8a.apk</span>
 </a>
 <a class="lm-btn lm-btn-secondary" href="relay-server/">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><circle cx="7" cy="7" r="1"/><circle cx="7" cy="17" r="1"/></svg>
@@ -27,7 +27,7 @@ hide:
 <a class="lm-btn lm-btn-ghost" href="getting-started/">查看文档 →</a>
 </div>
 <div class="lm-sub-downloads">
-<a href="downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">ViewHook 模块 v1.2.1</a>
+<a href="downloads/lm-view-hook-1.2.2.apk?rev=c7ba18a">ViewHook 模块 v1.2.2</a>
 <a href="downloads/linkmirror-relay-linux-amd64">中继 v2.3.0 · amd64</a>
 <a href="downloads/linkmirror-relay-linux-arm64">中继 v2.3.0 · arm64</a>
 <a href="downloads/Trime-Gboard-Pro-v2.5.0-OP13T-User.zip?rev=c5d8308">Trime Gboard Pro v2.5.0</a>
@@ -57,12 +57,12 @@ hide:
 <div class="lm-phone-stage">
 <div class="lm-float-badge lm-float-badge--top" aria-hidden="true">
 <span class="lm-pulse-dot"></span>
-<span>Tailscale · Relay</span>
+<span>WebRTC P2P · Relay</span>
 </div>
 <div class="lm-phone" role="img" aria-label="LinkMirror 主界面：实时仪表、Relay 连接与设备列表">
 <div class="lm-phone-screen">
 <div class="lm-phone-viewport">
-<img class="lm-phone-img" src="assets/showcase/hero-home.webp" alt="LinkMirror 连接管理主界面（深色模式完整截图）" width="608" height="1320" loading="eager">
+<img class="lm-phone-img" src="assets/showcase/hero-home.webp?rev=2721" alt="LinkMirror 连接管理主界面（静谧微晶 4.0 深色实机截图）" width="608" height="1320" loading="eager">
 </div>
 </div>
 </div>
@@ -154,11 +154,11 @@ hide:
 <div class="lm-phone lm-phone--showcase">
 <div class="lm-phone-screen">
 <div class="lm-phone-viewport">
-<img class="lm-phone-slide is-active" src="assets/showcase/tab-mirror.webp" alt="实时中继投屏画面：深色液态玻璃控制栏与远程 OnePlus PHB110 屏幕" data-caption="实时跨公网中继投屏 · 低延迟镜像 PHB110 画面、录屏、对讲与导航" width="608" height="1320" loading="eager">
-<img class="lm-phone-slide" src="assets/showcase/tab-network.webp" alt="中继服务设备列表与出口网关" data-caption="中继与跨公网设备面板 · 10.248.0.0/16 虚拟网、出口网关与 10809 代理" width="608" height="1320" loading="lazy" aria-hidden="true">
-<img class="lm-phone-slide" src="assets/showcase/tab-terminal.webp" alt="PTY 终端与应用管理界面" data-caption="PTY 终端与工具抽屉 · 本机 ADB 终端、扩展键栏与系统应用管理" width="608" height="1320" loading="lazy" aria-hidden="true">
-<img class="lm-phone-slide" src="assets/showcase/tab-mcp.webp" alt="内置 MCP 服务器：运行状态、渠道地址与 Web 控制台旁路" data-caption="MCP 服务器控制台 · 运行状态、接入渠道与 Web 控制台（:8765 / :8766）" width="608" height="1320" loading="lazy" aria-hidden="true">
-<img class="lm-phone-slide" src="assets/showcase/tab-toolbox.webp" alt="软件设置与底层工具箱：液态玻璃、常驻端口、布局分析、eBPF 抓包与更新" data-caption="系统设置与工具箱 · 液态玻璃、常驻端口 5555、布局分析与 eBPF 抓包" width="608" height="1320" loading="lazy" aria-hidden="true">
+<img class="lm-phone-slide is-active" src="assets/showcase/tab-mirror.webp?rev=2721" alt="实时中继投屏画面：静谧微晶 4.0 控制栏与 GMS on ARM64 实机画面" data-caption="实时跨公网中继投屏 · 低延迟镜像 GMS on ARM64、录屏、对讲与导航" width="608" height="1320" loading="eager">
+<img class="lm-phone-slide" src="assets/showcase/tab-network.webp?rev=2721" alt="中继服务四页签设备列表与出口网关" data-caption="中继中心（设备/网络/被控/设置）· 10.248.0.0/16 虚拟网、出口网关与 10809 代理" width="608" height="1320" loading="lazy" aria-hidden="true">
+<img class="lm-phone-slide" src="assets/showcase/tab-terminal.webp?rev=2721" alt="终端控制台与跨端双栏文件桥" data-caption="终端与双栏文件桥 · 远端 /sdcard 与本机主存储并排直传（零落盘）" width="608" height="1320" loading="lazy" aria-hidden="true">
+<img class="lm-phone-slide" src="assets/showcase/tab-mcp.webp?rev=2721" alt="内置 MCP 服务器：运行状态、渠道地址与认证控制台" data-caption="MCP 服务器控制台 · 18 工具网关、Bearer 认证、审计与技能工作台（:8765）" width="608" height="1320" loading="lazy" aria-hidden="true">
+<img class="lm-phone-slide" src="assets/showcase/tab-toolbox.webp?rev=2721" alt="软件设置与底层工具箱：v2.7.21 静谧微晶 4.0 三卡分栏" data-caption="系统设置与工具箱（v2.7.21）· 液态玻璃、后台小窗、布局分析与 eBPF 抓包" width="608" height="1320" loading="lazy" aria-hidden="true">
 </div>
 </div>
 </div>
@@ -177,7 +177,7 @@ hide:
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
 </button>
 </div>
-<p class="lm-preview-caption">实时跨公网中继投屏 · 低延迟镜像 PHB110 画面、录屏、对讲与导航</p>
+<p class="lm-preview-caption">实时跨公网中继投屏 · 低延迟镜像 GMS on ARM64、录屏、对讲与导航</p>
 </div>
 </div>
 </section>
@@ -191,7 +191,7 @@ hide:
 
     ---
 
-    下载最新安装包 `v2.7.20`（2027-01-01），了解主控端与被控端角色分工、权限配置与五页导航。
+    下载最新安装包 `v2.7.21`（2027-01-02），了解主控端与被控端角色分工、权限配置与五页导航。
 
     [:octicons-arrow-right-24: 前往快速开始](getting-started/index.md)
 
@@ -271,4 +271,4 @@ flowchart LR
 ```
 
 !!! tip "最新版本下载"
-    当前最新生产版本为 **LinkMirror v2.7.20（`arm64-v8a`，更新于 `2027-01-01`，`11.17 MiB`）**，可直接从文档站下载 APK：[前往下载与安装](getting-started/install.md) · [查看版本更新记录](changelog.md){ data-lm-changelog="1" } · [加入 Telegram 群组](https://t.me/+4YnBeslh_7NiYTY1)。本次更新修复静谧微晶 4.0 下全局布局分析闪退，并彻底修复本机无障碍模式报「当前窗口列表不可用」（僵尸 `q.UiServer` 回收、建连探活与无 flag 回退、`windows_unavailable` 自动清理重试及 `grep -al` 安全清理）。
+    当前最新生产版本为 **LinkMirror v2.7.21（`arm64-v8a`，更新于 `2027-01-02`，`11.23 MiB`）**，可直接从文档站下载 APK：[前往下载与安装](getting-started/install.md) · [查看版本更新记录](changelog.md){ data-lm-changelog="1" } · [加入 Telegram 群组](https://t.me/+4YnBeslh_7NiYTY1)。本次更新修复 Shizuku / Sui 自升级冷启重绑卡死与协程取消漏放，落地 eBPF 三栏工作台（流量/诊断/工具）、全局布局自动化分析与 MCP 命令预设、中继四页签拆分及全量构建/CI 门禁升级（Gradle 8.14.9 + R8 9.1.57 + 三个 `:core:*` 纯 JVM 模块，配套 ViewHook `v1.2.2`）。

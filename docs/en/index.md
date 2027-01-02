@@ -11,14 +11,14 @@ hide:
 <div class="lm-hero-copy">
 <a class="lm-version-pill" href="changelog/" data-lm-changelog="1">
 <span class="lm-pulse-dot" aria-hidden="true"></span>
-<span>v2.7.20 · Android 9+ (arm64-v8a) · 2027-01-01</span>
+<span>v2.7.21 · Android 9+ (arm64-v8a) · 2027-01-02</span>
 </a>
 <h1 class="lm-hero-title">All-in-One Android <span class="lm-gradient-text">ADB Mirroring</span>, SSH Terminal &amp; <span class="lm-gradient-text">AI MCP</span> Hub</h1>
 <p class="lm-hero-subtitle">Low-latency multi-touch control without root, self-hosted Relay with WebRTC P2P traversal, system Tailscale recognition, and an embedded MCP server—unifying phones, Linux hosts, routers, and Fastboot hardware in one mobile cockpit.</p>
 <div class="lm-cta-row">
-<a class="lm-btn lm-btn-primary" href="../downloads/lm-2.7.20-arm64-v8a.apk?rev=1e41e49">
+<a class="lm-btn lm-btn-primary" href="../downloads/lm-2.7.21-arm64-v8a.apk?rev=0fd7a2f">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
-<span>Download lm-2.7.20-arm64-v8a.apk</span>
+<span>Download lm-2.7.21-arm64-v8a.apk</span>
 </a>
 <a class="lm-btn lm-btn-secondary" href="../relay-server/">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><circle cx="7" cy="7" r="1"/><circle cx="7" cy="17" r="1"/></svg>
@@ -27,7 +27,7 @@ hide:
 <a class="lm-btn lm-btn-ghost" href="../getting-started/">Read Docs →</a>
 </div>
 <div class="lm-sub-downloads">
-<a href="../downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">ViewHook Module v1.2.1</a>
+<a href="../downloads/lm-view-hook-1.2.2.apk?rev=c7ba18a">ViewHook Module v1.2.2</a>
 <a href="../downloads/linkmirror-relay-linux-amd64">Relay v2.3.0 · amd64</a>
 <a href="../downloads/linkmirror-relay-linux-arm64">Relay v2.3.0 · arm64</a>
 <a href="../downloads/Trime-Gboard-Pro-v2.5.0-OP13T-User.zip?rev=c5d8308">Trime Gboard Pro v2.5.0</a>
@@ -57,12 +57,12 @@ hide:
 <div class="lm-phone-stage">
 <div class="lm-float-badge lm-float-badge--top" aria-hidden="true">
 <span class="lm-pulse-dot"></span>
-<span>Tailscale · Relay</span>
+<span>WebRTC P2P · Relay</span>
 </div>
 <div class="lm-phone" role="img" aria-label="LinkMirror main dashboard showing telemetry and relay devices">
 <div class="lm-phone-screen">
 <div class="lm-phone-viewport">
-<img class="lm-phone-img" src="../assets/showcase/hero-home.webp" alt="LinkMirror home dashboard (full dark mode screenshot)" width="608" height="1320" loading="eager">
+<img class="lm-phone-img" src="../assets/showcase/hero-home.webp?rev=2721" alt="LinkMirror home dashboard (Calm Microcrystal 4.0 dark mode screenshot)" width="608" height="1320" loading="eager">
 </div>
 </div>
 </div>
@@ -154,11 +154,11 @@ hide:
 <div class="lm-phone lm-phone--showcase">
 <div class="lm-phone-screen">
 <div class="lm-phone-viewport">
-<img class="lm-phone-slide is-active" src="../assets/showcase/tab-mirror.webp" alt="Live cross-network relay screen mirroring of OnePlus PHB110" data-caption="Live relay mirroring · PHB110 stream, recording, intercom &amp; nav keys" width="608" height="1320" loading="eager">
-<img class="lm-phone-slide" src="../assets/showcase/tab-network.webp" alt="Relay device list and exit gateway" data-caption="Relay device hub · 10.248.0.0/16 mesh, exit node &amp; 10809 proxy" width="608" height="1320" loading="lazy" aria-hidden="true">
-<img class="lm-phone-slide" src="../assets/showcase/tab-terminal.webp" alt="PTY terminal and app manager drawer" data-caption="PTY terminal &amp; drawer · local ADB shell, shortcut bar &amp; app manager" width="608" height="1320" loading="lazy" aria-hidden="true">
-<img class="lm-phone-slide" src="../assets/showcase/tab-mcp.webp" alt="Embedded MCP server panel with channels and Web Console" data-caption="MCP server console · channels, Bearer token &amp; Web Console (:8765 / :8766)" width="608" height="1320" loading="lazy" aria-hidden="true">
-<img class="lm-phone-slide" src="../assets/showcase/tab-toolbox.webp" alt="Settings and toolbox screen with Liquid Glass slider and eBPF capture" data-caption="Settings &amp; toolbox · Liquid Glass, port 5555, layout inspector &amp; eBPF" width="608" height="1320" loading="lazy" aria-hidden="true">
+<img class="lm-phone-slide is-active" src="../assets/showcase/tab-mirror.webp?rev=2721" alt="Live cross-network relay screen mirroring of GMS on ARM64" data-caption="Live relay mirroring · GMS on ARM64 stream, recording, intercom &amp; nav keys" width="608" height="1320" loading="eager">
+<img class="lm-phone-slide" src="../assets/showcase/tab-network.webp?rev=2721" alt="Relay hub four-tab device list and exit gateway" data-caption="Relay hub (Devices / Network / Agent / Settings) · 10.248.0.0/16 mesh &amp; 10809 proxy" width="608" height="1320" loading="lazy" aria-hidden="true">
+<img class="lm-phone-slide" src="../assets/showcase/tab-terminal.webp?rev=2721" alt="Terminal console and dual-pane file bridge" data-caption="Terminal &amp; dual-pane file bridge · remote /sdcard alongside local storage" width="608" height="1320" loading="lazy" aria-hidden="true">
+<img class="lm-phone-slide" src="../assets/showcase/tab-mcp.webp?rev=2721" alt="Embedded MCP server panel with channels and auth" data-caption="MCP server console · 18-tool gateway, Bearer auth, audit &amp; skills (:8765)" width="608" height="1320" loading="lazy" aria-hidden="true">
+<img class="lm-phone-slide" src="../assets/showcase/tab-toolbox.webp?rev=2721" alt="Settings and toolbox screen v2.7.21 Calm Microcrystal 4.0" data-caption="Settings &amp; toolbox (v2.7.21) · Liquid Glass, floating window, layout inspector &amp; eBPF" width="608" height="1320" loading="lazy" aria-hidden="true">
 </div>
 </div>
 </div>
@@ -177,7 +177,7 @@ hide:
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
 </button>
 </div>
-<p class="lm-preview-caption">Live relay mirroring · PHB110 stream, recording, intercom &amp; nav keys</p>
+<p class="lm-preview-caption">Live relay mirroring · GMS on ARM64 stream, recording, intercom &amp; nav keys</p>
 </div>
 </div>
 </section>
@@ -190,7 +190,7 @@ hide:
 
 ## Quick Links
 
-- **Latest Android APK (`v2.7.20`, `arm64-v8a`, updated `2027-01-01`)**: <a href="../downloads/lm-2.7.20-arm64-v8a.apk?rev=1e41e49">Download lm-2.7.20-arm64-v8a.apk</a> · <a href="../downloads/lm-view-hook-1.2.1.apk?rev=a3183a4">ViewHook LSPosed Module v1.2.1</a> · <a href="changelog/" data-lm-changelog="1">Changelog</a>
+- **Latest Android APK (`v2.7.21`, `arm64-v8a`, updated `2027-01-02`)**: <a href="../downloads/lm-2.7.21-arm64-v8a.apk?rev=0fd7a2f">Download lm-2.7.21-arm64-v8a.apk</a> · <a href="../downloads/lm-view-hook-1.2.2.apk?rev=c7ba18a">ViewHook LSPosed Module v1.2.2</a> · <a href="changelog/" data-lm-changelog="1">Changelog</a>
 - **Companion Bundle · Trime Gboard Pro (`v2.5.0`, OnePlus 13T / `arm64-v8a`)**: <a href="../downloads/Trime-Gboard-Pro-v2.5.0-OP13T-User.zip?rev=c5d8308">User ZIP (43.7 MiB)</a> · <a href="../features/trime-gboard-pro/">User Guide (ZH)</a>
-- **Highlights**: Fixed Layout Inspector crash on Calm Microcrystal 4.0 (`LayerDrawable` dynamic insets) and local accessibility mode `windows_unavailable` error (duplex `q.UiServer` zombie cleanup, `isAutomationConnected()` guard + flagless fallback, auto-retry, and `grep -al` safe cleanup).
+- **Highlights**: Fixed Shizuku/Sui cold-rebind hang on self-upgrade (`>120s` → `~5s`), zeroed `suspend` `CancellationException` swallows, guarded floating frame thickness `<1dp`, refactored eBPF workbench into Traffic/Diagnose/Tools tabs, added Layout Automation Analyzer & MCP preset tab, split Relay Hub into 4 tabs, and upgraded build/CI stack (Gradle `8.14.9`, R8 `9.1.57`, `:core:common`/`:core:protocol`/`:core:transport` modules).
 - **Community**: <a href="https://t.me/+4YnBeslh_7NiYTY1" target="_blank" rel="noopener noreferrer">Join Telegram Group</a> · `weitaosall@gmail.com`

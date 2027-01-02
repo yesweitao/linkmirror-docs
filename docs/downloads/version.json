@@ -1,12 +1,12 @@
 {
-  "version": "2.7.20",
-  "versionCode": 287,
-  "releaseDate": "2027-01-01",
-  "apkFile": "lm-2.7.20-arm64-v8a.apk",
-  "apkUrl": "https://020892.xyz/downloads/lm-2.7.20-arm64-v8a.apk?rev=1e41e49",
-  "fallbackUrl": "https://github.com/yesweitao/linkmirror-docs/releases/download/v2.7.20/lm-2.7.20-arm64-v8a.apk",
-  "sizeBytes": 11714179,
-  "sha256": "1e41e49ca0fadb1479c0a349be6e1c9e4887b5ab8f2a6fb6fea7939ec55fcf9e",
-  "changelog": "1）修复静谧微晶 4.0 下打开全局布局分析闪退问题：LocalWireframeView.glassTopBg() 改为按 LayerDrawable.numberOfLayers 动态设置 inset，消除 2 层液态玻璃底图硬编码 setLayerInset(2) 导致的 ArrayIndexOutOfBoundsException。2）修复本机无障碍模式报「当前窗口列表不可用」（windows_unavailable）：LinkMirrorPrivUserService 双向管道输入线程结束时强制回收子进程防 q.UiServer 僵尸独占 UiAutomation；UiServer.connectAutomation() 新增 isAutomationConnected() 校验与无 flag 回退，失效即断开让位；RemoteUiEngine 遇到 windows_unavailable 自动清理残留并重试，并同步将 RemoteUiEngine / AdbSessionManager 中的 toybox pkill -f 替换为 grep -al 精准清理。",
-  "changelogEn": "1) Fixed Layout Inspector crash on Calm Microcrystal 4.0: updated LocalWireframeView.glassTopBg() to apply LayerDrawable insets dynamically via numberOfLayers, resolving ArrayIndexOutOfBoundsException on 2-layer glass backgrounds. 2) Fixed local accessibility mode reporting windows_unavailable: ensured LinkMirrorPrivUserService duplex stdin teardown forcibly cleans up child q.UiServer processes to prevent UiAutomation slot leaks; added isAutomationConnected() verification and flagless fallback in UiServer.connectAutomation(); added automatic cleanup-and-retry on windows_unavailable in RemoteUiEngine; replaced toybox pkill -f with grep -al safe cleanup in RemoteUiEngine and AdbSessionManager."
+  "version": "2.7.21",
+  "versionCode": 288,
+  "releaseDate": "2027-01-02",
+  "apkFile": "lm-2.7.21-arm64-v8a.apk",
+  "apkUrl": "https://020892.xyz/downloads/lm-2.7.21-arm64-v8a.apk?rev=0fd7a2f",
+  "fallbackUrl": "https://github.com/yesweitao/linkmirror-docs/releases/download/v2.7.21/lm-2.7.21-arm64-v8a.apk",
+  "sizeBytes": 11771523,
+  "sha256": "0fd7a2f2eb76caa18e6f93eb1a9d1e0bba7564e1f3c8a697ca75691928bf7c23",
+  "changelog": "1）修复 Shizuku / Sui 自升级冷启重绑卡死（由 >120s 收敛至 ~5s），补齐 LocalAdbLoopback 与 LanAdbScanner 协程取消透传（CancellationException 漏放归零）及悬浮窗边框 <1dp 崩溃保护。2）eBPF 抓包工作台拆分为「流量 / 诊断 / 工具」三栏；全局布局分析新增自动化问题分析与 MCP 命令预设页签；中继中心拆分为「设备 / 网络 / 被控 / 设置」四页签，同步拆分双栏文件/应用桥、Scrcpy 与主界面大组件。3）工程与构建链升级至 Gradle 8.14.9 + R8 9.1.57（清零 Kotlin 元数据告警），抽离 :core:common / :core:protocol / :core:transport 三个纯 JVM 模块与全量 CI/跨端协议校验门禁（配套 ViewHook 模块同步升至 v1.2.2）。",
+  "changelogEn": "1) Fixed Shizuku/Sui cold-rebind hang after self-upgrade (>120s down to ~5s), ensured CancellationException rethrow across LocalAdbLoopback and LanAdbScanner (0 suspend swallows), and guarded floating frame thickness <1dp against coercion crashes. 2) Refactored eBPF workbench into Traffic / Diagnose / Tools tabs, added Layout Automation Analyzer & MCP preset tab in Layout Inspector, split Relay Hub into 4 tabs (Devices / Network / Agent / Settings), and modularized dual-pane file/app bridges, Scrcpy, and MainActivity. 3) Upgraded build stack to Gradle 8.14.9 + R8 9.1.57 (0 Kotlin-metadata warnings), extracted pure-JVM :core:common / :core:protocol / :core:transport modules, added cross-end protocol/hygiene CI gates, and published companion ViewHook v1.2.2."
 }

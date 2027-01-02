@@ -3,15 +3,24 @@
   var DATA = {
     zh: {
       title: "版本更新记录",
-      latest: "最新 v2.7.20",
+      latest: "最新 v2.7.21",
       fullLabel: "查看完整更新日志 →",
       hint: "按 Esc 或点击遮罩关闭",
       closeLabel: "关闭",
       entries: [
         {
+          version: "v2.7.21",
+          date: "2027-01-02",
+          latest: true,
+          items: [
+            "修复 Shizuku / Sui 自升级冷启重绑卡死（>120s 降至 ~5s）、suspend 协程取消漏放（棘轮锁定 0/0）与悬浮窗边框 <1dp 越界异常。",
+            "eBPF 工作台拆分为「流量 / 诊断 / 工具」三栏；布局分析新增自动化分析与 MCP 命令预设；中继中心拆分为「设备 / 网络 / 被控 / 设置」四页签。",
+            "升级 Gradle 8.14.9 + R8 9.1.57（清零 Kotlin 元数据告警），抽离 :core:common / :core:protocol / :core:transport 与 4 任务 CI，配套发布 ViewHook v1.2.2。",
+          ],
+        },
+        {
           version: "v2.7.20",
           date: "2027-01-01",
-          latest: true,
           items: [
             "修复静谧微晶 4.0 下打开全局布局分析闪退：LocalWireframeView.glassTopBg() 动态适配 LayerDrawable 层数。",
             "修复本机无障碍模式报「当前窗口列表不可用」：回收 execDuplex 僵尸 q.UiServer 子进程，UiServer 建连探活与无 flag 回退，RemoteUiEngine 遇 windows_unavailable 自动清理重试。",
@@ -261,15 +270,24 @@
     },
     en: {
       title: "Release Changelog",
-      latest: "Latest v2.7.20",
+      latest: "Latest v2.7.21",
       fullLabel: "View full changelog →",
       hint: "Press Esc or click backdrop to close",
       closeLabel: "Close",
       entries: [
         {
+          version: "v2.7.21",
+          date: "2027-01-02",
+          latest: true,
+          items: [
+            "Fixed Shizuku/Sui cold-rebind hang on self-upgrade (>120s down to ~5s), suspend CancellationException swallows (ratchet 0/0), and <1dp floating frame coercion crash.",
+            "Refactored eBPF workbench into Traffic / Diagnose / Tools tabs, added Layout Automation Analyzer & MCP preset tab, and split Relay Hub into 4 tabs.",
+            "Upgraded Gradle 8.14.9 + R8 9.1.57 (0 Kotlin-metadata warnings), extracted :core:common / :core:protocol / :core:transport with 4-job CI, and shipped ViewHook v1.2.2.",
+          ],
+        },
+        {
           version: "v2.7.20",
           date: "2027-01-01",
-          latest: true,
           items: [
             "Fixed Layout Inspector crash on Calm Microcrystal 4.0 by setting LayerDrawable insets dynamically in LocalWireframeView.glassTopBg().",
             "Fixed local accessibility mode windows_unavailable error: forced child q.UiServer cleanup on duplex teardown, added UiServer isAutomationConnected() check with flagless fallback, and auto-retried after cleanup.",

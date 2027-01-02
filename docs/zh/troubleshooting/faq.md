@@ -21,7 +21,7 @@
 
 ## 专网、中继与家庭代理问题
 
-??? question "通过 `10808` / `10809` 无法访问家里 `192.168.1.x`"
+??? question "通过 `10809` 无法访问家里 `192.168.1.x`"
     请依次排查以下四点：
     1. **排除本应用出 TUN**：如果手机同时开启了 `sing-box` / Mihomo 的 TUN 模式，必须将 `com.linkmirror.app` 排除出系统 VPN/TUN，否则会形成流量回环；
     2. **规则顺序**：在外部代理软件的分流配置中，家庭内网 `ip_cidr`（以及 `10.248.0.0/16`）必须放在 `ip_is_private` 规则**之前**，并确保策略组实际选到了对应本地代理出站；
@@ -32,8 +32,8 @@
     - **Key 不一致**：在主控端、被控端（或旁路网关）和服务端配置保持完全一致的共享 Key，可使用「测试连接与 Key」按钮验证；
     - **七层反代截断**：LinkMirror Relay 使用四层 TCP 与同端口 UDP 混合协议，如果中继前方挂载了 Nginx / Caddy / HAProxy，**必须**配置为四层 TCP/Stream 透明转发到 `27603`，禁止使用七层 HTTP 反代中途解包。
 
-??? question "Tailscale 弹窗提示「控制面不可达」"
-    通常是手机上运行的全局 TUN 代理软件劫持了控制面请求：请在代理软件白名单中将 LinkMirror 排除出 TUN，或在专网弹窗「出站代理」填入本地 SOCKS5/HTTP 端口穿透。
+??? question "系统 Tailscale 客户端与 LinkMirror 共存注意点"
+    生产包已移除内置 `tsnet`；若同时运行系统 Tailscale 与 `sing-box` / Mihomo 的 TUN 模式，请在分应用白名单中将 `com.linkmirror.app` 排除出系统 TUN，确保 `100.64.0.0/10` 直连与自建 Relay 流量不被劫持回环。
 
 ---
 

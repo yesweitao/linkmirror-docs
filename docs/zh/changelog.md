@@ -4,6 +4,21 @@
 
 ---
 
+## v2.7.21（2027-01-02）
+
+- **稳定性与并发修复**：
+  - 修复 Shizuku / Sui 自升级冷启重绑卡死（`PackageReplacedReceiver` 触发异步预热、`ShizukuPrivilegedEngine` 增加 5s 去重锁并先行复位时间戳，`McpAdbGateway` 热身等待收敛至 `4s`），无人值守自升回线由 `>120s` 降至 `~5s`。
+  - 修复 `LocalAdbLoopback`（13 处）与 `LanAdbScanner`（2 处）`suspend` 捕获吞掉 `CancellationException` 问题，异常卫生棘轮门禁锁定 `0/0`。
+  - 修复 `ColorOsWindowLayout` 在悬浮窗边框厚度 `<1dp` 时的 `coerceIn` 越界异常。
+- **工作台重构与体验拆分**：
+  - eBPF 抓包工作台拆分为 **「流量 / 诊断 / 工具」** 三栏分页并补齐辅助单测；移除废弃的 `EcaptureConfigDialog.kt`。
+  - 全局布局分析新增 `LayoutAutomationAnalyzer`、**自动化问题分析与 MCP 命令预设页签**及坐标/分析单测；移除废弃的 `LocalWireframeView.kt`。
+  - 中继中心 `RelayHubDialog` 拆分为 **「设备 / 网络 / 被控 / 设置」** 四页签；同步拆分 `MainActivity`、`AdbPairDialog`、`ScrcpyScreenView` 与双栏文件/应用桥组件。
+- **构建链、模块化与配套资产**：
+  - 引入 `gradle/libs.versions.toml` 版本目录，升级 **Gradle `8.14.9`** 与 **R8 `9.1.57`**（清零 305 条 Kotlin `2.4.0` 元数据告警），抽离纯 JVM 模块 `:core:common` / `:core:protocol` / `:core:transport` 并接入 4 任务 GitHub Actions CI（静态/协议/Go/单测）。
+  - `server/relay` 补齐标准 `go.mod` 并移出跟踪二进制；新增跨端协议常量一致性校验（`LMRL/LMUX1` 17 项 + `LMF1/LMFD` 22 项）、`lm_server.jar` 新鲜度门禁、`tools/deobfuscate.py` 与 `tools/smoke_13t.py`。
+  - 文档站同步发布配套 **ViewHook 模块 `v1.2.2`**、刷新首页 6 张深色演示截图并清理已下线的内置 `tsnet` / `10808` 文案。
+
 ## v2.7.20（2027-01-01）
 
 - **修复全局布局分析闪退**：

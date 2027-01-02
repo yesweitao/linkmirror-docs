@@ -4,6 +4,21 @@ Release history for the LinkMirror Android client and companion relay server. Cl
 
 ---
 
+## v2.7.21 (2027-01-02)
+
+- **Stability & Coroutine Fixes**:
+  - Fixed Shizuku/Sui cold-rebind hang after self-upgrade (`PackageReplacedReceiver` async warmup, 5s bind dedup lock in `ShizukuPrivilegedEngine`, `4s` warmup wait in `McpAdbGateway`), cutting unattended self-upgrade recovery from `>120s` to `~5s`.
+  - Rethrew `CancellationException` across `LocalAdbLoopback` (13 sites) and `LanAdbScanner` (2 sites), locking the error-hygiene `suspend` swallow ratchet at `0/0`.
+  - Fixed `IllegalArgumentException` in `ColorOsWindowLayout` when floating frame thickness is `<1dp`.
+- **Workbench Refactors & UI Modularization**:
+  - Refactored the eBPF capture workbench into **Traffic / Diagnose / Tools** tabs with helper tests and removed `EcaptureConfigDialog.kt`.
+  - Added `LayoutAutomationAnalyzer`, the **Automation & MCP preset** tab, and tests to Layout Inspector; removed `LocalWireframeView.kt`.
+  - Split `RelayHubDialog` into 4 tabs (**Devices / Network / Agent / Settings**), and decomposed `MainActivity`, `AdbPairDialog`, `ScrcpyScreenView`, and dual-pane file/app bridges.
+- **Build Stack, Modularization & Companion Assets**:
+  - Added `gradle/libs.versions.toml`, upgraded to **Gradle `8.14.9`** and **R8 `9.1.57`** (cleared 305 Kotlin `2.4.0` metadata warnings), extracted pure-JVM `:core:common`, `:core:protocol`, and `:core:transport` modules, and enabled 4-job GitHub Actions CI.
+  - Added `server/relay/go.mod`, untracked prebuilt relay binaries, and added cross-end protocol constant sync (`39` constants), stale `lm_server.jar` guard, `tools/deobfuscate.py`, and `tools/smoke_13t.py`.
+  - Published companion **ViewHook `v1.2.2`**, refreshed all 6 dark-mode homepage showcase screenshots, and removed retired built-in `tsnet` / `10808` copy.
+
 ## v2.7.20 (2027-01-01)
 
 - **Fixed Layout Inspector Crash**:

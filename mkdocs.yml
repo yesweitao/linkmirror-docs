@@ -67,9 +67,9 @@ plugins:
             USB / OTG 直连: USB / OTG Direct
             无线配对与局域网直连: Wireless Pairing & LAN
             常驻端口与开机自愈: Persistent Port & Auto-Heal
-            Tailscale 专网（免 VPN）: Tailscale Mesh (VPN-Free)
+            Tailscale 专网（系统节点兼容）: Tailscale Mesh (System Client)
             Relay 中继与 WebRTC P2P: Relay & WebRTC P2P
-            外网访问家庭内网（10808 / 10809）: Home LAN Proxy (10808 / 10809)
+            外网访问家庭内网（10809）: Home LAN Proxy (10809)
             SSH 主机与密钥管理: SSH & Key Management
             核心功能: Features
             实时投屏与触控: Mirroring & Touch
@@ -136,9 +136,9 @@ hooks:
 
 extra:
   generator: false
-  lm_version: "2.7.20"
-  lm_apk_file: "lm-2.7.20-arm64-v8a.apk"
-  lm_release_date: "2027-01-01"
+  lm_version: "2.7.21"
+  lm_apk_file: "lm-2.7.21-arm64-v8a.apk"
+  lm_release_date: "2027-01-02"
   social:
     - icon: fontawesome/brands/telegram
       link: https://t.me/+4YnBeslh_7NiYTY1
@@ -164,9 +164,9 @@ nav:
       - USB / OTG 直连: connection/usb-otg.md
       - 无线配对与局域网直连: connection/wireless-lan.md
       - 常驻端口与开机自愈: connection/persistent-port.md
-      - Tailscale 专网（免 VPN）: connection/tailscale.md
+      - Tailscale 专网（系统节点兼容）: connection/tailscale.md
       - Relay 中继与 WebRTC P2P: connection/relay-p2p.md
-      - 外网访问家庭内网（10808 / 10809）: connection/home-proxy.md
+      - 外网访问家庭内网（10809）: connection/home-proxy.md
       - SSH 主机与密钥管理: connection/ssh-sftp.md
   - 核心功能:
       - features/index.md
