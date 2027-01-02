@@ -14,7 +14,7 @@ hide:
 <span>v2.7.20 · Android 9+ (arm64-v8a) · 2027-01-01</span>
 </a>
 <h1 class="lm-hero-title">手机端全能 <span class="lm-gradient-text">ADB 投屏</span>、SSH 终端与 <span class="lm-gradient-text">AI 自动化</span>控制中心</h1>
-<p class="lm-hero-subtitle">无需 Root 即可低延迟多指触控，内置 Tailscale 免 VPN 专网、WebRTC 跨公网中继与原生 MCP 服务器。将多台手机、Linux 主机、路由器与 Fastboot 硬件统一收口进同一个掌上控制台。</p>
+<p class="lm-hero-subtitle">无需 Root 即可低延迟多指触控，支持自建 Relay 中继与 WebRTC P2P 跨公网直连、兼容系统 Tailscale 专网，并内置原生 MCP 服务器。将多台手机、Linux 主机、路由器与 Fastboot 硬件统一收口进同一个掌上控制台。</p>
 <div class="lm-cta-row">
 <a class="lm-btn lm-btn-primary" href="downloads/lm-2.7.20-arm64-v8a.apk?rev=1e41e49">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
@@ -40,8 +40,8 @@ hide:
 <span class="lm-metric-label">USB / 局域网低延迟</span>
 </div>
 <div class="lm-metric">
-<span class="lm-metric-val">0 槽位</span>
-<span class="lm-metric-label">免 VPN 专网接入</span>
+<span class="lm-metric-val">10.248/16</span>
+<span class="lm-metric-label">自建中继虚拟网</span>
 </div>
 <div class="lm-metric">
 <span class="lm-metric-val">18 工具</span>
@@ -101,12 +101,12 @@ hide:
 <button type="button" class="lm-tab-trigger" role="tab" aria-selected="false" tabindex="-1">
 <span class="lm-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg></span>
 <span class="lm-tab-body">
-<span class="lm-tab-title-row"><span class="lm-tab-title">免 VPN 组网与多链路穿透</span><span class="lm-tab-num">02</span></span>
-<span class="lm-tab-desc">无需占用系统 VPN 位置即可接入 Tailscale 专网，自动在直连、WebRTC P2P 与加密中继间切换。</span>
+<span class="lm-tab-title-row"><span class="lm-tab-title">多链路组网与公网穿透</span><span class="lm-tab-num">02</span></span>
+<span class="lm-tab-desc">优先走局域网直连或 WebRTC P2P 打洞，受限时自动回落自建加密 Relay 虚拟网；同时兼容系统 Tailscale 客户端 100.64/10 网段。</span>
 </span>
 </button>
 <div class="lm-tab-detail">
-<div class="lm-tab-tags"><span class="lm-tab-tag">100.x 专网拓扑</span><span class="lm-tab-tag">10.248.0.0/16 虚拟网</span><span class="lm-tab-tag">10808 / 10809 代理</span></div>
+<div class="lm-tab-tags"><span class="lm-tab-tag">WebRTC P2P</span><span class="lm-tab-tag">10.248.0.0/16 虚拟网</span><span class="lm-tab-tag">10809 SOCKS 代理</span></div>
 <a class="lm-tab-link" href="connection/relay-p2p/">查看中继与专网指南 →</a>
 </div>
 </div>
@@ -199,7 +199,7 @@ hide:
 
     ---
 
-    支持 USB / OTG、无线配对、局域网扫描、常驻端口、Tailscale 免 VPN 专网、Relay + WebRTC P2P 与 SSH/SFTP。
+    支持 USB / OTG、无线配对、局域网扫描、常驻端口、Relay + WebRTC P2P、系统 Tailscale 识别与 SSH/SFTP。
 
     [:octicons-arrow-right-24: 查看连接指南](connection/index.md)
 
@@ -247,7 +247,7 @@ hide:
 |---|---|---|---|
 | **USB / OTG 直连** | 安装 LinkMirror | Android 开启「USB 调试」，或进入 Fastboot 刷机模式（**无需**安装 LinkMirror） | 极低延迟，支持原生分辨率与高帧率 |
 | **局域网无线直连 / 配对** | 安装 LinkMirror | 开启「开发者选项 → USB 调试 / 无线调试」（**无需**安装 LinkMirror） | 低延迟，支持原生分辨率 |
-| **Tailscale 专网（免 VPN）** | 安装 LinkMirror | 安装 LinkMirror 开启专网，或运行标准 Tailscale / 兼容专网节点 | 跨公网点对点直连，不占用系统 VPN 槽位 |
+| **Tailscale 专网（系统客户端）** | 安装 LinkMirror + 系统 Tailscale | 运行系统 Tailscale / Headscale 客户端（LinkMirror 已移除内置 `tsnet`） | 自动识别 `100.64.0.0/10` 并启用广域优化 |
 | **Relay 跨公网中继 / P2P** | 安装 LinkMirror | 安装 LinkMirror 开启「本机被控」，或在内网运行纯 Go 网关节点 | 优先 WebRTC P2P 打洞直连，受限时自动回落加密中继 |
 | **SSH / SFTP 管理** | 安装 LinkMirror | 任意开启 SSH 服务的 Linux、NAS 或路由器主机 | 支持口令与私钥认证，可直接在终端与文件桥管理 |
 
@@ -260,7 +260,7 @@ flowchart LR
     Controller["主控端（LinkMirror App / 浏览器 Web 控制台 / AI MCP 客户端）"]
     USB["USB / OTG 直连\nADB & Fastboot"]
     LAN["局域网 Wi-Fi\n无线配对 / 自动扫描"]
-    TS["Tailscale 免 VPN 专网\n100.x 节点 & 10808 代理"]
+    TS["系统 Tailscale\n100.64.0.0/10 识别"]
     Relay["Relay 中继服务端\nWebRTC P2P & 10.248.0.0/16 & 10809 代理"]
     Target["被控设备 / Linux 主机 / 家庭内网"]
 

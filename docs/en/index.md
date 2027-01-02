@@ -14,7 +14,7 @@ hide:
 <span>v2.7.20 · Android 9+ (arm64-v8a) · 2027-01-01</span>
 </a>
 <h1 class="lm-hero-title">All-in-One Android <span class="lm-gradient-text">ADB Mirroring</span>, SSH Terminal &amp; <span class="lm-gradient-text">AI MCP</span> Hub</h1>
-<p class="lm-hero-subtitle">Low-latency multi-touch control without root, built-in VPN-free Tailscale mesh, WebRTC cross-network relay, and an embedded MCP server—unifying phones, Linux hosts, routers, and Fastboot hardware in one mobile cockpit.</p>
+<p class="lm-hero-subtitle">Low-latency multi-touch control without root, self-hosted Relay with WebRTC P2P traversal, system Tailscale recognition, and an embedded MCP server—unifying phones, Linux hosts, routers, and Fastboot hardware in one mobile cockpit.</p>
 <div class="lm-cta-row">
 <a class="lm-btn lm-btn-primary" href="../downloads/lm-2.7.20-arm64-v8a.apk?rev=1e41e49">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
@@ -40,8 +40,8 @@ hide:
 <span class="lm-metric-label">USB / LAN mirroring</span>
 </div>
 <div class="lm-metric">
-<span class="lm-metric-val">0 VPN slots</span>
-<span class="lm-metric-label">Tailscale mesh</span>
+<span class="lm-metric-val">10.248/16</span>
+<span class="lm-metric-label">Relay virtual net</span>
 </div>
 <div class="lm-metric">
 <span class="lm-metric-val">18 tools</span>
@@ -101,12 +101,12 @@ hide:
 <button type="button" class="lm-tab-trigger" role="tab" aria-selected="false" tabindex="-1">
 <span class="lm-tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg></span>
 <span class="lm-tab-body">
-<span class="lm-tab-title-row"><span class="lm-tab-title">VPN-Free Mesh &amp; Relay P2P</span><span class="lm-tab-num">02</span></span>
-<span class="lm-tab-desc">Connect via Tailscale without using the system VPN slot, automatically switching between LAN, WebRTC P2P, and encrypted relay.</span>
+<span class="lm-tab-title-row"><span class="lm-tab-title">Multi-Link Traversal &amp; Relay P2P</span><span class="lm-tab-num">02</span></span>
+<span class="lm-tab-desc">Connects via LAN direct or WebRTC P2P with automatic fallback to self-hosted encrypted Relay virtual net; recognizes system Tailscale 100.64/10 routes.</span>
 </span>
 </button>
 <div class="lm-tab-detail">
-<div class="lm-tab-tags"><span class="lm-tab-tag">100.x Mesh</span><span class="lm-tab-tag">10.248.0.0/16 Virtual Net</span><span class="lm-tab-tag">10808 / 10809 Proxy</span></div>
+<div class="lm-tab-tags"><span class="lm-tab-tag">WebRTC P2P</span><span class="lm-tab-tag">10.248.0.0/16 Virtual Net</span><span class="lm-tab-tag">10809 SOCKS Proxy</span></div>
 <a class="lm-tab-link" href="../connection/relay-p2p/">Relay &amp; P2P guide (ZH) →</a>
 </div>
 </div>
